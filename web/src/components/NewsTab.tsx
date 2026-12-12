@@ -37,7 +37,7 @@ interface NewsTabProps {
   bookmarkedIds: string[];
   globalLang: LangMode;
   onToggleGlobalLang: () => void;
-  onMarkRead: (id: string) => void;
+  onOpenArticle: (article: NewsItem) => void;
   onToggleRead: (id: string) => void;
   onToggleBookmark: (id: string) => void;
   onAddManualClip: (clip: Omit<ManualClip, "id" | "created_at">) => void;
@@ -66,7 +66,7 @@ export function NewsTab({
   bookmarkedIds,
   globalLang,
   onToggleGlobalLang,
-  onMarkRead,
+  onOpenArticle,
   onToggleRead,
   onToggleBookmark,
   onAddManualClip,
@@ -427,7 +427,7 @@ export function NewsTab({
                     (prev[item.id] ?? globalLang) === "ko" ? "original" : "ko",
                 }))
               }
-              onOpenLink={() => onMarkRead(item.id)}
+              onOpenLink={() => onOpenArticle(item)}
               onToggleRead={() => onToggleRead(item.id)}
               onToggleBookmark={() => onToggleBookmark(item.id)}
               onRemoveManual={
@@ -679,25 +679,22 @@ function ArticleCard({
         <span>{formatRelativeTime(item.published_at)}</span>
       </div>
 
-      {/* Title & Summary */}
-      <a
-        href={item.url}
-        target="_blank"
-        rel="noreferrer"
+      {/* Title & Summary (Opens Korean Translation Broker Page First) */}
+      <button
+        type="button"
         onClick={onOpenLink}
-        className="group mt-2 block"
+        className="group mt-2 block w-full text-left"
       >
         <h3 className="text-[15px] font-bold leading-snug text-slate-900 group-hover:text-sky-600 dark:text-white dark:group-hover:text-sky-400">
           {displayTitle}
           <ExternalLink className="ml-1 inline h-3.5 w-3.5 opacity-45" />
         </h3>
-      </a>
-
-      {displaySummary && (
-        <p className="mt-1.5 line-clamp-3 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
-          {displaySummary}
-        </p>
-      )}
+        {displaySummary && (
+          <p className="mt-1.5 line-clamp-3 text-xs leading-relaxed text-slate-600 dark:text-slate-400">
+            {displaySummary}
+          </p>
+        )}
+      </button>
 
       {/* Tags & Explain Toggle */}
       <div className="mt-3 flex flex-wrap items-center justify-between gap-2">

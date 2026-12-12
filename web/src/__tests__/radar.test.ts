@@ -5,6 +5,7 @@ import {
   validatePreferencesObject,
 } from "../hooks/usePreferences";
 import {
+  buildGoogleTranslatePageUrl,
   compareVersions,
   getDeviceStatus,
   sortDevicesActionFirst,
@@ -136,5 +137,12 @@ describe("Gadget Radar v2 Frontend Utilities & Personalization", () => {
 
     const badRes = validatePreferencesObject({ owned_devices: "not-array" });
     expect(badRes.ok).toBe(false);
+  });
+
+  it("builds a properly encoded full-page Korean translation broker URL", () => {
+    const url = buildGoogleTranslatePageUrl("https://www.macrumors.com/2026/12/12/ios-27/?a=1&b=2");
+    expect(url).toBe(
+      "https://translate.google.com/translate?sl=auto&tl=ko&hl=ko&u=https%3A%2F%2Fwww.macrumors.com%2F2026%2F12%2F12%2Fios-27%2F%3Fa%3D1%26b%3D2"
+    );
   });
 });

@@ -27,6 +27,7 @@ interface IssuesTabProps {
   devices: DeviceRecord[];
   preferences: PreferencesConfig;
   globalLang: LangMode;
+  onOpenArticle: (article: NewsItem) => void;
 }
 
 type IssueFilter = "all" | "my_products" | "security_defect" | "rumors" | "user_issues";
@@ -37,6 +38,7 @@ export function IssuesTab({
   devices,
   preferences,
   globalLang,
+  onOpenArticle,
 }: IssuesTabProps) {
   const [filter, setFilter] = useState<IssueFilter>("all");
   const [expandedId, setExpandedId] = useState<string | null>(null);
@@ -248,12 +250,11 @@ export function IssuesTab({
                 {isExpanded && members.length > 0 && (
                   <div className="space-y-2 border-t border-slate-200 bg-slate-50/70 p-3.5 dark:border-slate-800 dark:bg-slate-950/50">
                     {members.map((m) => (
-                      <a
+                      <button
                         key={m.id}
-                        href={m.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="flex items-start justify-between gap-2 rounded-xl border border-slate-200 bg-white p-2.5 text-xs hover:border-sky-400 dark:border-slate-800 dark:bg-slate-900"
+                        type="button"
+                        onClick={() => onOpenArticle(m)}
+                        className="flex w-full items-start justify-between gap-2 rounded-xl border border-slate-200 bg-white p-2.5 text-left text-xs hover:border-sky-400 dark:border-slate-800 dark:bg-slate-900"
                       >
                         <div className="min-w-0">
                           <div className="font-semibold text-slate-800 dark:text-slate-200">
@@ -268,7 +269,7 @@ export function IssuesTab({
                           </div>
                         </div>
                         <ExternalLink className="mt-0.5 h-3.5 w-3.5 shrink-0 text-slate-400" />
-                      </a>
+                      </button>
                     ))}
                   </div>
                 )}

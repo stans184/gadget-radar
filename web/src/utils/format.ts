@@ -299,3 +299,8 @@ export function hasDistinctKoreanTranslation(
   if (!original || !korean) return false;
   return original.trim() !== korean.trim();
 }
+
+export function buildGoogleTranslatePageUrl(targetUrl: string): string {
+  const encoded = encodeURIComponent(targetUrl.trim());
+  return `https://translate.google.com/translate?sl=auto&tl=ko&hl=ko&u=${encoded}`;
+}

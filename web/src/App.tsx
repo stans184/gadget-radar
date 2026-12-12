@@ -13,6 +13,7 @@ import {
   Smartphone,
   Sun,
 } from "lucide-react";
+import { ArticleBrokerModal } from "./components/ArticleBrokerModal";
 import { DevicesTab } from "./components/DevicesTab";
 import { HomeTab } from "./components/HomeTab";
 import { IssuesTab } from "./components/IssuesTab";
@@ -29,6 +30,7 @@ import type {
   HealthPayload,
   IssuesPayload,
   LangMode,
+  NewsItem,
   NewsPayload,
   PreferencesConfig,
   SourceConfig,
@@ -55,6 +57,7 @@ export default function App() {
 
   const [activeTab, setActiveTab] = useState<ActiveTab>("home");
   const [selectedDeviceId, setSelectedDeviceId] = useState<string | null>(null);
+  const [brokerArticle, setBrokerArticle] = useState<NewsItem | null>(null);
   const [globalLang, setGlobalLang] = useState<LangMode>(() => {
     const saved = localStorage.getItem("gfr_lang");
     return saved === "original" ? "original" : "ko";
@@ -181,6 +184,19 @@ export default function App() {
 
   const warningCount = briefingData?.warnings?.length ?? 0;
 
+  const handleOpenArticle = useCallback(
+    (item: NewsItem) => {
+      markRead(item.id);
+      setBrokerArticle(item);
+    },
+    [markRead]
+  );
+
+  const brokerRelatedIssue = useMemo(() => {
+    if (!brokerArticle?.cluster_id) return null;
+    return issues.find((i) => i.id === brokerArticle.cluster_id) ?? null;
+  }, [brokerArticle, issues]);
+
   const ThemeIcon = theme === "light" ? Sun : theme === "dark" ? Moon : Monitor;
   const themeLabel =
     theme === "light" ? "라이트" : theme === "dark" ? "다크" : "시스템";
@@ -303,6 +319,7 @@ export default function App() {
               setSelectedDeviceId(id);
               setActiveTab("devices");
             }}
+            onOpenArticle={handleOpenArticle}
           />
         )}
 
@@ -334,6 +351,7 @@ export default function App() {
             }}
             initialDetailDeviceId={selectedDeviceId}
             onClearInitialDetail={() => setSelectedDeviceId(null)}
+            onOpenArticle={handleOpenArticle}
           />
         )}
 
@@ -348,7 +366,7 @@ export default function App() {
             onToggleGlobalLang={() =>
               setGlobalLang((prev) => (prev === "ko" ? "original" : "ko"))
             }
-            onMarkRead={markRead}
+            onOpenArticle={handleOpenArticle}
             onToggleRead={toggleRead}
             onToggleBookmark={toggleBookmark}
             onAddManualClip={(clip) => {
@@ -369,6 +387,7 @@ export default function App() {
             devices={devices}
             preferences={prefsApi.preferences}
             globalLang={globalLang}
+            onOpenArticle={handleOpenArticle}
           />
         )}
 
@@ -433,6 +452,19 @@ export default function App() {
           })}
         </div>
       </nav>
+
+      {/* Korean Translation Broker Page Modal */}
+      <ArticleBrokerModal
+        article={brokerArticle}
+        relatedIssue={brokerRelatedIssue}
+        globalLang={globalLang}
+        isBookmarked={
+          brokerArticle ? bookmarkedIds.includes(brokerArticle.id) : false
+        }
+        onClose={() => setBrokerArticle(null)}
+        onToggleBookmark={toggleBookmark}
+        onNotify={showToast}
+      />
 
       {/* Toast */}
       {toast && (

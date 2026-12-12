@@ -39,6 +39,7 @@ interface HomeTabProps {
   updatedAt: string | null;
   onNavigateTab: (tab: ActiveTab) => void;
   onSelectDevice: (deviceId: string) => void;
+  onOpenArticle: (article: NewsItem) => void;
 }
 
 export function HomeTab({
@@ -55,6 +56,7 @@ export function HomeTab({
   updatedAt,
   onNavigateTab,
   onSelectDevice,
+  onOpenArticle,
 }: HomeTabProps) {
   const pendingDevices = devices.filter(
     (d) =>
@@ -284,12 +286,11 @@ export function HomeTab({
               const title =
                 globalLang === "ko" && item.title_ko ? item.title_ko : item.title;
               return (
-                <a
+                <button
                   key={item.id}
-                  href={item.url}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="block rounded-2xl border border-slate-200 bg-white p-3.5 transition hover:border-sky-400 dark:border-slate-800 dark:bg-slate-900/70"
+                  type="button"
+                  onClick={() => onOpenArticle(item)}
+                  className="block w-full rounded-2xl border border-slate-200 bg-white p-3.5 text-left transition hover:border-sky-400 dark:border-slate-800 dark:bg-slate-900/70"
                 >
                   <div className="flex flex-wrap items-center gap-1.5 text-[11px]">
                     <span className="rounded-md bg-sky-500/15 px-2 py-0.5 font-bold text-sky-700 dark:text-sky-300">
@@ -324,7 +325,7 @@ export function HomeTab({
                       ))}
                     </div>
                   )}
-                </a>
+                </button>
               );
             })}
           </div>
@@ -348,14 +349,13 @@ export function HomeTab({
             <ul className="space-y-2">
               {unconfirmedRumors.map((r) => (
                 <li key={r.id} className="text-xs">
-                  <a
-                    href={r.url}
-                    target="_blank"
-                    rel="noreferrer"
-                    className="font-medium text-slate-800 hover:text-sky-600 dark:text-slate-200 dark:hover:text-sky-400"
+                  <button
+                    type="button"
+                    onClick={() => onOpenArticle(r)}
+                    className="text-left font-medium text-slate-800 hover:text-sky-600 dark:text-slate-200 dark:hover:text-sky-400"
                   >
                     {globalLang === "ko" && r.title_ko ? r.title_ko : r.title}
-                  </a>
+                  </button>
                   <div className="mt-0.5 text-[11px] text-slate-400">
                     {r.source_name || r.source} · 등급 {r.reliability_grade}
                   </div>

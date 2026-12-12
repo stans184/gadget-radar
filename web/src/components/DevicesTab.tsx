@@ -39,6 +39,7 @@ interface DevicesTabProps {
   onRemoveCustomProduct: (productId: string) => void;
   initialDetailDeviceId?: string | null;
   onClearInitialDetail?: () => void;
+  onOpenArticle: (article: NewsItem) => void;
 }
 
 type LifecycleTab = "owned" | "watching" | "archived" | "all";
@@ -72,6 +73,7 @@ export function DevicesTab({
   onRemoveCustomProduct,
   initialDetailDeviceId,
   onClearInitialDetail,
+  onOpenArticle,
 }: DevicesTabProps) {
   const [lifecycleTab, setLifecycleTab] = useState<LifecycleTab>("owned");
   const [categoryFilter, setCategoryFilter] = useState("ALL");
@@ -557,12 +559,11 @@ export function DevicesTab({
                   .map((art) => {
                     const grade = art.reliability_grade ?? "U";
                     return (
-                      <a
+                      <button
                         key={art.id}
-                        href={art.url}
-                        target="_blank"
-                        rel="noreferrer"
-                        className="block rounded-xl border border-slate-200 p-3 text-xs hover:border-sky-400 dark:border-slate-800"
+                        type="button"
+                        onClick={() => onOpenArticle(art)}
+                        className="block w-full rounded-xl border border-slate-200 p-3 text-left text-xs hover:border-sky-400 dark:border-slate-800"
                       >
                         <div className="flex items-center gap-1.5 text-[10px]">
                           <span
@@ -581,7 +582,7 @@ export function DevicesTab({
                             : art.title}
                           <ExternalLink className="ml-1 inline h-3 w-3 opacity-50" />
                         </div>
-                      </a>
+                      </button>
                     );
                   })
               )}
