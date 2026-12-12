@@ -1,4 +1,4 @@
-name: Update Firmware Data & Deploy Pages
+name: Update Radar Data & Deploy Pages
 
 on:
   schedule:
@@ -19,7 +19,7 @@ permissions:
   id-token: write
 
 concurrency:
-  group: "gadget-firmware-radar-pages"
+  group: "gadget-radar-pages"
   cancel-in-progress: false
 
 jobs:
@@ -41,32 +41,42 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r scripts/requirements.txt
 
-      - name: Run firmware & global news collector
+      - name: Validate configurations & run unit tests
+        run: |
+          python -m scripts.schema --validate-configs
+          python -m pytest -q scripts/tests
+
+      - name: Run Gadget Radar data pipeline
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NAVER_CLIENT_ID: ${{ secrets.NAVER_CLIENT_ID }}
+          NAVER_CLIENT_SECRET: ${{ secrets.NAVER_CLIENT_SECRET }}
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
           TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
           TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
           DASHBOARD_URL: "https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}/"
         run: python scripts/fetch.py
 
+      - name: Validate generated JSON snapshots
+        run: python -m scripts.schema --validate-data
+
       - name: Commit updated data snapshot
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/state.json data/news.json
+          git add data/state.json data/news.json data/issues.json data/briefing.json data/health.json
           if ! git diff --cached --quiet; then
-            git commit -m "chore(data): update firmware & news radar snapshot [skip ci]"
+            git commit -m "chore(data): update gadget radar snapshot [skip ci]"
             git push
           else
             echo "No data changes to commit."
           fi
 
-      - name: Sync latest data to web public folder
+      - name: Sync latest data & configs to web public folder
         run: |
-          mkdir -p web/public/data
-          cp data/state.json web/public/data/state.json
-          cp data/news.json web/public/data/news.json
+          mkdir -p web/public/data web/public/config
+          cp data/*.json web/public/data/
+          cp config/*.yaml web/public/config/
 
       - name: Set up Node.js
         uses: actions/setup-node@v4
@@ -75,12 +85,13 @@ jobs:
           cache: "npm"
           cache-dependency-path: "web/package-lock.json"
 
-      - name: Install frontend dependencies & build
+      - name: Install frontend dependencies, test & build
         working-directory: web
         env:
           VITE_BASE_PATH: "/${{ github.event.repository.name }}/"
         run: |
           npm ci || npm install
+          npm test
           npm run build
 
       - name: Configure Pages

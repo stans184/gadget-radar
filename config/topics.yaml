@@ -1,0 +1,95 @@
+# Gadget Radar — 관심 기술(Technology Watchlist) 및 브랜드/제품군 다국어 별칭
+
+schema_version: 2
+
+brands:
+  - name: "Apple"
+    aliases: ["apple", "애플", "アップル", "苹果"]
+    families:
+      - name: "iPhone"
+        aliases: ["iphone", "아이폰", "ios"]
+      - name: "MacBook Pro"
+        aliases: ["macbook pro", "macbook", "맥북 프로", "맥북", "macos"]
+      - name: "iPad"
+        aliases: ["ipad", "아이패드", "ipados"]
+  - name: "Samsung"
+    aliases: ["samsung", "삼성", "삼성전자", "サムスン", "三星"]
+    families:
+      - name: "Galaxy S"
+        aliases: ["galaxy s26", "galaxy s27", "galaxy s", "갤럭시 s26", "갤럭시 s27", "갤럭시s"]
+      - name: "Galaxy Z Fold"
+        aliases: ["galaxy z fold", "galaxy fold", "z fold", "갤럭시 z 폴드", "갤럭시 폴드"]
+      - name: "One UI"
+        aliases: ["one ui", "원 ui", "원유아이"]
+  - name: "Nintendo"
+    aliases: ["nintendo", "닌텐도", "任天堂"]
+    families:
+      - name: "Nintendo Switch"
+        aliases: ["nintendo switch", "닌텐도 스위치", "스위치2", "switch 2", "スイッチ"]
+  - name: "Sony"
+    aliases: ["sony", "소니", "ソニー"]
+    families:
+      - name: "PlayStation"
+        aliases: ["playstation", "ps5", "ps portal", "플레이스테이션", "플스5"]
+
+# 기술 워치리스트 (특정 제품과 독립적으로 추적)
+topics:
+  - id: "smartphone-security"
+    name: "Smartphone Security"
+    name_ko: "스마트폰 보안"
+    terms: ["smartphone security", "mobile security", "zero-day", "cve-", "security bulletin", "security patch", "보안 취약점", "보안 패치", "제로데이"]
+
+  - id: "apple-secure-enclave"
+    name: "Apple Secure Enclave"
+    name_ko: "Apple Secure Enclave"
+    terms: ["secure enclave", "lockdown mode", "memory integrity", "apple security", "시큐어 엔클레이브"]
+
+  - id: "samsung-knox-vault"
+    name: "Samsung Knox Vault"
+    name_ko: "Samsung Knox Vault"
+    terms: ["knox vault", "samsung knox", "samsung security", "녹스 볼트", "삼성 녹스"]
+
+  - id: "qualcomm-snapdragon"
+    name: "Qualcomm Snapdragon"
+    name_ko: "Qualcomm Snapdragon"
+    terms: ["snapdragon", "qualcomm", "스냅드래곤", "퀄컴", "骁龙"]
+
+  - id: "apple-silicon"
+    name: "Apple Silicon"
+    name_ko: "Apple Silicon"
+    terms: ["apple silicon", "m4", "m5", "m6", "a19", "a20", "애플 실리콘"]
+
+  - id: "oled"
+    name: "OLED / Display"
+    name_ko: "OLED · 디스플레이"
+    terms: ["oled", "tandem oled", "ltpo", "microled", "qd-oled", "anti-reflective", "올레드", "탠덤 oled"]
+
+  - id: "camera-sensor"
+    name: "Camera Sensor"
+    name_ko: "카메라 센서"
+    terms: ["camera sensor", "isocell", "lytia", "periscope", "telephoto", "variable aperture", "카메라 센서", "망원 카메라", "가변 조리개"]
+
+  - id: "battery-technology"
+    name: "Battery Technology"
+    name_ko: "배터리 기술"
+    terms: ["silicon-carbon", "solid-state battery", "battery density", "qi2", "실리콘 카본", "전고체 배터리", "배터리 수명", "배터리 발열"]
+
+  - id: "foldable-hinge"
+    name: "Foldable Hinge"
+    name_ko: "폴더블 힌지·내구성"
+    terms: ["foldable hinge", "crease", "utg", "folding display", "힌지", "주름", "폴더블 내구성", "도장 벗겨짐"]
+
+  - id: "on-device-ai"
+    name: "On-device AI"
+    name_ko: "온디바이스 AI"
+    terms: ["on-device ai", "apple intelligence", "galaxy ai", "npu", "local llm", "온디바이스 ai", "애플 인텔리전스", "갤럭시 ai"]
+
+  - id: "thunderbolt-usb"
+    name: "Thunderbolt / Connectivity"
+    name_ko: "Thunderbolt · Wi-Fi 7/8"
+    terms: ["thunderbolt 5", "thunderbolt", "usb4", "wi-fi 7", "wi-fi 8", "wifi 7", "썬더볼트"]
+
+  - id: "handheld-umpc"
+    name: "Handheld / UMPC"
+    name_ko: "핸드헬드 · UMPC"
+    terms: ["handheld", "steam deck", "rog ally", "legion go", "umpc", "bazzite", "휴대용 게임기"]

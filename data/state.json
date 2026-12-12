@@ -1,19 +1,34 @@
 {
-  "updated_at": "2026-12-12T14:44:11.831265+00:00",
+  "schema_version": 2,
+  "updated_at": "2026-12-12T15:27:19.732153+00:00",
   "summary": {
-    "total_devices": 9,
-    "healthy_devices": 9,
+    "total_devices": 15,
+    "supported_firmware_devices": 10,
+    "healthy_devices": 10,
     "error_devices": 0,
     "new_releases_detected": 0,
-    "translations_performed": 15
+    "translations_performed": 204
   },
+  "notified_keys": [],
   "devices": [
     {
       "id": "iphone-16-pro",
       "name": "iPhone 16 Pro",
       "subtitle": "iOS (정식 + Beta)",
-      "category": "Mobile",
+      "brand": "Apple",
+      "product_family": "iPhone",
+      "category": "Smartphone",
+      "model_number": "iPhone17,1",
+      "region": null,
       "owned": true,
+      "lifecycle": "owned",
+      "firmware_supported": true,
+      "aliases": [
+        "iPhone 16 Pro",
+        "아이폰 16 프로",
+        "아이폰16프로",
+        "iPhone17,1"
+      ],
       "adapter": "html_regex",
       "source": "https://api.ipsw.me/v4/device/iPhone17,1?type=ipsw",
       "latest_version": "27.2.1",
@@ -38,22 +53,53 @@
         "tags": [
           "Beta"
         ],
-        "checked_at": "2026-12-12T14:44:11.831265+00:00"
+        "is_stale": false,
+        "checked_at": "2026-12-12T15:27:19.732153+00:00"
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
+      },
+      "beta_health": {
+        "id": "iphone-16-pro-beta",
+        "name": "iPhone 16 Pro (Beta)",
+        "category": "firmware_beta",
+        "status": "healthy",
+        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "consecutive_failures": 0,
+        "error_type": null,
+        "error_message": null,
+        "collected_count": 1,
+        "rejected_count": 0,
+        "response_time_ms": 773,
+        "data_age_hours": 0.0
       }
     },
     {
       "id": "galaxy-s26-ultra",
       "name": "Galaxy S26 Ultra",
       "subtitle": "SM-S948N · 한국 자급제 (KOO)",
-      "category": "Mobile",
+      "brand": "Samsung",
+      "product_family": "Galaxy S",
+      "category": "Smartphone",
+      "model_number": "SM-S948N",
+      "region": "KOO",
       "owned": true,
+      "lifecycle": "owned",
+      "firmware_supported": true,
+      "aliases": [
+        "Galaxy S26 Ultra",
+        "S26 Ultra",
+        "S26U",
+        "갤럭시 S26 울트라",
+        "갤럭시S26울트라",
+        "SM-S948N"
+      ],
       "adapter": "html_regex",
       "source": "https://fota-cloud-dn.ospserver.net/firmware/KOO/SM-S948N/version.xml",
       "latest_version": "S948NKSS7BZL5",
@@ -135,6 +181,71 @@
             "Fix",
             "New Feature"
           ]
+        },
+        {
+          "version": "S948NKSU4AZHJ",
+          "published_at": "2026-08-26T00:00:00+00:00",
+          "url": "https://doc.samsungmobile.com/SM-S948N/037048260309/kor.html",
+          "title": "S948NKSU4AZHJ · Android B(Android 16) · 보안패치 2026-08-05",
+          "changelog": "빌드번호 :\nS948NKSU4AZHJ\n안드로이드 버전 :\nB(Android 16)\n릴리즈 일자 :\n2026-08-26\n보안 패치 레벨 :\n2026-08-05\n• 안정화 코드 적용\n단말 동작 관련 안정화 코드가 적용되었습니다.\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": null,
+          "build": "S948NKSU4AZHJ",
+          "is_prerelease": false,
+          "tags": [
+            "Security"
+          ]
+        },
+        {
+          "version": "S948NKSS4AZG3",
+          "published_at": "2026-07-09T00:00:00+00:00",
+          "url": "https://doc.samsungmobile.com/SM-S948N/037048260309/kor.html",
+          "title": "S948NKSS4AZG3 · Android B(Android 16) · 보안패치 2026-07-05",
+          "changelog": "빌드번호 :\nS948NKSS4AZG3\n안드로이드 버전 :\nB(Android 16)\n릴리즈 일자 :\n2026-07-09\n보안 패치 레벨 :\n2026-07-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": null,
+          "build": "S948NKSS4AZG3",
+          "is_prerelease": false,
+          "tags": [
+            "Security"
+          ]
+        },
+        {
+          "version": "S948NKSS3AZF1",
+          "published_at": "2026-06-10T00:00:00+00:00",
+          "url": "https://doc.samsungmobile.com/SM-S948N/037048260309/kor.html",
+          "title": "S948NKSS3AZF1 · Android B(Android 16) · 보안패치 2026-06-05",
+          "changelog": "빌드번호 :\nS948NKSS3AZF1\n안드로이드 버전 :\nB(Android 16)\n릴리즈 일자 :\n2026-06-10\n보안 패치 레벨 :\n2026-06-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": null,
+          "build": "S948NKSS3AZF1",
+          "is_prerelease": false,
+          "tags": [
+            "Security"
+          ]
+        },
+        {
+          "version": "S948NKSS2AZE1",
+          "published_at": "2026-05-21T00:00:00+00:00",
+          "url": "https://doc.samsungmobile.com/SM-S948N/037048260309/kor.html",
+          "title": "S948NKSS2AZE1 · Android B(Android 16) · 보안패치 2026-05-05",
+          "changelog": "빌드번호 :\nS948NKSS2AZE1\n안드로이드 버전 :\nB(Android 16)\n릴리즈 일자 :\n2026-05-21\n보안 패치 레벨 :\n2026-05-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": null,
+          "build": "S948NKSS2AZE1",
+          "is_prerelease": false,
+          "tags": [
+            "Security"
+          ]
+        },
+        {
+          "version": "S948NKSU2AZDE",
+          "published_at": "2026-04-29T00:00:00+00:00",
+          "url": "https://doc.samsungmobile.com/SM-S948N/037048260309/kor.html",
+          "title": "S948NKSU2AZDE · Android B(Android 16) · 보안패치 2026-04-05",
+          "changelog": "빌드번호 :\nS948NKSU2AZDE\n안드로이드 버전 :\nB(Android 16)\n릴리즈 일자 :\n2026-04-29\n보안 패치 레벨 :\n2026-04-05\n• 안정화 코드 적용\n단말 동작 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": null,
+          "build": "S948NKSU2AZDE",
+          "is_prerelease": false,
+          "tags": [
+            "Security"
+          ]
         }
       ],
       "beta": {
@@ -149,22 +260,57 @@
         "tags": [
           "Beta"
         ],
-        "checked_at": "2026-12-12T14:38:08.626949+00:00"
+        "is_stale": false,
+        "checked_at": "2026-12-12T15:27:19.732153+00:00"
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
+      },
+      "beta_health": {
+        "id": "galaxy-s26-ultra-beta",
+        "name": "Galaxy S26 Ultra (Beta)",
+        "category": "firmware_beta",
+        "status": "healthy",
+        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "consecutive_failures": 0,
+        "error_type": null,
+        "error_message": null,
+        "collected_count": 1,
+        "rejected_count": 0,
+        "response_time_ms": 1060,
+        "data_age_hours": 0.0
       }
     },
     {
       "id": "galaxy-z-fold-8",
       "name": "Galaxy Z Fold 8",
       "subtitle": "SM-F971N · 한국 자급제 (KOO)",
-      "category": "Mobile",
+      "brand": "Samsung",
+      "product_family": "Galaxy Z Fold",
+      "category": "Smartphone",
+      "model_number": "SM-F971N",
+      "region": "KOO",
       "owned": true,
+      "lifecycle": "owned",
+      "firmware_supported": true,
+      "aliases": [
+        "Galaxy Z Fold 8",
+        "Galaxy Fold 8",
+        "Z Fold 8",
+        "Fold 8",
+        "Fold8",
+        "갤럭시 Z 폴드8",
+        "갤럭시 폴드 8",
+        "폴드8",
+        "폴드 8",
+        "SM-F971N"
+      ],
       "adapter": "html_regex",
       "source": "https://fota-cloud-dn.ospserver.net/firmware/KOO/SM-F971N/version.xml",
       "latest_version": "F971NKSS4AZK5",
@@ -243,6 +389,19 @@
           "tags": [
             "Security"
           ]
+        },
+        {
+          "version": "F971NKSU1AZGI",
+          "published_at": "2026-08-01T00:00:00+00:00",
+          "url": "https://doc.samsungmobile.com/SM-F971N/039289260801/kor.html",
+          "title": "F971NKSU1AZGI · Android C(Android 17) · 보안패치 2026-06-05",
+          "changelog": "빌드번호 :\nF971NKSU1AZGI\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-08-01\n보안 패치 레벨 :\n2026-06-05\n• 안정화 코드 적용\n단말 동작 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": null,
+          "build": "F971NKSU1AZGI",
+          "is_prerelease": false,
+          "tags": [
+            "Security"
+          ]
         }
       ],
       "beta": {
@@ -257,22 +416,52 @@
         "tags": [
           "Beta"
         ],
-        "checked_at": "2026-12-12T14:38:08.626949+00:00"
+        "is_stale": false,
+        "checked_at": "2026-12-12T15:27:19.732153+00:00"
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
+      },
+      "beta_health": {
+        "id": "galaxy-z-fold-8-beta",
+        "name": "Galaxy Z Fold 8 (Beta)",
+        "category": "firmware_beta",
+        "status": "healthy",
+        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "consecutive_failures": 0,
+        "error_type": null,
+        "error_message": null,
+        "collected_count": 1,
+        "rejected_count": 0,
+        "response_time_ms": 869,
+        "data_age_hours": 0.0
       }
     },
     {
       "id": "nintendo-switch-1",
       "name": "Nintendo Switch",
       "subtitle": "본체 시스템 소프트웨어 (한국닌텐도)",
+      "brand": "Nintendo",
+      "product_family": "Nintendo Switch",
       "category": "Console",
+      "model_number": null,
+      "region": null,
       "owned": true,
+      "lifecycle": "owned",
+      "firmware_supported": true,
+      "aliases": [
+        "Nintendo Switch",
+        "닌텐도 스위치",
+        "Switch 1",
+        "ニンテンドースイッチ",
+        "スイッチ"
+      ],
       "adapter": "html_regex",
       "source": "https://support.nintendo.com/kr/switch/system_update/index.html",
       "latest_version": "23.6.0",
@@ -349,30 +538,111 @@
           "published_at": "2026-04-07T00:00:00+00:00",
           "url": "https://support.nintendo.com/kr/switch/system_update/index.html",
           "title": "22.1.0 (2026년 4월 7일 배포 시작)",
-          "changelog": "22.1.0 (2026년 4월 7일 배포 시작)\n몇 개의 문제점의 수정과 동작의 안정성을 향상시켰습니다.\n22.0.0 (2026년 3월 17일 배포 시작)\nHOME 메뉴에서 버추얼 게임 카드를 설정할 때의 안내 및 연출을 조정했습니다.\n마이페이지의 「친구 목록」에서 친구별로 나만 볼 수 있는 메모를 저장할 수 있게 했습니다.\n메모 내용이 친구나 다른 사용자에게 표시되는 일은 없습니다.\n스마트폰 앱 『Nintendo Switch App』의 「친구」에서도 메모 확인 및 편집을 할 수 있습니다.\n-\n『Nintendo Switch App』을 Ver. 3.3.0 이상으로 업데이트해야 합니다.\n본체에서 Parental Controls 설정의 비밀번호 입력에 성공한 사실이, 스마트폰 앱 『Nintendo Parental Controls Switch』에 표시되도록 했습니다.\n『Nintendo Parental Controls Switch』를 Ver. 2.4.0 이상(2026년 3월 24일 배포)으로 업데이트해야 합니다.\nParental Controls 설정 비밀번호를 올바르게 입력했을 때 스마트폰으로 푸시 알림을 받을 수도 있습니다.",
+          "changelog": "22.1.0 (2026년 4월 7일 배포 시작)\n몇 개의 문제점의 수정과 동작의 안정성을 향상시켰습니다.",
           "changelog_ko": null,
           "build": null,
           "is_prerelease": false,
           "tags": [
             "Fix"
           ]
+        },
+        {
+          "version": "22.0.0",
+          "published_at": "2026-03-17T00:00:00+00:00",
+          "url": "https://support.nintendo.com/kr/switch/system_update/index.html",
+          "title": "22.0.0 (2026년 3월 17일 배포 시작)",
+          "changelog": "22.0.0 (2026년 3월 17일 배포 시작)\nHOME 메뉴에서 버추얼 게임 카드를 설정할 때의 안내 및 연출을 조정했습니다.\n마이페이지의 「친구 목록」에서 친구별로 나만 볼 수 있는 메모를 저장할 수 있게 했습니다.\n메모 내용이 친구나 다른 사용자에게 표시되는 일은 없습니다.\n스마트폰 앱 『Nintendo Switch App』의 「친구」에서도 메모 확인 및 편집을 할 수 있습니다.\n-\n『Nintendo Switch App』을 Ver. 3.3.0 이상으로 업데이트해야 합니다.\n본체에서 Parental Controls 설정의 비밀번호 입력에 성공한 사실이, 스마트폰 앱 『Nintendo Parental Controls Switch』에 표시되도록 했습니다.\n『Nintendo Parental Controls Switch』를 Ver. 2.4.0 이상(2026년 3월 24일 배포)으로 업데이트해야 합니다.\nParental Controls 설정 비밀번호를 올바르게 입력했을 때 스마트폰으로 푸시 알림을 받을 수도 있습니다.\n일부 문제를 수정하고 동작의 안정성을 향상했습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "21.2.0",
+          "published_at": "2026-01-13T00:00:00+00:00",
+          "url": "https://support.nintendo.com/kr/switch/system_update/index.html",
+          "title": "21.2.0 (2026년 1월 13일 배포 시작)",
+          "changelog": "21.2.0 (2026년 1월 13일 배포 시작)\n• 몇 개의 문제점의 수정과 동작의 안정성을 향상시켰습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "21.1.0",
+          "published_at": "2025-12-09T00:00:00+00:00",
+          "url": "https://support.nintendo.com/kr/switch/system_update/index.html",
+          "title": "21.1.0 (2025년 12월 9일 배포 시작)",
+          "changelog": "21.1.0 (2025년 12월 9일 배포 시작)\n• 몇 개의 문제점의 수정과 동작의 안정성을 향상시켰습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "21.0.1",
+          "published_at": "2025-11-25T00:00:00+00:00",
+          "url": "https://support.nintendo.com/kr/switch/system_update/index.html",
+          "title": "21.0.1 (2025년 11월 25일 배포 시작)",
+          "changelog": "21.0.1 (2025년 11월 25일 배포 시작)\n다음 수정 사항을 포함하여, 몇 가지 문제를 해결하고 동작 안정성을 향상시켰습니다.\n로컬 통신을 통한 전체 전송에서, 데이터 전송 중에 Switch 측에서 오류 코드 「2011-0301」\n또는 「2168-0002」가 반복적으로 발생할 수 있는 문제를 수정했습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "21.0.0",
+          "published_at": "2025-11-11T00:00:00+00:00",
+          "url": "https://support.nintendo.com/kr/switch/system_update/index.html",
+          "title": "21.0.0 (2025년 11월 11일 배포 시작)",
+          "changelog": "21.0.0 (2025년 11월 11일 배포 시작)\nHOME 메뉴의 소프트웨어\n아이콘 상단에 표시되는 마크로 패키지판인지 다운로드판인지 구분할 수 있도록 했습니다.\n「버추얼 게임 카드」에서\n「온라인 라이선스 사용」 설정이 OFF인 경우에도 데이터 다운로드만 할 수 있도록 했습니다.\n버추얼 게임 카드를 선택하고, 「옵션」 → 「데이터 다운로드」에서 진행할 수 있습니다.\n「데이터 관리」 → 「세이브 데이터 보관」에 대해, 소프트웨어 실행 시 표시되는 안내\n내용을 조정했습니다.\n「설정」 → 「알림」 →\n「플래티넘 포인트 알림 설정」 항목명을 「Nintendo Switch Online 알림 설정」으로 변경했습니다.\n「설정」 → 「본체」 → 「Nintendo Switch 2로 통째로 전송」에서,\n「Nintendo Switch 2에서 소프트웨어 재다운로드」와 「앨범 데이터 전송」을 하지 않도록 설정할 수 있는 옵션을 추가했습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "New Feature"
+          ]
         }
       ],
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
-      }
+      },
+      "beta_health": null
     },
     {
       "id": "macbook-pro-m1",
       "name": "M1 MacBook Pro",
       "subtitle": "macOS (정식 + Beta)",
-      "category": "PC/Mac",
+      "brand": "Apple",
+      "product_family": "MacBook Pro",
+      "category": "Laptop",
+      "model_number": "MacBookPro18,3",
+      "region": null,
       "owned": true,
+      "lifecycle": "owned",
+      "firmware_supported": true,
+      "aliases": [
+        "M1 MacBook Pro",
+        "MacBook Pro M1",
+        "MacBook Pro",
+        "M1 맥북 프로",
+        "맥북 프로",
+        "macOS"
+      ],
       "adapter": "html_regex",
       "source": "https://api.ipsw.me/v4/device/MacBookPro18,3?type=ipsw",
       "latest_version": "27.2.1",
@@ -439,6 +709,61 @@
           "build": "25G76",
           "is_prerelease": false,
           "tags": []
+        },
+        {
+          "version": "26.6",
+          "published_at": "2026-07-27T18:10:49+00:00",
+          "url": "https://ipsw.me/MacBookPro18,3",
+          "title": "26.6 (25G72)",
+          "changelog": "Version 26.6 · Build: 25G72 · Status: Officially Signed (Apple)",
+          "changelog_ko": null,
+          "build": "25G72",
+          "is_prerelease": false,
+          "tags": []
+        },
+        {
+          "version": "26.5.2",
+          "published_at": "2026-06-29T17:37:48+00:00",
+          "url": "https://ipsw.me/MacBookPro18,3",
+          "title": "26.5.2 (25F84)",
+          "changelog": "Version 26.5.2 · Build: 25F84 · Status: Officially Signed (Apple)",
+          "changelog_ko": null,
+          "build": "25F84",
+          "is_prerelease": false,
+          "tags": []
+        },
+        {
+          "version": "26.5.1",
+          "published_at": "2026-06-01T17:22:20+00:00",
+          "url": "https://ipsw.me/MacBookPro18,3",
+          "title": "26.5.1 (25F80)",
+          "changelog": "Version 26.5.1 · Build: 25F80 · Status: Officially Signed (Apple)",
+          "changelog_ko": null,
+          "build": "25F80",
+          "is_prerelease": false,
+          "tags": []
+        },
+        {
+          "version": "26.5",
+          "published_at": "2026-05-11T17:28:04+00:00",
+          "url": "https://ipsw.me/MacBookPro18,3",
+          "title": "26.5 (25F71)",
+          "changelog": "Version 26.5 · Build: 25F71 · Status: Officially Signed (Apple)",
+          "changelog_ko": null,
+          "build": "25F71",
+          "is_prerelease": false,
+          "tags": []
+        },
+        {
+          "version": "26.4.1",
+          "published_at": "2026-04-09T17:35:34+00:00",
+          "url": "https://ipsw.me/MacBookPro18,3",
+          "title": "26.4.1 (25E253)",
+          "changelog": "Version 26.4.1 · Build: 25E253 · Status: Officially Signed (Apple)",
+          "changelog_ko": null,
+          "build": "25E253",
+          "is_prerelease": false,
+          "tags": []
         }
       ],
       "beta": {
@@ -453,22 +778,231 @@
         "tags": [
           "Beta"
         ],
-        "checked_at": "2026-12-12T14:44:11.831265+00:00"
+        "is_stale": false,
+        "checked_at": "2026-12-12T15:27:19.732153+00:00"
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
+      },
+      "beta_health": {
+        "id": "macbook-pro-m1-beta",
+        "name": "M1 MacBook Pro (Beta)",
+        "category": "firmware_beta",
+        "status": "healthy",
+        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "consecutive_failures": 0,
+        "error_type": null,
+        "error_message": null,
+        "collected_count": 1,
+        "rejected_count": 0,
+        "response_time_ms": 275,
+        "data_age_hours": 0.0
       }
+    },
+    {
+      "id": "playstation-5",
+      "name": "PlayStation 5",
+      "subtitle": "PS5 콘솔 시스템 소프트웨어 (Sony Korea)",
+      "brand": "Sony",
+      "product_family": "PlayStation",
+      "category": "Console",
+      "model_number": null,
+      "region": null,
+      "owned": false,
+      "lifecycle": "watching",
+      "firmware_supported": true,
+      "aliases": [
+        "PlayStation 5",
+        "PS5",
+        "PS5 Pro",
+        "플레이스테이션 5",
+        "플스5"
+      ],
+      "adapter": "html_regex",
+      "source": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+      "latest_version": "26.08-14.40.00",
+      "build": null,
+      "published_at": null,
+      "release_url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+      "title": "버전: 26.08-14.40.00",
+      "changelog": "버전: 26.08-14.40.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.\nPS5 콘솔용 이전 시스템 소프트웨어 업데이트",
+      "changelog_ko": "버전: 26.08-14.40.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.\nPS5 콘솔용 이전 시스템 소프트웨어 업데이트",
+      "is_prerelease": false,
+      "tags": [
+        "Security",
+        "Fix"
+      ],
+      "history": [
+        {
+          "version": "26.07-14.23.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.07-14.23.00",
+          "changelog": "버전: 26.07-14.23.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.",
+          "changelog_ko": "버전: 26.07-14.23.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.",
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Security",
+            "Fix"
+          ]
+        },
+        {
+          "version": "26.07-14.22.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.07-14.22.00",
+          "changelog": "버전: 26.07-14.22.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.",
+          "changelog_ko": "버전: 26.07-14.22.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.",
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Security",
+            "Fix"
+          ]
+        },
+        {
+          "version": "26.07-14.20.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.07-14.20.00",
+          "changelog": "버전: 26.07-14.20.00\n일부 화면의 메시지와 사용 편의성을 개선했습니다.",
+          "changelog_ko": "버전: 26.07-14.20.00\n일부 화면의 메시지와 사용 편의성을 개선했습니다.",
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "26.06-14.10.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.06-14.10.00",
+          "changelog": "버전: 26.06-14.10.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항을 적용했습니다.\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Security",
+            "Fix"
+          ]
+        },
+        {
+          "version": "26.06-14.00.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.06-14.00.00",
+          "changelog": "버전: 26.06-14.00.00\n기본 설정으로\nPSSR 이미지 품질 향상\n을 활성화했습니다. 시스템 소프트웨어를 업데이트하면 이 설정이 자동으로 활성화됩니다. 이 기능을 활성화하면 이전 버전의 PSSR을 지원하는 게임에도 향상된 PSSR이 적용되어 더욱 선명하고 또렷한 시각적 경험을 즐길 수 있습니다.\n이 설정을 끄려면\n[설정]\n>\n[화면 및 영상]\n>\n[영상 출력]\n>\n[PSSR 이미지 품질 향상]",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "New Feature"
+          ]
+        },
+        {
+          "version": "26.05-13.60.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.05-13.60.00",
+          "changelog": "버전: 26.05-13.60.00\n일부 화면의 메시지와 사용 편의성을 개선했습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "26.04-13.42.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.04-13.42.00",
+          "changelog": "버전: 26.04-13.42.00\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "26.04-13.40.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.04-13.40.00",
+          "changelog": "버전: 26.04-13.40.00\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix"
+          ]
+        },
+        {
+          "version": "26.03-13.20.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.03-13.20.00",
+          "changelog": "버전: 26.03-13.20.00\n메시지 반응에 사용할 수 있는 이모티콘이 추가되었습니다.\n일부 화면의 메시지와 사용 편의성을 개선했습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "26.02-13.00.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.02-13.00.00",
+          "changelog": "버전: 26.02-13.00.00\nPS5 Pro에서 PSSR(PlayStation Spectral Super Resolution)을 개선했습니다. 지원되는 게임에서 더욱 선명하고 깨끗한 화질을 즐길 수 있습니다.\n개선된 모델을 사용하지 않는 PSSR 호환 게임에 대해 개선된 PSSR 모델을 활성화하려면\n[설정]\n>\n[화면 및 영상]\n>\n[영상 출력]\n>\n[PSSR 이미지 품질 향상]\n으로 이동하세요.\n이 기능은 PS5 Pro에서만 사용할 수 있습니다.",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix",
+            "New Feature"
+          ]
+        }
+      ],
+      "beta": null,
+      "health": {
+        "status": "ok",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "consecutive_failures": 0,
+        "error": null
+      },
+      "beta_health": null
     },
     {
       "id": "zmk-firmware",
       "name": "커스텀 키보드 (ZMK)",
       "subtitle": "GitHub Releases · 프리릴리즈 포함",
-      "category": "Keyboard",
+      "brand": "ZMK",
+      "product_family": "ZMK Firmware",
+      "category": "Other",
+      "model_number": null,
+      "region": null,
       "owned": false,
+      "lifecycle": "untracked",
+      "firmware_supported": true,
+      "aliases": [
+        "ZMK",
+        "ZMK Firmware",
+        "커스텀 키보드"
+      ],
       "adapter": "github_release",
       "source": "zmkfirmware/zmk",
       "latest_version": "v0.3.0",
@@ -528,18 +1062,30 @@
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
-      }
+      },
+      "beta_health": null
     },
     {
       "id": "openwrt-router",
       "name": "OpenWrt 공유기 펌웨어",
       "subtitle": "GitHub Releases · RC/Beta 포함",
+      "brand": "OpenWrt",
+      "product_family": "OpenWrt",
       "category": "Network",
+      "model_number": null,
+      "region": null,
       "owned": false,
+      "lifecycle": "untracked",
+      "firmware_supported": true,
+      "aliases": [
+        "OpenWrt",
+        "공유기 펌웨어"
+      ],
       "adapter": "github_release",
       "source": "openwrt/openwrt",
       "latest_version": "v25.12.6",
@@ -561,7 +1107,7 @@
           "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
           "title": "v24.10.8",
           "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nThis release fixes many security issues, several of them remotely triggerable in network services that are enabled by default. We strongly recommend everyone to upgrade.\r\n\r\nThe OpenWrt 24.10 series is in security maintenance (only security problems are fixed), with end of life (EoL) projected for September 2026. We recommend migrating to OpenWrt 25.12 before then.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nMain changes between OpenWrt 24.10.7 and OpenWrt 24.10.8\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.8](https://openwrt.org/releases/24.10/changelog-24.10.8) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * odhcpd (DHCPv6/DHCPv4/RA server, enabled by default): multiple vulnerabilities reachable by a network-adjacent, unauthenticated attacker were fixed:\r\n    * CVE-2026-53921 (Critical): stack buffer overflow in the DHCPv6 IA reply serialization, triggerable with crafted DHCPv6 REQUEST packets.\r\n      https://github.com/openwrt/odhcpd/security/advisories/GHSA-7fwx-hhrg-3496\r\n    * Reconfigure-Accept stack buffer overflow (High, no CVE assigned): the Reconfigure-Accept reply block wrote 36 bytes into the response buffer without checking the remaining space, leading to a pre-auth out-of-bounds write.\r\n      https://github.com/openwrt/openwrt/security/advisories/GHSA-q6wx-p68j-chp9\r\n    * CVE-2026-53918 (High): use-after-free through a dangling first-lease pointer in the DHCPv6 IA handler.\r\n      https://github.com/openwrt/odhcpd/securi...",
-          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며, 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
+          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -627,23 +1173,111 @@
             "Fix",
             "New Feature"
           ]
+        },
+        {
+          "version": "v25.12.2",
+          "published_at": "2026-03-27T13:52:28+00:00",
+          "url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.2",
+          "title": "v25.12.2",
+          "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the second service release of the OpenWrt 25.12 stable series.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=25.12.2\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/25.12.2/targets/\r\n\r\n\r\nMain changes between OpenWrt 25.12.1 and OpenWrt 25.12.2\r\n=========================================================\r\n\r\nOnly the main changes are listed below. See the [full changelog](https://openwrt.org/releases/25.12/changelog-25.12.2) for details.\r\n\r\n\r\nDevice support\r\n==============\r\n\r\n  * airoha: rename kernel module `kmod-pwm-an7581` to `kmod-pwm-airoha` — users with this module explicitly installed need to reinstall under the new name\r\n  * apm821xx: fix U-Boot environment definitions for NETGEAR WNDR4700, Western Digital MyBookLive, Meraki MR24 and Meraki MX60; fix PCIe boot failure on Meraki MX60\r\n  * ath79: fix initramfs boot for Huawei AP5030DN and AP6010DN\r\n  * ath79: fix VLAN CPU port tagging on 2-CPU-port devices (affects several dual-CPU switch configurations)\r\n  * ath79: remove incorrectly included WiFi packages from Mikrotik RB750r2 (device has no WiFi hardware)\r\n  * ipq40xx: fix ART partition name for Linksys Velop WHW03 V1 — restores correct WiFi calibration data access\r\n  * ipq40xx: fix MAC address reading for Linksys devices using eMMC-based NVMEM\r\n  * lantiq: xrx200: fix failsafe mode on BT HomeHub 5A — LAN ports 1 & 2 now work correctly in failsafe (https://github.com/openwrt/openwrt/issues/22480)\r\n  * mediatek: Bananapi BPI-R4: fix SFP+ electric module support — modules that stopped working after a snapshot upgrade are now functional again (https://github.com/openwrt/openwrt/issues/19878)\r\n  * ramips: fix kernel decompress error that bricked ELECOM WRC-X1800GS on 25.12.0 (https://github.com/openwrt/openwrt/issues/22270)\r\n  * ramips: fix initramfs kernel load address for TP-Link EAP61...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "v25.12.1",
+          "published_at": "2026-03-18T23:07:38+00:00",
+          "url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.1",
+          "title": "v25.12.1",
+          "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the first service release of the OpenWrt 25.12 stable series.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=25.12.1\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/25.12.1/targets/\r\n\r\n\r\nMain changes between OpenWrt 25.12.0 and OpenWrt 25.12.1\r\n=========================================================\r\n\r\nOnly the main changes are listed below. See the [full changelog](https://openwrt.org/releases/25.12/changelog-25.12.1) for details.\r\n\r\n\r\nSecurity fixes\r\n==============\r\n\r\nOpenWrt components (Trail of Bits audit, February 2026):\r\n  * CVE-2026-30871: Stack buffer overflow in umdns DNS PTR query handling (HIGH)\r\n  * CVE-2026-30872: Stack buffer overflow in umdns IPv6 reverse DNS lookup (HIGH)\r\n  * CVE-2026-30873: Memory leak in jsonpath when processing strings, labels, and regexp tokens (LOW)\r\n  * CVE-2026-30874: Command execution via PATH environment variable filter bypass in procd (LOW)\r\n\r\nLuCI:\r\n  * CVE-2026-32721: Possible XSS attack via malicious SSID in LuCI WiFi scan modal (HIGH)\r\n\r\nAdditional hardening from the same Trail of Bits audit (no CVE assigned):\r\n  * odhcpd: fix stack buffer overflow in DHCPv6 Identity Association logging\r\n  * procd: fix out-of-bounds write in cgroup path building and cgroup rule application\r\n\r\n\r\nDevice support\r\n==============\r\n\r\n  * airoha: fix EN7581 PCIe initialization and add x2 (2-lane) link support — improves PCIe reliability and unlocks full bandwidth for affected devices\r\n  * ath79: TP-Link RE355 v1, RE450 v1/v2: fix partition alignment to prevent configuration loss on sysupgrade\r\n  * ipq40xx: Devolo Magic 2 WiFi next: enable device support\r\n  * ipq40xx: re-enable MeshPoint.One target\r\n  * ipq806x: AP3935: fix U-Boot NVMEM layout\r\n  * lantiq: fix GPIO expander clock (gpio-stp-xway) — restores correct LED and GPIO behaviour on affected devices\r\n  * lan...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Security",
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "v24.10.6",
+          "published_at": "2026-03-18T23:07:16+00:00",
+          "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.6",
+          "title": "v24.10.6",
+          "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.6\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.6/targets/\r\n\r\nMain changes between OpenWrt 24.10.5 and OpenWrt 24.10.6\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.6](https://openwrt.org/releases/24.10/changelog-24.10.6) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nOpenWrt components (Trail of Bits audit, February 2026):\r\n  * CVE-2026-30871: Stack buffer overflow in umdns DNS PTR query handling (HIGH)\r\n  * CVE-2026-30872: Stack buffer overflow in umdns IPv6 reverse DNS lookup (HIGH)\r\n  * CVE-2026-30873: Memory leak in jsonpath when processing strings, labels, and regexp tokens (LOW)\r\n  * CVE-2026-30874: Command execution via PATH environment variable filter bypass in procd (LOW)\r\n\r\nLuCI:\r\n  * CVE-2026-32721: Possible XSS attack via malicious SSID in LuCI WiFi scan modal (MEDIUM)\r\n\r\nOpenSSL:\r\n  * openssl: update to 3.0.19, fixing multiple security vulnerabilities\r\n\r\nDevice support\r\n===========\r\n\r\n  * airoha: an7581: fix switch port and LED functionality\r\n  * ath79: CF-EW71 v2: fix MAC address assignment\r\n  * imx: Gateworks Venice GW72xx-2x, GW73xx-2x, GW75xx-0x, GW75xx-2x: add sysupgrade support\r\n  * ipq40xx: ASUS Lyra: fix reading of WiFi calibration data\r\n  * lantiq: fix GPIO expander clock, restoring correct LED and GPIO behaviour on affected devices\r\n  * mediatek: Banana Pi BPi-R3: fix PWM fan speed control — medium cooling level now works correctly\r\n  * mediatek: Cudy AP3000 v1, Cudy WR3000H: fix Ethernet connectivity on units with a Motorcomm PHY\r\n  * mediatek: Cudy M3000, ramips: Cudy AP1300 Outdoor: fix incorrect Ethernet port assignment\r\n  * mediatek: Cudy WR3000P: enable USB 3.0 support in default fir...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Security",
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "v25.12.0",
+          "published_at": "2026-03-05T22:14:07+00:00",
+          "url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.0",
+          "title": "v25.12.0",
+          "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the first stable release of the OpenWrt 25.12 stable series.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org?version=25.12.0\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/25.12.0/targets/\r\n\r\n\r\nHighlights in OpenWrt 25.12\r\n===========================\r\n\r\nOpenWrt 25.12.0 incorporates over 4700 commits since branching the previous OpenWrt 24.10 release and has been under development for over one year.\r\n\r\nOnly the main changes are listed below.  See [changelog-25.12.0](https://openwrt.org/releases/25.12/changelog-25.12.0) for the full changelog.\r\n\r\nHonoring Dave Täht\r\n==================\r\n\r\nOpenWrt 25.12 is named Dave's Guitar to honor Dave Täht, who sadly passed away on April 1, 2025.\r\n\r\nDave played a key role in reducing bufferbloat and improving network latency in OpenWrt and across the wider internet. His work made networks faster, more responsive, and more reliable for millions of users.\r\n\r\nThis release is dedicated to his memory and lasting impact on the networking community.\r\n\r\n\r\nGeneral changes\r\n===============\r\n\r\nThe hardware requirements did not change significantly. Most devices supported by OpenWrt 24.10 are also supported in OpenWrt 25.12.\r\n\r\n\r\nSwitch package manager from opkg to apk\r\n=======================================\r\n\r\nOpenWrt has transitioned from the traditional **opkg** package manager to **apk** (Alpine Package Keeper).\r\n\r\nThis change brings several advantages:\r\n  * apk is still maintained; the OpenWrt opkg fork is no longer maintained.\r\n\r\napk supports most features of opkg. Only very few package names changed. The command line arguments of apk are different from the command line arguments of opkg.\r\n\r\nFor users migrating existing systems, an official [opkg to apk cheatsheet](https://openwrt.org/docs/guide-user/additional-software/opkg-to-apk-cheatsheet) is available to ease the...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "New Feature"
+          ]
+        },
+        {
+          "version": "v25.12.0-rc5",
+          "published_at": "2026-02-20T01:00:03+00:00",
+          "url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.0-rc5",
+          "title": "v25.12.0-rc5",
+          "changelog": "The OpenWrt community is proud to announce the fifth release candidate of the OpenWrt 25.12 stable series.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org?version=25.12.0-rc5\r\n \r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/25.12.0-rc5/targets/\r\n\r\nPlease test this version\r\n========================\r\n\r\nThis is not the final version, this is a test version. Please report problems and bugs in our [issue tracker](https://github.com/openwrt/openwrt/issues).\r\n\r\n\r\nHighlights in OpenWrt 25.12\r\n===========================\r\n\r\nOpenWrt 25.12.0-rc5 incorporates over 4600 commits since branching the previous OpenWrt 24.10 release and has been under development for over one year.\r\n\r\nOnly the main changes are listed below.  See [changelog-25.12.0-rc5](https://openwrt.org/releases/25.12/changelog-25.12.0-rc5) for the full changelog.\r\n\r\n\r\nGeneral changes\r\n===============\r\n\r\nThe hardware requirements did not change significantly, most devices supported by OpenWrt 24.10 should also work with OpenWrt 25.12.\r\n\r\n\r\nSwitch package manager from opkg to apk\r\n=======================================\r\n\r\nOpenWrt has transitioned from the traditional **opkg** package manager to **apk** (Alpine Package Keeper).\r\n\r\nThis change brings several advantages:\r\n  * apk is still maintained, the OpenWrt opkg fork was not maintained any more.\r\n\r\napk supports most features of opkg. Only very few package names changed. The command line arguments of apk are different from the command line arguments of opkg. \r\n\r\nFor users migrating existing systems, an official [opkg to apk cheatsheet](https://openwrt.org/docs/guide-user/additional-software/opkg-to-apk-cheatsheet) is available to ease the transition and map common workflows.\r\n\r\n\r\nIntegration of attended sysupgrade\r\n==================================\r\n\r\nThe [attended sysupgrade](https://openwrt.org/docs/guide-user/installation/attended.sysupgrade)...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "Fix",
+            "New Feature"
+          ]
         }
       ],
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
-      }
+      },
+      "beta_health": null
     },
     {
       "id": "bazzite-umpc",
       "name": "Bazzite (UMPC / Handheld OS)",
       "subtitle": "Steam Deck · ROG Ally · Legion Go",
+      "brand": "Universal Blue",
+      "product_family": "Bazzite",
       "category": "Handheld",
+      "model_number": null,
+      "region": null,
       "owned": false,
+      "lifecycle": "untracked",
+      "firmware_supported": true,
+      "aliases": [
+        "Bazzite",
+        "SteamOS",
+        "Steam Deck",
+        "ROG Ally",
+        "Legion Go",
+        "UMPC"
+      ],
       "adapter": "github_release",
       "source": "ublue-os/bazzite",
       "latest_version": "testing-45.20261211",
@@ -695,7 +1329,7 @@
           "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261209.1",
           "title": "unstable-45.20261209.1: Unstable (F45.20261209, #0d6a140)",
           "changelog": "This is an automatically generated changelog for release `unstable-45.20261209.1`.\n\nFrom previous `unstable` version `unstable-45.20261209` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc5.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[0d6a140](https://github.com/ublue-os/bazzite/commit/0d6a140764e0d98fb3cb90c488b853ae5b6d04c2)** | fix: Preinstall gamescope vulkan layer flaptak Fixes #6519 | Kyle Gospodnetich |\n| **[0a83129](https://github.com/ublue-os/bazzite/commit/0a83129023538b0680319911e5e6b988d7a0c033)** | chore: Update flatpaks in ISO | Kyle Gospodnetich |\n| **[143dc5c](https://github.com/ublue-os/bazzite/commit/143dc5cc6815d09e4609419508239bb4e8d9d528)** | fix(jupiter-hw-support): don't automount disks managed by /etc/fstab (#6505) | kjames2001 |\n| **[3c1e766](https://github.com/ublue-os/bazzite/commit/3c1e76679261d2b51ef920c83496aeceedb5f51d)** | fix(plymouth): wait for user session before shutdown splash (#6511) (#6528) | Quinn! |\n| **[6caa660](https://github.com/ublue-os/bazzite/commit/6caa660b0a09139975abf5bcba4ec90afab80275)** | chore(deps): update system_files/desktop/silverblue/usr/share/gnome-shell/extensions/logomenu@aryan_k digest to 0d1765c | ubot-7274[...",
-          "changelog_ko": "이것은 'unstable-45.20261209.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 '불안정' 버전 'unstable-45.20261209'에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.6-ogc5.1 |\n| **커널(Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.1-2 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261002git.08e65a6-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 해당 없음 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-1 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)**...",
+          "changelog_ko": "이것은 'unstable-45.20261209.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `불안정` 버전 `unstable-45.20261209`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.6-ogc5.1 |\n| **커널(Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.1-2 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261002git.08e65a6-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 해당 없음 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-1 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)**...",
           "build": null,
           "is_prerelease": true,
           "tags": [
@@ -731,23 +1365,107 @@
             "Beta",
             "New Feature"
           ]
+        },
+        {
+          "version": "unstable-45.20261207.3",
+          "published_at": "2026-12-08T01:03:55+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261207.3",
+          "title": "unstable-45.20261207.3: Unstable (F45.20261207, #3abd1a5)",
+          "changelog": "This is an automatically generated changelog for release `unstable-45.20261207.3`.\n\nFrom previous `unstable` version `unstable-45.20261207.2` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc5.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[3abd1a5](https://github.com/ublue-os/bazzite/commit/3abd1a5fcc9c2206542cb1959fdb7d2ebce3d318)** | chore(deps): update system_files/desktop/silverblue/usr/share/gnome-shell/extensions/logomenu@aryan_k digest to 0d1765c (#6530) | ubot-7274[bot] |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase unstable\n# For this specific image:\nbazzite-rollback-helper rebase unstable-45.20261207.3\n```",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "unstable-45.20261207.2",
+          "published_at": "2026-12-07T21:24:06+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261207.2",
+          "title": "unstable-45.20261207.2: Unstable (F45.20261207, #0bb1f82)",
+          "changelog": "This is an automatically generated changelog for release `unstable-45.20261207.2`.\n\nFrom previous `unstable` version `unstable-45.20261207.1` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc4.1 ➡️ 7.3.6-ogc5.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[0bb1f82](https://github.com/ublue-os/bazzite/commit/0bb1f82b2e39db3ba7a99098e4dbdefdeb6fef3f)** | feat: Update kernel to v7.3.6-ogc5 | Kyle Gospodnetich |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | bpfrag | 0.18.4-1 | 0.18.6-1 |\n| 🔄 | kmod-sc0710 | 0^20261129git.a390c05-1 | 0^20261206git.64b1fbe-1 |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase unstable\n# For this specific image:\nbazzite-rollback-helper rebase unstable-45.20261207.2\n```",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "unstable-45.20261207.1",
+          "published_at": "2026-12-07T06:24:25+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261207.1",
+          "title": "unstable-45.20261207.1: Unstable (F45.20261207, #5a39abe)",
+          "changelog": "This is an automatically generated changelog for release `unstable-45.20261207.1`.\n\nFrom previous `unstable` version `unstable-45.20261207` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc4.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[5a39abe](https://github.com/ublue-os/bazzite/commit/5a39abe067de083b51649c068027be49a6010636)** | feat(iso): add memtest86+ (#6524) | renner |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | davs2-libs | 1.7^20220903gitb41cf11-7 | 1.7-2.20220903gitb41cf11 |\n| 🔄 | gnutls | 3.8.13-3 | 3.8.14-1 |\n| 🔄 | kernel-tools | 7.3.7-300 | 7.3.8-300 |\n| 🔄 | kvazaar-libs | 2.3.2-1 | 2.3.2-3 |\n| 🔄 | libxavs | 0.1.55~20110821svnr55-3 | 0.1.55^20110821svnr55-2 |\n| 🔄 | lutris | 0.5.22-5 | 0.5.23-2 |\n| 🔄 | selinux-policy | 45.27-1 | 45.28-1 |\n| 🔄 | xavs2-libs | 1.4-2 | 1.4-1.20190422giteae1e8b |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase unstable\n# For this specific image:\nbazzite-rollback-helper rebase unstable-45.20261207.1\n```",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "unstable-45.20261207",
+          "published_at": "2026-12-07T02:33:31+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261207",
+          "title": "unstable-45.20261207: Unstable (F45.20261207, #924340e)",
+          "changelog": "This is an automatically generated changelog for release `unstable-45.20261207`.\n\nFrom previous `unstable` version `unstable-45.20261206` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc4.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[924340e](https://github.com/ublue-os/bazzite/commit/924340efd05423211a460ddf516a6e313c011ec3)** | fix(waydroid): install the NVIDIA stack on init and hide the GPU menu (#6525) | Cloudless Lourenço |\n| **[99d6485](https://github.com/ublue-os/bazzite/commit/99d64851a1d8b0eadc703f946c75784ad69b09de)** | chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 24e334c (#6514) | ubot-7274[bot] |\n| **[2ef112c](https://github.com/ublue-os/bazzite/commit/2ef112cd3671d0e5a29c240198d5755e2cea8ac1)** | fix: drop NVIDIA warning from check-anticheat (#6521) | Ted O'Hayer |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase unstable\n# For this specific image:\nbazzite-rollback-helper rebase unstable-45.20261207\n```",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "testing-45.20261207.1",
+          "published_at": "2026-12-07T06:27:44+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261207.1",
+          "title": "testing-45.20261207.1: Testing (F45.20261207, #5a39abe)",
+          "changelog": "This is an automatically generated changelog for release `testing-45.20261207.1`.\n\nFrom previous `testing` version `testing-45.20261207` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc4.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.84.0-4 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[5a39abe](https://github.com/ublue-os/bazzite/commit/5a39abe067de083b51649c068027be49a6010636)** | feat(iso): add memtest86+ (#6524) | renner |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | davs2-libs | 1.7^20220903gitb41cf11-7 | 1.7-2.20220903gitb41cf11 |\n| 🔄 | gnutls | 3.8.13-3 | 3.8.14-1 |\n| 🔄 | kernel-tools | 7.3.7-300 | 7.3.8-300 |\n| 🔄 | kvazaar-libs | 2.3.2-1 | 2.3.2-3 |\n| 🔄 | libxavs | 0.1.55~20110821svnr55-3 | 0.1.55^20110821svnr55-2 |\n| 🔄 | lutris | 0.5.22-5 | 0.5.23-2 |\n| 🔄 | selinux-policy | 45.27-1 | 45.28-1 |\n| 🔄 | xavs2-libs | 1.4-2 | 1.4-1.20190422giteae1e8b |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase testing\n# For this specific image:\nbazzite-rollback-helper rebase testing-45.20261207.1\n```",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "New Feature"
+          ]
         }
       ],
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
-      }
+      },
+      "beta_health": null
     },
     {
       "id": "home-assistant-core",
       "name": "Home Assistant Core",
       "subtitle": "스마트홈 허브 · Beta 포함",
+      "brand": "Home Assistant",
+      "product_family": "Home Assistant",
       "category": "Smart Home",
+      "model_number": null,
+      "region": null,
       "owned": false,
+      "lifecycle": "untracked",
+      "firmware_supported": true,
+      "aliases": [
+        "Home Assistant",
+        "홈 어시스턴트",
+        "스마트홈 허브"
+      ],
       "adapter": "github_release",
       "source": "home-assistant/core",
       "latest_version": "2026.12.2",
@@ -768,7 +1486,7 @@
           "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
           "title": "2026.12.1",
           "changelog": "- Bump bosch-shc-camera-client to 0.8.3 ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (dependency)\r\n- Update ghcr.io/alexxit/go2rtc Docker tag to v1.10.0 (@renovatebot - [#195428]) ([go2rtc docs]) (dependency)\r\n- Log the reason when the Bosch Smart Camera list request fails ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- Fix missing SwitchBot Cloud remotes ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- Show the Shelly logo on media browser folders ([@balloob] - [#196251]) ([shelly docs])\r\n- Remove empty street names from Waze Travel Time filters ([@cpruijsen] - [#196334]) ([waze_travel_time docs])\r\n- Recover iCloud sessions rejected during setup ([@timlaing] - [#194535]) ([icloud docs])\r\n- Restore template cover tilt options ([@Petro31] - [#196133]) ([template docs])\r\n- Bump aioproxmox for ProxmoxVE to 0.2.0 ([@CoMPaTech] - [#195276]) ([proxmoxve docs]) (dependency)\r\n- Bump aioproxmox to 0.2.1 ([@CoMPaTech] - [#196350]) ([proxmoxve docs]) (dependency)\r\n- Handle every tool call delta in a llama.cpp stream chunk ([@cpruijsen] - [#195880]) ([llama_cpp docs])\r\n- Create Teslemetry grid services power sensor from site info ([@Bre77] - [#195950]) ([teslemetry docs])\r\n- Only prefix KNX suggestion names shared between devices ([@farmio] - [#196301]) ([knx docs])\r\n- Fix eufy light and switch power state type for protobuf v7 ([@jlclarkrx] - [#196231]) ([eufy docs])\r\n- Bump aiohue to 4.9.3 ([@marcelveldt] - [#196233]) ([hue docs]) (dependency)\r\n- Fix RuntimeError on Motionblinds close ([@starkillerOG] - [#196364]) ([motion_blinds docs])\r\n- Fix minimum brightness step value in light action selector ([@chvogel] - [#196227]) ([light docs])\r\n- Fetch older Withings readings for sensors without a value ([@somansch] - [#196207]) ([withings docs])\r\n- Add invalid_auth exception translation to Nintendo Parental Controls ([@joostlek] - [#196375]) ([nintendo_parental_controls docs])\r\n- Allow setting up the Telldus Live local API again ([@gjohansson-ST] - [#19649...",
-          "changelog_ko": null,
+          "changelog_ko": "- bosch-shc-camera-client를 0.8.3으로 변경합니다. ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (종속성)\r\n- ghcr.io/alexxit/go2rtc Docker 태그를 v1.10.0으로 업데이트합니다. (@renovatebot - [#195428]) ([go2rtc docs]) (종속성)\r\n- Bosch Smart Camera 목록 요청이 실패한 이유를 기록합니다. ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- 누락된 SwitchBot Cloud 리모컨 수정 ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- 미디어 브라우저 폴더에 Shelly 로고 표시([@balloob] - [#196251]) ([shelly docs])\r\n- Waze 이동 시간 필터에서 빈 거리 이름을 제거합니다. ([@cpruijsen] - [#196334]) ([waze_travel_time docs])\r\n- 설정 중에 거부된 iCloud 세션 복구 ([@timlaing] - [#194535]) ([icloud docs])\r\n- 템플릿 표지 기울기 옵션 복원 ([@Petro31] - [#196133]) ([템플릿 문서])\r\n- ProxmoxVE용 aioproxmox를 0.2.0으로 변경합니다. ([@CoMPaTech] - [#195276]) ([proxmoxve docs]) (에 따라 다름...",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -831,16 +1549,302 @@
           "tags": [
             "Beta"
           ]
+        },
+        {
+          "version": "2026.12.0b4",
+          "published_at": "2026-12-01T23:54:35+00:00",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b4",
+          "title": "2026.12.0b4",
+          "changelog": "- Bump aiohpprinter to 3.7.1 (@chemelli74 - #195588)\r\n- Record interrupted wake word verification in Assist run traces (@balloob - #195373)\r\n- Fix setting the tilt position of acmeda covers (@epenet - #195520)\r\n- Clamp Prana fan percentage to 100 (@prana-dev-official - #195546)\r\n- Fix unload callback leak in Squeezebox player discovery (@peteS-UK - #195036)\r\n- Fix HomeKit camera audio packet size for remote streaming (@virgafox - #195591)\r\n- Fix first here_travel_time reading after startup (@eifinger - #195457)\r\n- Bump pytouchlinesl to 0.6.2 (@jnsgruk - #195491)\r\n- Bump aioamazondevices to 18.0.04 (@jamesonuk - #195604)\r\n- Reload Xbox only on subentry change (@scardus - #181228)\r\n- Power on LED BLE lights before setting colour or brightness (@8none1 - #194147)\r\n- Update frontend to 20261125.2 (@bramkragten - #195624)\r\n- Bump aiowebostv to 2.0.1 (@thecode - #195629)\r\n- Set assumed state on webOS TV screen switch (@thecode - #195630)\r\n- Fix homee light always reporting HS color mode (@surajvelip - #189297)\r\n- Make the Overkiz tilt-only venetian blind a tilt cover (@bramkragten - #194732)\r\n- Assume the state of Overkiz covers without state feedback (@bramkragten - #194737)\r\n- Send removed attributes and entities to ESPHome as None (@balloobbot - #195189)\r\n- Retry AlarmDecoder connects that fail on the first write (@pleasantone - #195709)\r\n- Fix stale restored here_travel_time readings (@eifinger - #195671)\r\n- Only reload switchbot config entries when options change (@joostlek - #195701)\r\n- Add capabilities to entity selector filter and use it for button triggers (@arturpragacz - #194794)\r\n- Bump midea-local to 15.4.0 (@chemelli74 - #195804)\r\n- Refresh MQTT YAML issues by a list of issue prefixes (@jbouwh - #195801)\r\n- Fix isinstance checks with deprecated UndefinedType alias (@arturpragacz - #195803)\r\n- Warn about deprecated constants only once per caller (@arturpragacz - #195805)\r\n- Refresh the deprecated tilt values issue of MQTT cover on reload (@jbouwh - #195809)...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "2026.12.0b3",
+          "published_at": "2026-11-30T12:19:02+00:00",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b3",
+          "title": "2026.12.0b3",
+          "changelog": "- Fix timing in WLED websocket shutdown test (@balloob - #194652)\r\n- Bump aioanylist to 1.0.3 (@BookCatKid - #194659)\r\n- Mark LOQED entities unavailable when the lock is offline (@mikewoudenberg - #190256)\r\n- Bump devialet to 1.6.0 (@fwestenberg - #194713)\r\n- Close BleBox 180 degree slats to the nearest closed end (@bkobus-bbx - #194689)\r\n- Use the legacy gateway login for Teslemetry Gateway 1 sites (@Bre77 - #194397)\r\n- Bump midea-local to 15.3.0 (@rokam - #194771)\r\n- Bump habluetooth to 7.2.0 and dbus-fast to 5.2.0 (@thecode - #194828)\r\n- Bump aioshelly to 14.6.1 (@thecode - #194835)\r\n- Use the Deluge daemon version as device software version (@frenck - #190500)\r\n- Close the temporary webOS TV connection in the config flow (@thecode - #194823)\r\n- Fix Victron GX discovery during disconnect (@tomer-w - #194809)\r\n- Log a rejected failsafe at Keba setup (@skolima - #194796)\r\n- Bump ZHA to 2.5.1 (@TheJulianJES - #194853)\r\n- Fix the webOS TV options flow without a TV connection or selected sources (@thecode - #194848)\r\n- Fix Electricity Maps reauth validating the API key against the home location (@VIKTORVAV99 - #194856)\r\n- Allow configured Marantz receivers to connect in standby (@balloob - #194657)\r\n- Bump aiolibrenms to 0.0.5 (@mib1185 - #194861)\r\n- Bump py-synologydsm-api to 2.12.2 (@mib1185 - #194855)\r\n- Fix Home Connect unload after an appliance is depaired (@frenck - #194831)\r\n- Stop the InfluxDB writer thread when Home Assistant stops (@frenck - #194843)\r\n- Group UniFi firewall policy entities under a child device per policy (@bhamiltoncx - #194557)\r\n- Revert \"Add Music Assistant sleep timer time entity\" (@fmunkes - #194896)\r\n- Bump glances-api to 0.11.0 (@olliemaller - #194927)\r\n- Bump aiowebostv to 2.0.0 (@thecode - #194891)\r\n- Use atmospheric pressure device class for Aranet pressure sensor (@thecode - #194908)\r\n- Only log intent handling error tracebacks when debugging (@rccoleman - #194866)\r\n- Read back the Intesis modbus gateway right after a write (@TimoP...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "2026.12.0b2",
+          "published_at": "2026-11-26T17:25:26+00:00",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b2",
+          "title": "2026.12.0b2",
+          "changelog": "- Add tilt angles and positions to MQTT cover (@jbouwh - #194600)\r\n- Bump python-homewizard-energy to 10.4.0 (@lexpostma - #194728)\r\n- Use the action field enums in template (@epenet - #194683)\r\n- Set quality scale to gold in Météo-France (@piitaya - #194410)\r\n- Log the cause of a translated evohome setup error, not its key (@zxdavb - #194730)\r\n- Bump matter-python-client to 1.6.1 (@TheJulianJES - #194734)\r\n- Abort Overkiz Zeroconf discovery without a gateway PIN (@KainanP - #194723)\r\n- Fix Melnor RSSI sensor with Bleak 1.0 (@KainanP - #194607)\r\n- Don't suggest KNX channels that already have an entity of the platform (@farmio - #194720)\r\n- Don't reload Overkiz when a rebooted gateway re-announces its devices (@ppuetsch - #193278)\r\n- Fix automation setup failing on a null key in a YAML automation (@arturpragacz - #194740)\r\n- Retry Pushbullet setup on network errors (@mabhub - #194764)\r\n- Bump pynintendoparental to 2.7.1 (@theSiegs - #194805)\r\n- Load every page of the Google calendar list (@cpruijsen - #194791)\r\n- Write Slide Local cover state after commands (@FrankTub - #194442)\r\n- Update HomeKit security system valid values in place (@mattias-arrelid - #189591)\r\n- Report failed and timed-out SMLIGHT firmware updates (@CutSnake01 - #193741)\r\n- Update frontend to 20261125.1 (@bramkragten - #194827)",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "Security",
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "2026.12.0b1",
+          "published_at": "2026-11-26T08:54:19+00:00",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b1",
+          "title": "2026.12.0b1",
+          "changelog": "- Check keyring imported on KNX reconfigure against the configured gateway (@farmio - #194201)\r\n- Fix A Better Routeplanner garage test with disabled voltage sensor (@joostlek - #194563)\r\n- Update qBittorrent diagnostics snapshot (@joostlek - #194564)\r\n- Allow loading MQTT certificates from files and add client certificate expiry repairs (@jbouwh - #190476)\r\n- Revert \"Add Bambu Lab integration (#192828)\" (@joostlek - #194580)\r\n- Validate the hvac modes in the MQTT climate config (@jbouwh - #194551)\r\n- Use Undefined instead of the deprecated alias in template light (@gjohansson-ST - #194581)\r\n- Set the tilt positions of Velux blinds (@piitaya - #194419)\r\n- Only publish the Electra Smart state that a fetch confirmed (@noamokman - #194566)\r\n- Add missing icon for Matter commodity price sensor (@lboue - #194604)\r\n- Only apply backup retention to backup locations that are switched on (@matthiasdebaat - #192788)\r\n- Fix the list of effects for the Shelly ledstrip component (@bieniu - #194610)\r\n- Fall back to the battery's own cycle count for Roomba battery cycles (@natekspencer - #194605)\r\n- Add missing effect name for the Shelly ledstrip component (@bieniu - #194620)\r\n- Bump intents (@synesthesiam - #194619)\r\n- Bump `simplisafe-python` to fix stale sessions (@rlippmann - #185750)\r\n- Disconnect SolarEdge Modbus link when a poll fails (@tronikos - #191566)\r\n- Skip SolarEdge Modbus attachment checks when polling is disabled (@tronikos - #191774)\r\n- Don't reconnect the WLED WebSocket while Home Assistant stops (@joe-meyer - #193015)\r\n- Fix WLED entities staying available after the WebSocket closes (@isaacrushworth2002 - #188756)\r\n- Refresh Elgato state right after each command (@enguar80 - #192129)\r\n- Settle SolarEdge Modbus battery probes when storage control is silent (@tronikos - #191778)\r\n- Bump pysnooz to 0.11.1 (@AustinBrunkhorst - #194597)\r\n- Release the response in system health URL reachability check (@xenjke - #193763)\r\n- Fix generic thermostat restart after max cyc...",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "Fix",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "2026.12.0b0",
+          "published_at": "2026-11-25T18:26:20+00:00",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.0b0",
+          "title": "2026.12.0b0",
+          "changelog": "Beta release notes can be found here: https://rc.home-assistant.io/latest-release-notes\r\n\r\nPlease note that these release notes are a work in progress. 👷‍♀️ We will be completing them over the next couple of days. Not all features might be final yet, and some features _**may not** make it into the final release_.\r\n\r\n---\r\n\r\n**Want to help test the beta?** Awesome! ❤️ We have documented how you [can join our beta channel and install the beta here](https://www.home-assistant.io/common-tasks/os/#running-a-beta-version).\r\n\r\nWhile running the beta, we highly recommend joining our _#beta_ channel on the [Home Assistant Discord chat](https://www.home-assistant.io/join-chat)! 💬 Most developers and beta testers are in this channel during the beta period to share experiences, ideas, and iterate over new features, fine-tuning them before the final release. It's a really fun place to hang out. 😎\r\n\r\n**Reporting issues**: As this is a beta test, you might encounter unexpected behavior or issues. 🐞 We use the GitHub issue tracker to track beta issues. You can find our issue trackers and the reported issues during beta here:\r\n\r\n- [Report(ed) beta **dashboards/UI/frontend** issues](https://github.com/home-assistant/frontend/milestone/151)\r\n- [Report(ed) beta **integrations/automations/backend/core** issues](https://github.com/home-assistant/core/milestone/851)\r\n- [Report(ed) beta **documentation** issues](https://github.com/home-assistant/home-assistant.io/milestone/157)\r\n\r\n🙏 When reporting issues, **make sure to mention the exact beta version you are running** in the issue description. This will help us identify and track the issue correctly. Read more about [reporting issues here](https://www.home-assistant.io/help/reporting_issues/).",
+          "changelog_ko": null,
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "New Feature"
+          ]
         }
       ],
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
-        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
+        "detailed_status": "healthy",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
         "consecutive_failures": 0,
         "error": null
-      }
+      },
+      "beta_health": null
+    },
+    {
+      "id": "galaxy-z-fold-9",
+      "name": "Galaxy Z Fold 9",
+      "subtitle": "차세대 폴더블 · 루머·출시일정 추적",
+      "brand": "Samsung",
+      "product_family": "Galaxy Z Fold",
+      "category": "Smartphone",
+      "model_number": null,
+      "region": null,
+      "owned": false,
+      "lifecycle": "watching",
+      "firmware_supported": false,
+      "aliases": [
+        "Galaxy Z Fold 9",
+        "Galaxy Fold 9",
+        "Z Fold 9",
+        "Fold 9",
+        "Fold9",
+        "갤럭시 Z 폴드9",
+        "갤럭시 폴드 9",
+        "폴드9"
+      ],
+      "adapter": "unsupported",
+      "source": "",
+      "latest_version": null,
+      "build": null,
+      "published_at": null,
+      "release_url": null,
+      "title": "",
+      "changelog": "",
+      "changelog_ko": null,
+      "is_prerelease": false,
+      "tags": [],
+      "history": [],
+      "beta": null,
+      "health": {
+        "status": "unsupported",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": null,
+        "consecutive_failures": 0,
+        "error": null
+      },
+      "beta_health": null
+    },
+    {
+      "id": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "subtitle": "차세대 아이폰 · 루머·스펙 추적",
+      "brand": "Apple",
+      "product_family": "iPhone",
+      "category": "Smartphone",
+      "model_number": null,
+      "region": null,
+      "owned": false,
+      "lifecycle": "watching",
+      "firmware_supported": false,
+      "aliases": [
+        "iPhone 18 Pro",
+        "iPhone 18",
+        "아이폰 18 프로",
+        "아이폰18프로",
+        "아이폰 18",
+        "iPhone 20"
+      ],
+      "adapter": "unsupported",
+      "source": "",
+      "latest_version": null,
+      "build": null,
+      "published_at": null,
+      "release_url": null,
+      "title": "",
+      "changelog": "",
+      "changelog_ko": null,
+      "is_prerelease": false,
+      "tags": [],
+      "history": [],
+      "beta": null,
+      "health": {
+        "status": "unsupported",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": null,
+        "consecutive_failures": 0,
+        "error": null
+      },
+      "beta_health": null
+    },
+    {
+      "id": "nintendo-switch-2",
+      "name": "Nintendo Switch 2",
+      "subtitle": "차세대 닌텐도 콘솔 · 뉴스·이슈 추적",
+      "brand": "Nintendo",
+      "product_family": "Nintendo Switch",
+      "category": "Console",
+      "model_number": null,
+      "region": null,
+      "owned": false,
+      "lifecycle": "watching",
+      "firmware_supported": false,
+      "aliases": [
+        "Nintendo Switch 2",
+        "Switch 2",
+        "닌텐도 스위치 2",
+        "스위치2",
+        "스위치 2",
+        "Nintendo Switch2"
+      ],
+      "adapter": "unsupported",
+      "source": "",
+      "latest_version": null,
+      "build": null,
+      "published_at": null,
+      "release_url": null,
+      "title": "",
+      "changelog": "",
+      "changelog_ko": null,
+      "is_prerelease": false,
+      "tags": [],
+      "history": [],
+      "beta": null,
+      "health": {
+        "status": "unsupported",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": null,
+        "consecutive_failures": 0,
+        "error": null
+      },
+      "beta_health": null
+    },
+    {
+      "id": "playstation-portal",
+      "name": "PlayStation Portal",
+      "subtitle": "리모트 플레이 핸드헬드",
+      "brand": "Sony",
+      "product_family": "PlayStation",
+      "category": "Handheld",
+      "model_number": null,
+      "region": null,
+      "owned": false,
+      "lifecycle": "watching",
+      "firmware_supported": false,
+      "aliases": [
+        "PlayStation Portal",
+        "PS Portal",
+        "플레이스테이션 포탈",
+        "플스 포탈"
+      ],
+      "adapter": "unsupported",
+      "source": "",
+      "latest_version": null,
+      "build": null,
+      "published_at": null,
+      "release_url": null,
+      "title": "",
+      "changelog": "",
+      "changelog_ko": null,
+      "is_prerelease": false,
+      "tags": [],
+      "history": [],
+      "beta": null,
+      "health": {
+        "status": "unsupported",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": null,
+        "consecutive_failures": 0,
+        "error": null
+      },
+      "beta_health": null
+    },
+    {
+      "id": "macbook-pro-next",
+      "name": "Next-gen MacBook Pro",
+      "subtitle": "차세대 OLED / Apple Silicon 맥북 프로",
+      "brand": "Apple",
+      "product_family": "MacBook Pro",
+      "category": "Laptop",
+      "model_number": null,
+      "region": null,
+      "owned": false,
+      "lifecycle": "watching",
+      "firmware_supported": false,
+      "aliases": [
+        "M5 MacBook Pro",
+        "M6 MacBook Pro",
+        "OLED MacBook Pro",
+        "차세대 맥북 프로",
+        "신형 맥북 프로"
+      ],
+      "adapter": "unsupported",
+      "source": "",
+      "latest_version": null,
+      "build": null,
+      "published_at": null,
+      "release_url": null,
+      "title": "",
+      "changelog": "",
+      "changelog_ko": null,
+      "is_prerelease": false,
+      "tags": [],
+      "history": [],
+      "beta": null,
+      "health": {
+        "status": "unsupported",
+        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_success_at": null,
+        "consecutive_failures": 0,
+        "error": null
+      },
+      "beta_health": null
     }
   ]
 }

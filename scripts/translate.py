@@ -33,8 +33,8 @@ def content_hash(text: str) -> str:
     return hashlib.sha256(text.strip().encode("utf-8")).hexdigest()[:16]
 
 
-def _chunk_text(text: str, max_chars: int = 1400) -> list[str]:
-    """Split text into chunks respecting line/sentence boundaries."""
+def _chunk_text(text: str, max_chars: int = 1200) -> list[str]:
+    """Split text into chunks respecting line boundaries."""
     cleaned = text.strip()
     if len(cleaned) <= max_chars:
         return [cleaned]
@@ -68,19 +68,21 @@ def _chunk_text(text: str, max_chars: int = 1400) -> list[str]:
 
 
 class KoreanTranslator:
-    """Translates non-Korean text to Korean with in-memory/persisted caching."""
+    """Translates non-Korean text to Korean with persisted cache & health telemetry."""
 
     def __init__(
         self,
         cache: dict[str, str] | None = None,
         enabled: bool = True,
-        max_requests: int = 160,
+        max_requests: int = 260,
         timeout: float = 10.0,
     ) -> None:
         self.cache: dict[str, str] = dict(cache or {})
         self.enabled = enabled
         self.max_requests = max_requests
         self.requests_made = 0
+        self.cache_hits = 0
+        self.failures = 0
         self.timeout = timeout
         self._client = httpx.Client(
             timeout=timeout,
@@ -97,7 +99,7 @@ class KoreanTranslator:
         self._client.close()
 
     def translate(self, text: str, max_length: int = 2400) -> str | None:
-        """Translate text to Korean. Returns None if skipped/unavailable or original if already Korean."""
+        """Translate text to Korean. Returns original if Korean, cached value if present, or None on failure."""
         if not text or not text.strip():
             return None
 
@@ -110,6 +112,7 @@ class KoreanTranslator:
 
         key = content_hash(trimmed)
         if key in self.cache:
+            self.cache_hits += 1
             return self.cache[key]
 
         if not self.enabled or self.requests_made >= self.max_requests:
@@ -125,7 +128,7 @@ class KoreanTranslator:
             if part is None:
                 return None
             translated_parts.append(part)
-            time.sleep(0.12)
+            time.sleep(0.08)
 
         result = "\n".join(translated_parts).strip()
         if result:
@@ -135,7 +138,6 @@ class KoreanTranslator:
 
     def _translate_chunk(self, chunk: str) -> str | None:
         self.requests_made += 1
-        # Primary: clients5.google.com free dict-chrome-ex endpoint
         try:
             resp = self._client.get(
                 CLIENTS5_ENDPOINT,
@@ -148,7 +150,6 @@ class KoreanTranslator:
             )
             if resp.status_code == 200:
                 payload: Any = resp.json()
-                # Format 1: [["translated", "en"]] or [["seg1", "seg2"]]
                 if isinstance(payload, list) and payload:
                     first = payload[0]
                     if isinstance(first, list) and first and isinstance(first[0], str):
@@ -158,7 +159,6 @@ class KoreanTranslator:
         except Exception as exc:  # noqa: BLE001
             logger.debug("clients5 translation error (%s): %s", type(exc).__name__, exc)
 
-        # Fallback: MyMemory free API (for shorter snippets <= 480 chars)
         if len(chunk) <= 480:
             try:
                 resp = self._client.get(
@@ -173,7 +173,24 @@ class KoreanTranslator:
             except Exception as exc:  # noqa: BLE001
                 logger.warning("Fallback translation failed (%s): %s", type(exc).__name__, exc)
 
+        self.failures += 1
         return None
+
+    def health_summary(self) -> dict[str, Any]:
+        if not self.enabled:
+            status = "disabled"
+        elif self.failures > 0 and self.requests_made > 0 and self.failures >= self.requests_made:
+            status = "error"
+        elif self.failures > 0:
+            status = "degraded"
+        else:
+            status = "healthy"
+        return {
+            "status": status,
+            "requests_made": self.requests_made,
+            "cache_hits": self.cache_hits,
+            "failures": self.failures,
+        }
 
 
 def seed_cache_from_existing(

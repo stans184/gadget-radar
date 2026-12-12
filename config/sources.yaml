@@ -1,0 +1,260 @@
+# Gadget Radar — 정보 출처 (Official / Global Media / Naver Blog / Naver Cafe)
+# source_type: official | certification | technical_evidence | professional_media | tipster | community | social_media | manual
+# adapter: rss | official_html | naver_blog | naver_cafe
+
+schema_version: 2
+
+settings:
+  max_items_per_source: 20
+
+sources:
+  # ============================================================
+  # 1. Official Manufacturer & Security Bulletins (S 후보)
+  # ============================================================
+  - id: "apple-security-releases"
+    name: "Apple Security Releases"
+    source_type: "official"
+    adapter: "official_html"
+    parser_mode: "apple_security"
+    url: "https://support.apple.com/en-us/100100"
+    country: "US"
+    lang: "en"
+    default_reliability: "S"
+    enabled: true
+    related_products: ["iphone-16-pro", "macbook-pro-m1"]
+
+  - id: "android-security-bulletin"
+    name: "Android Security Bulletins"
+    source_type: "official"
+    adapter: "official_html"
+    parser_mode: "android_asb"
+    url: "https://source.android.com/docs/security/bulletin"
+    country: "US"
+    lang: "en"
+    default_reliability: "S"
+    enabled: true
+    related_products: ["galaxy-s26-ultra", "galaxy-z-fold-8"]
+
+  - id: "samsung-mobile-security"
+    name: "Samsung Mobile Security"
+    source_type: "official"
+    adapter: "official_html"
+    parser_mode: "samsung_security"
+    url: "https://security.samsungmobile.com/securityUpdate.smsb"
+    country: "KR"
+    lang: "en"
+    default_reliability: "S"
+    enabled: true
+    related_products: ["galaxy-s26-ultra", "galaxy-z-fold-8"]
+
+  - id: "samsung-newsroom-kr"
+    name: "Samsung Newsroom KR"
+    source_type: "official"
+    adapter: "rss"
+    url: "https://news.samsung.com/kr/feed"
+    country: "KR"
+    lang: "ko"
+    default_reliability: "S"
+    enabled: true
+    related_products: ["galaxy-s26-ultra", "galaxy-z-fold-8", "galaxy-z-fold-9"]
+
+  - id: "samsung-newsroom-global"
+    name: "Samsung Newsroom Global"
+    source_type: "official"
+    adapter: "rss"
+    url: "https://news.samsung.com/global/feed"
+    country: "KR"
+    lang: "en"
+    default_reliability: "S"
+    enabled: true
+    related_products: ["galaxy-s26-ultra", "galaxy-z-fold-8", "galaxy-z-fold-9"]
+
+  # ============================================================
+  # 2. Global & Korean Professional IT Media (B~C 후보)
+  # ============================================================
+  - id: "the-verge"
+    name: "The Verge"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://www.theverge.com/rss/index.xml"
+    country: "US"
+    lang: "en"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "9to5mac"
+    name: "9to5Mac"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://9to5mac.com/feed/"
+    country: "US"
+    lang: "en"
+    default_reliability: "B"
+    enabled: true
+    related_products: ["iphone-16-pro", "macbook-pro-m1", "iphone-18-pro", "macbook-pro-next"]
+
+  - id: "macrumors"
+    name: "MacRumors"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://feeds.macrumors.com/MacRumors-All"
+    country: "US"
+    lang: "en"
+    default_reliability: "B"
+    enabled: true
+    related_products: ["iphone-16-pro", "macbook-pro-m1", "iphone-18-pro", "macbook-pro-next"]
+
+  - id: "sammobile"
+    name: "SamMobile"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://www.sammobile.com/feed/"
+    country: "NL"
+    lang: "en"
+    default_reliability: "B"
+    enabled: true
+    notes: "데이터센터 IP(GitHub Actions)에서 간헐적 HTTP 403 발생 가능 — 접근 제한 준수"
+    related_products: ["galaxy-s26-ultra", "galaxy-z-fold-8", "galaxy-z-fold-9"]
+
+  - id: "gsmarena"
+    name: "GSMArena"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://www.gsmarena.com/rss-news-reviews.php3"
+    country: "BG"
+    lang: "en"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "nintendolife"
+    name: "Nintendo Life"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://www.nintendolife.com/feeds/latest"
+    country: "UK"
+    lang: "en"
+    default_reliability: "B"
+    enabled: true
+    related_products: ["nintendo-switch-1", "nintendo-switch-2"]
+
+  - id: "zdnet-kr"
+    name: "ZDNet Korea"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://feeds.feedburner.com/zdkorea"
+    country: "KR"
+    lang: "ko"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "etnews-kr"
+    name: "전자신문 (ETNews)"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://rss.etnews.com/Section902.xml"
+    country: "KR"
+    lang: "ko"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "gigazine"
+    name: "GIGAZINE"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://gigazine.net/news/rss_2.0/"
+    country: "JP"
+    lang: "ja"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "pc-watch"
+    name: "PC Watch"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"
+    country: "JP"
+    lang: "ja"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "game-watch"
+    name: "GAME Watch"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf"
+    country: "JP"
+    lang: "ja"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "heise"
+    name: "heise online"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://www.heise.de/rss/heise-atom.xml"
+    country: "DE"
+    lang: "de"
+    default_reliability: "B"
+    enabled: true
+
+  - id: "ithome"
+    name: "IT之家 (ITHome)"
+    source_type: "professional_media"
+    adapter: "rss"
+    url: "https://www.ithome.com/rss/"
+    country: "CN"
+    lang: "zh"
+    default_reliability: "C"
+    enabled: true
+
+  # ============================================================
+  # 3. Naver Blog (Early Signal / Tipster — 비공식 C~D 정책)
+  # ============================================================
+  - id: "naver-blog-lanzuk"
+    name: "란즈크 (Naver Blog)"
+    source_type: "tipster"
+    adapter: "naver_blog"
+    blog_id: "yeux1122"
+    url: "https://rss.blog.naver.com/yeux1122.xml"
+    country: "KR"
+    lang: "ko"
+    default_reliability: "C"
+    enabled: true
+    notes: "공개 RSS 기반 수집. 비공식 팁스터 출처(신뢰도 자동 상향 금지)."
+    related_products: ["iphone-16-pro", "iphone-18-pro", "galaxy-s26-ultra", "galaxy-z-fold-8", "galaxy-z-fold-9"]
+
+  # ============================================================
+  # 4. Naver Cafe (Community Early Signal — 공식 Search API 전용, D 정책)
+  #    NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 미설정 시 unavailable 처리
+  # ============================================================
+  - id: "naver-cafe-asamo"
+    name: "아사모 (Naver Cafe)"
+    source_type: "community"
+    adapter: "naver_cafe"
+    cafe_name: "아사모"
+    url: "https://cafe.naver.com/appleiphone"
+    search_queries:
+      - "아사모 아이폰 업데이트 배터리 발열"
+      - "아사모 맥북 macOS 오류"
+    country: "KR"
+    lang: "ko"
+    default_reliability: "D"
+    enabled: true
+    notes: "네이버 공식 Search Open API(cafearticle.json) 기반 공개 게시글 검색. 비로그인/비우회 정책 준수."
+    related_products: ["iphone-16-pro", "macbook-pro-m1", "iphone-18-pro"]
+
+  - id: "naver-cafe-samsung"
+    name: "삼성스마트폰 카페 (Naver Cafe)"
+    source_type: "community"
+    adapter: "naver_cafe"
+    cafe_name: "삼성스마트폰"
+    url: "https://cafe.naver.com/anycallusershow"
+    search_queries:
+      - "갤럭시 S26 울트라 업데이트 이슈 배터리"
+      - "갤럭시 폴드8 힌지 도장 업데이트 후기"
+    country: "KR"
+    lang: "ko"
+    default_reliability: "D"
+    enabled: true
+    notes: "네이버 공식 Search Open API(cafearticle.json) 기반 공개 게시글 검색. 비로그인/비우회 정책 준수."
+    related_products: ["galaxy-s26-ultra", "galaxy-z-fold-8", "galaxy-z-fold-9"]

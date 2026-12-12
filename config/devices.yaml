@@ -1,18 +1,22 @@
-# 추적할 전자기기 및 펌웨어 소스 목록
-# owned: true  -> 내가 보유한 기기 (기본 우선 표시)
-# owned: false -> 예시/관심 기기 (필터로 함께 확인 가능)
-# adapter: github_release | rss | html_regex
-# beta_tracker: (선택) 정식 소스 외에 별도 베타/프리릴리즈 피드가 있는 경우 지정
+# Gadget Radar — 제품 Catalog 및 펌웨어 수집 설정
+# 보유 여부(owned/watching/archived)는 config/preferences.yaml에서 독립적으로 관리합니다.
+# firmware_supported: false 인 미출시/관심 제품은 뉴스·이슈·루머 모니터링만 활성화됩니다.
+
+schema_version: 2
 
 devices:
   # ============================================================
-  # 1. 내 보유 기기 (My Devices)
+  # 1. Supported Firmware Products (펌웨어 자동 수집 지원)
   # ============================================================
   - id: "iphone-16-pro"
     name: "iPhone 16 Pro"
     subtitle: "iOS (정식 + Beta)"
-    category: "Mobile"
-    owned: true
+    brand: "Apple"
+    product_family: "iPhone"
+    category: "Smartphone"
+    model_number: "iPhone17,1"
+    firmware_supported: true
+    aliases: ["iPhone 16 Pro", "아이폰 16 프로", "아이폰16프로", "iPhone17,1"]
     adapter: "html_regex"
     response_format: "json"
     source: "https://api.ipsw.me/v4/device/iPhone17,1?type=ipsw"
@@ -28,13 +32,19 @@ devices:
       source: "https://developer.apple.com/news/releases/rss/releases.rss"
       filter_keywords: ["iOS"]
       exclude_keywords: ["iPadOS", "visionOS", "tvOS", "watchOS"]
+      beta_only: true
       version_pattern: "iOS\\s+([0-9]+\\.[0-9]+(?:\\.[0-9]+)?(?:\\s+(?:beta|RC)\\s*[0-9]*)?)"
 
   - id: "galaxy-s26-ultra"
     name: "Galaxy S26 Ultra"
     subtitle: "SM-S948N · 한국 자급제 (KOO)"
-    category: "Mobile"
-    owned: true
+    brand: "Samsung"
+    product_family: "Galaxy S"
+    category: "Smartphone"
+    model_number: "SM-S948N"
+    region: "KOO"
+    firmware_supported: true
+    aliases: ["Galaxy S26 Ultra", "S26 Ultra", "S26U", "갤럭시 S26 울트라", "갤럭시S26울트라", "SM-S948N"]
     adapter: "html_regex"
     response_format: "samsung_fota"
     source: "https://fota-cloud-dn.ospserver.net/firmware/KOO/SM-S948N/version.xml"
@@ -50,8 +60,13 @@ devices:
   - id: "galaxy-z-fold-8"
     name: "Galaxy Z Fold 8"
     subtitle: "SM-F971N · 한국 자급제 (KOO)"
-    category: "Mobile"
-    owned: true
+    brand: "Samsung"
+    product_family: "Galaxy Z Fold"
+    category: "Smartphone"
+    model_number: "SM-F971N"
+    region: "KOO"
+    firmware_supported: true
+    aliases: ["Galaxy Z Fold 8", "Galaxy Fold 8", "Z Fold 8", "Fold 8", "Fold8", "갤럭시 Z 폴드8", "갤럭시 폴드 8", "폴드8", "폴드 8", "SM-F971N"]
     adapter: "html_regex"
     response_format: "samsung_fota"
     source: "https://fota-cloud-dn.ospserver.net/firmware/KOO/SM-F971N/version.xml"
@@ -67,8 +82,11 @@ devices:
   - id: "nintendo-switch-1"
     name: "Nintendo Switch"
     subtitle: "본체 시스템 소프트웨어 (한국닌텐도)"
+    brand: "Nintendo"
+    product_family: "Nintendo Switch"
     category: "Console"
-    owned: true
+    firmware_supported: true
+    aliases: ["Nintendo Switch", "닌텐도 스위치", "Switch 1", "ニンテンドースイッチ", "スイッチ"]
     adapter: "html_regex"
     response_format: "html"
     source: "https://support.nintendo.com/kr/switch/system_update/index.html"
@@ -79,8 +97,12 @@ devices:
   - id: "macbook-pro-m1"
     name: "M1 MacBook Pro"
     subtitle: "macOS (정식 + Beta)"
-    category: "PC/Mac"
-    owned: true
+    brand: "Apple"
+    product_family: "MacBook Pro"
+    category: "Laptop"
+    model_number: "MacBookPro18,3"
+    firmware_supported: true
+    aliases: ["M1 MacBook Pro", "MacBook Pro M1", "MacBook Pro", "M1 맥북 프로", "맥북 프로", "macOS"]
     adapter: "html_regex"
     response_format: "json"
     source: "https://api.ipsw.me/v4/device/MacBookPro18,3?type=ipsw"
@@ -95,16 +117,32 @@ devices:
       adapter: "rss"
       source: "https://developer.apple.com/news/releases/rss/releases.rss"
       filter_keywords: ["macOS"]
+      beta_only: true
       version_pattern: "macOS\\s+(?:[A-Za-z]+\\s+)?([0-9]+\\.[0-9]+(?:\\.[0-9]+)?(?:\\s+(?:beta|RC)\\s*[0-9]*)?)"
 
-  # ============================================================
-  # 2. 추가 예시 트래킹 (Example Open-Source & Gadget Trackers)
-  # ============================================================
+  - id: "playstation-5"
+    name: "PlayStation 5"
+    subtitle: "PS5 콘솔 시스템 소프트웨어 (Sony Korea)"
+    brand: "Sony"
+    product_family: "PlayStation"
+    category: "Console"
+    firmware_supported: true
+    aliases: ["PlayStation 5", "PS5", "PS5 Pro", "플레이스테이션 5", "플스5"]
+    adapter: "html_regex"
+    response_format: "html"
+    source: "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/"
+    css_selector: "body"
+    pattern: "버전\\s*:\\s*([0-9]+\\.[0-9]+-[0-9]+\\.[0-9]+\\.[0-9]+)"
+    release_page_url: "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/"
+
   - id: "zmk-firmware"
     name: "커스텀 키보드 (ZMK)"
     subtitle: "GitHub Releases · 프리릴리즈 포함"
-    category: "Keyboard"
-    owned: false
+    brand: "ZMK"
+    product_family: "ZMK Firmware"
+    category: "Other"
+    firmware_supported: true
+    aliases: ["ZMK", "ZMK Firmware", "커스텀 키보드"]
     adapter: "github_release"
     source: "zmkfirmware/zmk"
     include_prerelease: true
@@ -112,8 +150,11 @@ devices:
   - id: "openwrt-router"
     name: "OpenWrt 공유기 펌웨어"
     subtitle: "GitHub Releases · RC/Beta 포함"
+    brand: "OpenWrt"
+    product_family: "OpenWrt"
     category: "Network"
-    owned: false
+    firmware_supported: true
+    aliases: ["OpenWrt", "공유기 펌웨어"]
     adapter: "github_release"
     source: "openwrt/openwrt"
     include_prerelease: true
@@ -121,8 +162,11 @@ devices:
   - id: "bazzite-umpc"
     name: "Bazzite (UMPC / Handheld OS)"
     subtitle: "Steam Deck · ROG Ally · Legion Go"
+    brand: "Universal Blue"
+    product_family: "Bazzite"
     category: "Handheld"
-    owned: false
+    firmware_supported: true
+    aliases: ["Bazzite", "SteamOS", "Steam Deck", "ROG Ally", "Legion Go", "UMPC"]
     adapter: "github_release"
     source: "ublue-os/bazzite"
     include_prerelease: true
@@ -130,8 +174,59 @@ devices:
   - id: "home-assistant-core"
     name: "Home Assistant Core"
     subtitle: "스마트홈 허브 · Beta 포함"
+    brand: "Home Assistant"
+    product_family: "Home Assistant"
     category: "Smart Home"
-    owned: false
+    firmware_supported: true
+    aliases: ["Home Assistant", "홈 어시스턴트", "스마트홈 허브"]
     adapter: "github_release"
     source: "home-assistant/core"
     include_prerelease: true
+
+  # ============================================================
+  # 2. Watchlist & Upcoming Products (미출시/관심 제품 — 뉴스·루머·이슈 추적)
+  # ============================================================
+  - id: "galaxy-z-fold-9"
+    name: "Galaxy Z Fold 9"
+    subtitle: "차세대 폴더블 · 루머·출시일정 추적"
+    brand: "Samsung"
+    product_family: "Galaxy Z Fold"
+    category: "Smartphone"
+    firmware_supported: false
+    aliases: ["Galaxy Z Fold 9", "Galaxy Fold 9", "Z Fold 9", "Fold 9", "Fold9", "갤럭시 Z 폴드9", "갤럭시 폴드 9", "폴드9"]
+
+  - id: "iphone-18-pro"
+    name: "iPhone 18 Pro"
+    subtitle: "차세대 아이폰 · 루머·스펙 추적"
+    brand: "Apple"
+    product_family: "iPhone"
+    category: "Smartphone"
+    firmware_supported: false
+    aliases: ["iPhone 18 Pro", "iPhone 18", "아이폰 18 프로", "아이폰18프로", "아이폰 18", "iPhone 20"]
+
+  - id: "nintendo-switch-2"
+    name: "Nintendo Switch 2"
+    subtitle: "차세대 닌텐도 콘솔 · 뉴스·이슈 추적"
+    brand: "Nintendo"
+    product_family: "Nintendo Switch"
+    category: "Console"
+    firmware_supported: false
+    aliases: ["Nintendo Switch 2", "Switch 2", "닌텐도 스위치 2", "스위치2", "스위치 2", "Nintendo Switch2"]
+
+  - id: "playstation-portal"
+    name: "PlayStation Portal"
+    subtitle: "리모트 플레이 핸드헬드"
+    brand: "Sony"
+    product_family: "PlayStation"
+    category: "Handheld"
+    firmware_supported: false
+    aliases: ["PlayStation Portal", "PS Portal", "플레이스테이션 포탈", "플스 포탈"]
+
+  - id: "macbook-pro-next"
+    name: "Next-gen MacBook Pro"
+    subtitle: "차세대 OLED / Apple Silicon 맥북 프로"
+    brand: "Apple"
+    product_family: "MacBook Pro"
+    category: "Laptop"
+    firmware_supported: false
+    aliases: ["M5 MacBook Pro", "M6 MacBook Pro", "OLED MacBook Pro", "차세대 맥북 프로", "신형 맥북 프로"]

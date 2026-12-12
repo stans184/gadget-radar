@@ -10,6 +10,7 @@ web/node_modules/
 web/dist/
 web/.vite/
 web/public/data/
+web/public/config/
 *.tsbuildinfo
 
 # OS / Editor

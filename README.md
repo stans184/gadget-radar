@@ -1,103 +1,65 @@
-# 📡 Gadget Firmware & News Radar
+# 📡 Gadget Radar (v2.0)
 
-> **GitHub Actions + GitHub Pages로 운영하는 서버 비용 0원의 개인 맞춤형 펌웨어·베타·글로벌 가젯 레이더 (PWA)**  
-> 스마트폰 홈 화면에 웹 앱으로 추가해 내가 보유한 전자기기의 최신 정식/베타 펌웨어와 전 세계 신제품·루머를 매일 아침 한눈에 확인하세요.
+> **GitHub Actions + GitHub Pages 기반 서버 비용 0원의 개인 맞춤형 IT·펌웨어·루머 레이더 (Mobile-first PWA)**  
+> 보유 기기와 관심 제품·기술의 정식/베타 펌웨어, 공식 보안 공지, 국내외 IT 뉴스, 네이버 블로그/카페 조기 신호, 이슈 클러스터를 **관련성 · 신뢰도 · 중요도** 기준으로 큐레이션합니다.
 
----
-
-## ✨ 주요 기능
-
-### 1. 3종 하이브리드 수집 어댑터 + 베타 채널 병행 추적 (`scripts/`)
-* **GitHub Releases 어댑터 (`github.py`):** ZMK 키보드, OpenWrt, Bazzite(UMPC), Home Assistant 등 오픈소스 정식·프리릴리즈(Beta/RC) 추적
-* **RSS / Atom 어댑터 (`rss.py`):** Apple Developer Releases(iOS·macOS Beta/RC), SamMobile(One UI Beta) 등 피드 추적
-* **정적 HTML / JSON / Samsung FOTA 어댑터 (`html_parser.py`):**
-  * `api.ipsw.me` 공식 서명 펌웨어 (iPhone 16 Pro, M1 MacBook Pro)
-  * 삼성 공식 한국 자급제(`KOO`) 변경 이력 페이지 (`Galaxy S26 Ultra SM-S948N`, `Galaxy Z Fold 8 SM-F971N`)
-  * 한국닌텐도 공식 업데이트 페이지 (`Nintendo Switch`)
-
-### 2. 글로벌 신제품·루머 뉴스 레이더 + 한국어 자동 번역 (`translate.py`)
-* **전 세계 테크 뉴스 & 루머 수집:** 미국/글로벌(The Verge, 9to5Mac, MacRumors, SamMobile, GSMArena, Nintendo Life), 한국(ZDNet Korea, 전자신문), 일본(GIGAZINE, PC Watch, GAME Watch), 독일(heise online), 중국(IT之家)
-* **원문 ↔ 한국어 번역 전환:** 수집 시 무료 번역 + JSON 캐시로 한국어 번역을 저장하며, 대시보드 전체 또는 개별 카드에서 **한국어 번역 / 해외 원문**을 즉시 토글 가능
-
-### 3. 모바일 퍼스트 PWA 대시보드 (`web/`)
-* **홈 화면 웹 앱 지원:** `manifest.webmanifest`, 앱 아이콘, iOS Safe Area, Service Worker(네트워크 우선 + 오프라인 폴백), 하단 고정 탭바
-* **3단 테마 전환:** `시스템` / `라이트` / `다크` 토글 + 모바일 상태바 `theme-color` 실시간 연동
-* **내 설치 버전 동기화 (`LocalStorage`):** 기기별 현재 설치 버전 입력, 원클릭 `업데이트 완료` 및 `베타 설치됨` 동기화, JSON 백업/복원 지원
-* **액션 우선 정렬 & 헬스 체크:** `업데이트 필요` → `파싱 점검 필요` → `최근 7일 릴리즈` → `최신 유지 중` 순 자동 정렬, 파싱 실패 시 기존 데이터 유지 + 경고 배지
-* **자동 태깅 & Webhook 알림 (`notify.py`):** `Security`, `Fix`, `New Feature`, `Beta` 자동 태깅, 신규 정식/베타 릴리즈 감지 시에만 Discord / Telegram Webhook 알림 발송
+* **Live PWA:** https://stans184.github.io/gadget-radar/
+* **Docs:** [Architecture](docs/architecture.md) · [Configuration](docs/configuration.md) · [Source Policy](docs/source-policy.md) · [Development Roadmap](docs/development-roadmap.md)
 
 ---
 
-## ⚙️ 시스템 아키텍처 (Backend-less)
+## ✨ 주요 기능 (v2.0)
 
-```text
-[GitHub Actions (Cron: 매일 08:00 KST / 수동 실행)]
-        │
-        ▼
-[Python 수집기 (scripts/fetch.py)] ◄── config/devices.yaml & keywords.yaml
-        │  (GitHub API / RSS / HTML·JSON·Samsung Doc 파싱 + 무료 한국어 번역 캐시)
-        ▼
-[Diff 비교 & 데이터 갱신] ──► (신규 정식/베타 감지 시) Discord / Telegram Webhook
-        │
-        ▼
-[data/state.json & data/news.json 커밋]
-        │
-        ▼
-[Vite + React + Tailwind PWA 빌드] ──► [GitHub Pages 자동 배포]
-```
+### 1. 개인화 시스템 (Personalization)
+* **보유 기기 / 관심 제품 / 보관됨 / Custom Product:** 카탈로그 제품(미출시 `Galaxy Z Fold 9`, `iPhone 18 Pro`, `Nintendo Switch 2` 등 포함) 및 사용자 정의 제품을 Web App에서 직접 상태 변경·등록·삭제
+* **관심 기술 워치리스트 & 선호 출처:** `Apple Secure Enclave`, `Samsung Knox Vault`, `OLED`, `Foldable Hinge`, `On-device AI` 등 기술별 추적
+* **Hybrid 설정 동기화:** Web App 즉시 로컬 반영 + `preferences.yaml` 내보내기/가져오기/GitHub 편집 + 단일 사용자 **세션 전용 Fine-grained PAT**(LocalStorage 저장 금지) 기반 SHA 충돌 검증 GitHub API 직접 커밋
 
----
+### 2. 확장된 다국어·공식·네이버 정보 출처 & 독립 헬스 체크
+* **펌웨어 정식 + 베타 독립 추적:** `iPhone 16 Pro`, `Galaxy S26 Ultra (SM-S948N/KOO)`, `Galaxy Z Fold 8 (SM-F971N/KOO)`, `Nintendo Switch`, `M1 MacBook Pro`, `PlayStation 5`, `ZMK`, `OpenWrt`, `Bazzite`, `Home Assistant`
+* **공식 보안 & 뉴스룸:** Apple Security Releases, Android Security Bulletins, Samsung Mobile Security, Samsung Newsroom KR/Global
+* **글로벌 & 국내 IT 매체:** MacRumors, 9to5Mac, The Verge, SamMobile, GSMArena, Nintendo Life, ZDNet Korea, 전자신문, GIGAZINE, PC Watch, GAME Watch, heise online, IT之家
+* **네이버 블로그 & 카페 (Early Signal Policy):**
+  * 란즈크 (`yeux1122`) 공개 RSS 연동 (`source_type: tipster`, 비공식 C 등급 정책)
+  * 아사모 · 삼성스마트폰 카페 공식 Naver Search Open API(`cafearticle.json`) 연동 (비로그인·비우회 정책 준수, API 키 미설정 시 `unavailable` 투명 표시)
+  * **수동 클리핑(Manual Clipping):** 자동 수집이 어려운 카페/SNS 링크를 앱 내에서 직접 등록·북마크
+* **독립 헬스 대시보드 (`data/health.json`):** 정식 펌웨어 · 베타 펌웨어 · 뉴스 출처 · 번역기 · 파이프라인 상태 분리 추적
 
-## 📂 폴더 구조
+### 3. 정보 인텔리전스 (Classification · Clustering · Reliability · Scoring)
+* **다국어 제품/브랜드/제품군 별칭 매칭 & 15종 Event Taxonomy**
+* **Canonical URL 중복 제거 & Rule-based TF-IDF 이슈 클러스터링:** 동일 사건 보도 그룹화 및 **전체 기사 수 vs 확인된 독립 출처 수** 분리 (동일 블로그/팁스터 재인용 시 신뢰도 부풀림 방지)
+* **신뢰도 프레임워크 (`S/A/B/C/D/U` + Claim Confidence):** 출처 신뢰도와 주장 확인 상태(`공식 확인`, `증거 확인`, `독립 교차확인`, `미확인` 등) 독립 표시
+* **개인화 중요도 점수 (`config/scoring.yaml`):** 관련성 40% + 영향도 30% + 최신성 15% + 교차확인 15% + 세부 산정 근거 공개
+* **원문 ↔ 한국어 자동 번역 전환:** 캐시 기반 무료 번역 + 전체/카드별 즉시 전환
 
-```text
-gadget-firmware-radar/
-├── config/
-│   ├── devices.yaml        # 내 보유 기기 5종 + 예시 기기 및 베타 추적 소스
-│   └── keywords.yaml       # 글로벌 국가별 뉴스 RSS 및 다국어 키워드 설정
-├── scripts/
-│   ├── adapters/           # base.py, github.py, rss.py, html_parser.py
-│   ├── tagging.py          # Security / Fix / New Feature / Beta 자동 태깅
-│   ├── translate.py        # 캐시 기반 무료 한국어 번역기
-│   ├── notify.py           # Discord / Telegram Webhook 발송
-│   ├── fetch.py            # 메인 수집·번역·Diff 오케스트레이터
-│   └── tests/              # pytest 단위 테스트
-├── data/
-│   ├── state.json          # 최신 펌웨어 상태, 히스토리, 베타, 헬스 로그
-│   └── news.json           # 글로벌 키워드 필터링 뉴스 (원문 + 한국어)
-├── web/                    # Vite + React + TypeScript + Tailwind PWA 대시보드
-└── .github/workflows/
-    └── update-and-deploy.yml
-```
+### 4. 모바일 퍼스트 5-Tab PWA
+* **5개 메인 탭:** `홈(브리핑)` · `기기(보유/관심/상세)` · `뉴스(고급 필터/클리핑)` · `이슈(클러스터)` · `설정(동기화/출처/헬스)`
+* **Origin-safe Service Worker (`gadget-radar-pwa-v2`):** 다른 GitHub Pages 앱 캐시를 건드리지 않으며, HTTP 200만 캐싱하고 오프라인/Stale 데이터 경고 배지 표시
+* **3단 테마 (`시스템 / 라이트 / 다크`)** 및 기존 `LocalStorage` 설치 버전 기록 무손실 유지
 
 ---
 
 ## 🚀 로컬 실행 및 테스트
 
 ```bash
-# 1. Python 수집기 실행 & 테스트
+# 1. Python 환경 구성 및 스키마/단위 테스트
 python3 -m venv .venv
 .venv/bin/pip install -r scripts/requirements.txt
+.venv/bin/python -m scripts.schema --validate-configs
 .venv/bin/python -m pytest -v scripts/tests
-.venv/bin/python scripts/fetch.py --skip-notify
 
-# 2. 프론트엔드 로컬 확인
+# 2. 데이터 수집 파이프라인 실행 (로컬)
+.venv/bin/python scripts/fetch.py --skip-notify
+.venv/bin/python -m scripts.schema --validate-data
+
+# 3. 프론트엔드 테스트 · 로컬 개발 · 빌드
 cd web
 npm install
+npm test
 npm run dev
+npm run build
 ```
 
-## 🔔 GitHub Pages & 알림 설정
-
-1. **GitHub Pages 활성화:** 저장소 `Settings → Pages → Build and deployment → Source`를 **GitHub Actions**로 설정
-2. **Webhook 알림 (선택):** 저장소 `Settings → Secrets and variables → Actions`에 아래 시크릿을 등록하면 신규 릴리즈가 감지된 날에만 알림이 발송됩니다.
-   * Discord: `DISCORD_WEBHOOK_URL`
-   * Telegram: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`
-
----
-
-## 🗺️ 개발 로드맵
-
-- [x] **Phase 1 (MVP):** `devices.yaml` 스키마 확정, GitHub Releases / RSS 수집기 구현, 기본 대시보드 UI 및 GitHub Actions 자동 배포 연동
-- [x] **Phase 2 (개인화):** `LocalStorage` 기반 내 설치 버전 비교, `업데이트 완료` / `베타 설치됨` 토글, 백업/복원, 수집기 헬스 체크 배지, 모바일 PWA + 3단 테마
-- [x] **Phase 3 (확장):** HTML/JSON/Samsung 공식 파서 어댑터, 베타 채널 추적, 글로벌 다국어 뉴스 + 원문/한국어 번역 토글, 자동 태깅, Discord/Telegram Webhook 알림 연동
+## 🔔 GitHub Actions Secrets (선택)
+* **알림:** `DISCORD_WEBHOOK_URL` / `TELEGRAM_BOT_TOKEN` + `TELEGRAM_CHAT_ID`
+* **네이버 카페 공식 검색 API:** `NAVER_CLIENT_ID` + `NAVER_CLIENT_SECRET` ([네이버 개발자 센터](https://developers.naver.com) 비로그인 Search Open API)

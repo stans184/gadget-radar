@@ -1,0 +1,110 @@
+# Gadget Radar — 개인화 모니터링 설정 (Source of Truth)
+# Web App의 설정 탭에서 편집 후 Export/GitHub 동기화로 반영할 수 있습니다.
+
+schema_version: 2
+updated_at: "2026-12-13T00:00:00+09:00"
+
+# 현재 보유 중인 기기 ID (config/devices.yaml 참조)
+owned_devices:
+  - "iphone-16-pro"
+  - "galaxy-s26-ultra"
+  - "galaxy-z-fold-8"
+  - "nintendo-switch-1"
+  - "macbook-pro-m1"
+
+# 구매 예정 또는 관심 제품 ID (미출시 포함)
+watchlist:
+  - "galaxy-z-fold-9"
+  - "iphone-18-pro"
+  - "nintendo-switch-2"
+  - "playstation-5"
+  - "playstation-portal"
+  - "macbook-pro-next"
+
+# 기존 모니터링에서 제외했지만 기록은 보존하는 기기 ID
+archived_devices: []
+
+# 카탈로그에 없는 사용자 정의 제품 (뉴스·키워드 기반 모니터링 지원)
+custom_products: []
+# 예시:
+# - id: "custom-garmin-fenix-8"
+#   manufacturer: "Garmin"
+#   name: "Garmin Fenix 8"
+#   category: "Wearable"
+#   model_number: ""
+#   region: "Global"
+#   lifecycle: "watching"
+#   search_keywords: ["Garmin Fenix 8", "Fenix 8"]
+#   aliases: ["가민 피닉스 8"]
+#   monitoring_types: ["firmware_stable", "firmware_beta", "user_issue", "review"]
+
+# 관심 기술 ID (config/topics.yaml 참조)
+watched_topics:
+  - "smartphone-security"
+  - "apple-secure-enclave"
+  - "samsung-knox-vault"
+  - "qualcomm-snapdragon"
+  - "apple-silicon"
+  - "oled"
+  - "camera-sensor"
+  - "battery-technology"
+  - "foldable-hinge"
+  - "on-device-ai"
+
+# 활성화된 정보 출처 ID (비어 있으면 config/sources.yaml의 enabled=true 출처 전체 사용)
+enabled_sources:
+  - "apple-security-releases"
+  - "android-security-bulletin"
+  - "samsung-mobile-security"
+  - "samsung-newsroom-kr"
+  - "samsung-newsroom-global"
+  - "the-verge"
+  - "9to5mac"
+  - "macrumors"
+  - "sammobile"
+  - "gsmarena"
+  - "nintendolife"
+  - "zdnet-kr"
+  - "etnews-kr"
+  - "gigazine"
+  - "pc-watch"
+  - "game-watch"
+  - "heise"
+  - "ithome"
+  - "naver-blog-lanzuk"
+  - "naver-cafe-asamo"
+  - "naver-cafe-samsung"
+
+# 선호 출처 ID (신뢰도 점수에는 영향을 주지 않고 필터/표시에만 활용)
+preferred_sources:
+  - "apple-security-releases"
+  - "samsung-newsroom-kr"
+  - "macrumors"
+  - "naver-blog-lanzuk"
+
+# 관심 정보 유형 토글
+monitoring_types:
+  firmware_stable: true
+  firmware_beta: true
+  security_vulnerability: true
+  security_patch: true
+  product_announcement: true
+  product_release: true
+  hardware_specification: true
+  rumor: true
+  leak: true
+  benchmark: true
+  review: true
+  user_issue: true
+  known_defect: true
+  official_response: true
+  technology_trend: true
+
+# Webhook 알림 조건 (Discord / Telegram Secrets 등록 시 활성화)
+notifications:
+  firmware_stable: true
+  firmware_beta: true
+  security_updates: true
+  high_importance_issues: true
+  high_importance_threshold: 75
+  source_failure_alert_after: 3

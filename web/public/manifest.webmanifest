@@ -1,7 +1,7 @@
 {
-  "name": "Gadget Firmware & News Radar",
-  "short_name": "Firmware Radar",
-  "description": "보유 전자기기의 최신 펌웨어·베타와 글로벌 가젯 뉴스·루머를 매일 아침 확인하는 개인화 레이더",
+  "name": "Gadget Radar",
+  "short_name": "Gadget Radar",
+  "description": "보유 기기와 관심 제품·기술의 펌웨어, 보안 패치, 글로벌 뉴스·루머·이슈를 한눈에 확인하는 개인 맞춤형 IT 레이더",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",

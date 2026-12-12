@@ -1,0 +1,31 @@
+# Gadget Radar — 중요도 점수(Importance Scoring), 클러스터링, 데이터 보존 정책
+
+schema_version: 2
+
+# 중요도 가중치 (합계 1.0 — 경험적 초기값이며 사용자 설정으로 조정 가능)
+importance_weights:
+  relevance: 0.40
+  impact: 0.30
+  freshness: 0.15
+  corroboration: 0.15
+
+# 표시 우선순위 기준
+display_priority:
+  briefing_min_score: 75
+  standard_min_score: 50
+
+# 이슈 클러스터링 설정 (Rule-based TF-IDF + Product/Event 매칭)
+clustering:
+  cosine_similarity_threshold: 0.32
+  time_window_days: 7
+  min_title_overlap_tokens: 2
+
+# 데이터 보존 기간 및 상한
+retention:
+  general_news_days: 14
+  personalized_news_days: 30
+  issues_days: 90
+  firmware_history_limit: 20
+  health_history_days: 30
+  max_news_items: 200
+  max_issues: 100

@@ -1,0 +1,55 @@
+{
+  "schema_version": 2,
+  "updated_at": "2026-12-12T15:27:19.732153+00:00",
+  "counts": {
+    "owned_devices": 5,
+    "watched_devices": 6,
+    "security_updates": 2,
+    "top_stories": 2,
+    "unconfirmed_rumors": 10,
+    "user_issues": 4,
+    "health_warnings": 2
+  },
+  "top_story_ids": [
+    "818fe92692c3",
+    "eb6ea2dd97bb"
+  ],
+  "security_article_ids": [
+    "2bf71dfa0240",
+    "d60318cfafbb"
+  ],
+  "rumor_article_ids": [
+    "38f8606acad3",
+    "a64a0a02b556",
+    "c8c5fca5e4b5",
+    "e087fc6a4667",
+    "6e321e24ff7d",
+    "aafe2290d319",
+    "53e5aadb4402",
+    "7e27f3cdd066",
+    "17c9aecd1db8",
+    "831255030796"
+  ],
+  "user_issue_ids": [
+    "iss-920415fe5c",
+    "iss-c680a252dc",
+    "iss-34b93360a8",
+    "iss-52e0d5f281"
+  ],
+  "warnings": [
+    {
+      "id": "naver-cafe-asamo",
+      "name": "아사모 (Naver Cafe)",
+      "category": "news_source",
+      "status": "unavailable",
+      "error_message": "NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 미설정 — 네이버 공식 Search Open API 키 등록 또는 수동 클리핑을 사용하세요."
+    },
+    {
+      "id": "naver-cafe-samsung",
+      "name": "삼성스마트폰 카페 (Naver Cafe)",
+      "category": "news_source",
+      "status": "unavailable",
+      "error_message": "NAVER_CLIENT_ID / NAVER_CLIENT_SECRET 미설정 — 네이버 공식 Search Open API 키 등록 또는 수동 클리핑을 사용하세요."
+    }
+  ]
+}
