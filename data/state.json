@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-12T14:38:08.626949+00:00",
+  "updated_at": "2026-12-12T14:44:11.831265+00:00",
   "summary": {
     "total_devices": 9,
     "healthy_devices": 9,
     "error_devices": 0,
-    "new_releases_detected": 1,
-    "translations_performed": 202
+    "new_releases_detected": 0,
+    "translations_performed": 15
   },
   "devices": [
     {
@@ -38,12 +38,12 @@
         "tags": [
           "Beta"
         ],
-        "checked_at": "2026-12-12T14:38:08.626949+00:00"
+        "checked_at": "2026-12-12T14:44:11.831265+00:00"
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -153,8 +153,8 @@
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -261,8 +261,8 @@
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -361,8 +361,8 @@
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -453,12 +453,12 @@
         "tags": [
           "Beta"
         ],
-        "checked_at": "2026-12-12T14:38:08.626949+00:00"
+        "checked_at": "2026-12-12T14:44:11.831265+00:00"
       },
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -528,8 +528,8 @@
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -561,7 +561,7 @@
           "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
           "title": "v24.10.8",
           "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nThis release fixes many security issues, several of them remotely triggerable in network services that are enabled by default. We strongly recommend everyone to upgrade.\r\n\r\nThe OpenWrt 24.10 series is in security maintenance (only security problems are fixed), with end of life (EoL) projected for September 2026. We recommend migrating to OpenWrt 25.12 before then.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nMain changes between OpenWrt 24.10.7 and OpenWrt 24.10.8\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.8](https://openwrt.org/releases/24.10/changelog-24.10.8) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * odhcpd (DHCPv6/DHCPv4/RA server, enabled by default): multiple vulnerabilities reachable by a network-adjacent, unauthenticated attacker were fixed:\r\n    * CVE-2026-53921 (Critical): stack buffer overflow in the DHCPv6 IA reply serialization, triggerable with crafted DHCPv6 REQUEST packets.\r\n      https://github.com/openwrt/odhcpd/security/advisories/GHSA-7fwx-hhrg-3496\r\n    * Reconfigure-Accept stack buffer overflow (High, no CVE assigned): the Reconfigure-Accept reply block wrote 36 bytes into the response buffer without checking the remaining space, leading to a pre-auth out-of-bounds write.\r\n      https://github.com/openwrt/openwrt/security/advisories/GHSA-q6wx-p68j-chp9\r\n    * CVE-2026-53918 (High): use-after-free through a dangling first-lease pointer in the DHCPv6 IA handler.\r\n      https://github.com/openwrt/odhcpd/securi...",
-          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
+          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며, 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -632,8 +632,8 @@
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -695,7 +695,7 @@
           "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261209.1",
           "title": "unstable-45.20261209.1: Unstable (F45.20261209, #0d6a140)",
           "changelog": "This is an automatically generated changelog for release `unstable-45.20261209.1`.\n\nFrom previous `unstable` version `unstable-45.20261209` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc5.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[0d6a140](https://github.com/ublue-os/bazzite/commit/0d6a140764e0d98fb3cb90c488b853ae5b6d04c2)** | fix: Preinstall gamescope vulkan layer flaptak Fixes #6519 | Kyle Gospodnetich |\n| **[0a83129](https://github.com/ublue-os/bazzite/commit/0a83129023538b0680319911e5e6b988d7a0c033)** | chore: Update flatpaks in ISO | Kyle Gospodnetich |\n| **[143dc5c](https://github.com/ublue-os/bazzite/commit/143dc5cc6815d09e4609419508239bb4e8d9d528)** | fix(jupiter-hw-support): don't automount disks managed by /etc/fstab (#6505) | kjames2001 |\n| **[3c1e766](https://github.com/ublue-os/bazzite/commit/3c1e76679261d2b51ef920c83496aeceedb5f51d)** | fix(plymouth): wait for user session before shutdown splash (#6511) (#6528) | Quinn! |\n| **[6caa660](https://github.com/ublue-os/bazzite/commit/6caa660b0a09139975abf5bcba4ec90afab80275)** | chore(deps): update system_files/desktop/silverblue/usr/share/gnome-shell/extensions/logomenu@aryan_k digest to 0d1765c | ubot-7274[...",
-          "changelog_ko": "이것은 'unstable-45.20261209.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `불안정` 버전 `unstable-45.20261209`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.6-ogc5.1 |\n| **커널(Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.1-2 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261002git.08e65a6-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 해당 없음 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-1 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)**...",
+          "changelog_ko": "이것은 'unstable-45.20261209.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 '불안정' 버전 'unstable-45.20261209'에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.6-ogc5.1 |\n| **커널(Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.1-2 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261002git.08e65a6-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 해당 없음 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-1 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)**...",
           "build": null,
           "is_prerelease": true,
           "tags": [
@@ -736,8 +736,8 @@
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }
@@ -768,7 +768,7 @@
           "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
           "title": "2026.12.1",
           "changelog": "- Bump bosch-shc-camera-client to 0.8.3 ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (dependency)\r\n- Update ghcr.io/alexxit/go2rtc Docker tag to v1.10.0 (@renovatebot - [#195428]) ([go2rtc docs]) (dependency)\r\n- Log the reason when the Bosch Smart Camera list request fails ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- Fix missing SwitchBot Cloud remotes ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- Show the Shelly logo on media browser folders ([@balloob] - [#196251]) ([shelly docs])\r\n- Remove empty street names from Waze Travel Time filters ([@cpruijsen] - [#196334]) ([waze_travel_time docs])\r\n- Recover iCloud sessions rejected during setup ([@timlaing] - [#194535]) ([icloud docs])\r\n- Restore template cover tilt options ([@Petro31] - [#196133]) ([template docs])\r\n- Bump aioproxmox for ProxmoxVE to 0.2.0 ([@CoMPaTech] - [#195276]) ([proxmoxve docs]) (dependency)\r\n- Bump aioproxmox to 0.2.1 ([@CoMPaTech] - [#196350]) ([proxmoxve docs]) (dependency)\r\n- Handle every tool call delta in a llama.cpp stream chunk ([@cpruijsen] - [#195880]) ([llama_cpp docs])\r\n- Create Teslemetry grid services power sensor from site info ([@Bre77] - [#195950]) ([teslemetry docs])\r\n- Only prefix KNX suggestion names shared between devices ([@farmio] - [#196301]) ([knx docs])\r\n- Fix eufy light and switch power state type for protobuf v7 ([@jlclarkrx] - [#196231]) ([eufy docs])\r\n- Bump aiohue to 4.9.3 ([@marcelveldt] - [#196233]) ([hue docs]) (dependency)\r\n- Fix RuntimeError on Motionblinds close ([@starkillerOG] - [#196364]) ([motion_blinds docs])\r\n- Fix minimum brightness step value in light action selector ([@chvogel] - [#196227]) ([light docs])\r\n- Fetch older Withings readings for sensors without a value ([@somansch] - [#196207]) ([withings docs])\r\n- Add invalid_auth exception translation to Nintendo Parental Controls ([@joostlek] - [#196375]) ([nintendo_parental_controls docs])\r\n- Allow setting up the Telldus Live local API again ([@gjohansson-ST] - [#19649...",
-          "changelog_ko": "- bosch-shc-camera-client를 0.8.3으로 변경합니다. ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (종속성)\r\n- ghcr.io/alexxit/go2rtc Docker 태그를 v1.10.0으로 업데이트합니다. (@renovatebot - [#195428]) ([go2rtc docs]) (종속성)\r\n- Bosch Smart Camera 목록 요청이 실패한 이유를 기록합니다. ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- 누락된 SwitchBot Cloud 리모컨 수정 ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- 미디어 브라우저 폴더에 Shelly 로고 표시([@balloob] - [#196251]) ([shelly docs])\r\n- Waze 이동 시간 필터에서 빈 거리 이름을 제거합니다. ([@cpruijsen] - [#196334]) ([waze_travel_time docs])\r\n- 설정 중에 거부된 iCloud 세션 복구 ([@timlaing] - [#194535]) ([icloud docs])\r\n- 템플릿 표지 기울기 옵션 복원 ([@Petro31] - [#196133]) ([템플릿 문서])\r\n- ProxmoxVE용 aioproxmox를 0.2.0으로 변경합니다. ([@CoMPaTech] - [#195276]) ([proxmoxve docs]) (에 따라 다름...",
+          "changelog_ko": null,
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -836,8 +836,8 @@
       "beta": null,
       "health": {
         "status": "ok",
-        "last_checked_at": "2026-12-12T14:38:08.626949+00:00",
-        "last_success_at": "2026-12-12T14:38:08.626949+00:00",
+        "last_checked_at": "2026-12-12T14:44:11.831265+00:00",
+        "last_success_at": "2026-12-12T14:44:11.831265+00:00",
         "consecutive_failures": 0,
         "error": null
       }

@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-12T14:38:08.626949+00:00",
+  "updated_at": "2026-12-12T14:44:11.831265+00:00",
   "keywords": [
     "iPhone",
     "Galaxy",
@@ -21,7 +21,7 @@
       "lang": "en",
       "status": "ok",
       "matched_count": 2,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -31,7 +31,7 @@
       "lang": "en",
       "status": "ok",
       "matched_count": 11,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -41,7 +41,7 @@
       "lang": "en",
       "status": "ok",
       "matched_count": 16,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -49,10 +49,10 @@
       "name": "SamMobile",
       "country": "NL",
       "lang": "en",
-      "status": "ok",
-      "matched_count": 10,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
-      "error": null
+      "status": "error",
+      "matched_count": 0,
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
+      "error": "HTTPStatusError: Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "id": "gsmarena",
@@ -61,7 +61,7 @@
       "lang": "en",
       "status": "ok",
       "matched_count": 14,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -71,7 +71,7 @@
       "lang": "en",
       "status": "ok",
       "matched_count": 16,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -81,7 +81,7 @@
       "lang": "ko",
       "status": "ok",
       "matched_count": 3,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -91,7 +91,7 @@
       "lang": "ko",
       "status": "ok",
       "matched_count": 5,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -101,7 +101,7 @@
       "lang": "ja",
       "status": "ok",
       "matched_count": 5,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -111,7 +111,7 @@
       "lang": "ja",
       "status": "ok",
       "matched_count": 2,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -121,7 +121,7 @@
       "lang": "ja",
       "status": "ok",
       "matched_count": 4,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -131,7 +131,7 @@
       "lang": "de",
       "status": "ok",
       "matched_count": 3,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     },
     {
@@ -140,8 +140,8 @@
       "country": "CN",
       "lang": "zh",
       "status": "ok",
-      "matched_count": 5,
-      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "matched_count": 4,
+      "checked_at": "2026-12-12T14:44:11.831265+00:00",
       "error": null
     }
   ],
