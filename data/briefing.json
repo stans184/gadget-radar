@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T15:27:19.732153+00:00",
+  "updated_at": "2026-12-12T15:37:02.405900+00:00",
   "counts": {
     "owned_devices": 5,
     "watched_devices": 6,
@@ -8,7 +8,7 @@
     "top_stories": 2,
     "unconfirmed_rumors": 10,
     "user_issues": 4,
-    "health_warnings": 2
+    "health_warnings": 5
   },
   "top_story_ids": [
     "818fe92692c3",
@@ -37,6 +37,27 @@
     "iss-52e0d5f281"
   ],
   "warnings": [
+    {
+      "id": "galaxy-s26-ultra-beta",
+      "name": "Galaxy S26 Ultra (Beta)",
+      "category": "firmware_beta",
+      "status": "unavailable",
+      "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "id": "galaxy-z-fold-8-beta",
+      "name": "Galaxy Z Fold 8 (Beta)",
+      "category": "firmware_beta",
+      "status": "unavailable",
+      "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
+    },
+    {
+      "id": "sammobile",
+      "name": "SamMobile",
+      "category": "news_source",
+      "status": "unavailable",
+      "error_message": "HTTP 403 access restricted for https://www.sammobile.com/feed/ (access control respected)"
+    },
     {
       "id": "naver-cafe-asamo",
       "name": "아사모 (Naver Cafe)",

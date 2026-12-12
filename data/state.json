@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-12T15:27:19.732153+00:00",
+  "updated_at": "2026-12-12T15:37:02.405900+00:00",
   "summary": {
     "total_devices": 15,
     "supported_firmware_devices": 10,
     "healthy_devices": 10,
     "error_devices": 0,
     "new_releases_detected": 0,
-    "translations_performed": 204
+    "translations_performed": 19
   },
   "notified_keys": [],
   "devices": [
@@ -54,13 +54,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-12T15:27:19.732153+00:00"
+        "checked_at": "2026-12-12T15:37:02.405900+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -69,14 +69,14 @@
         "name": "iPhone 16 Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_attempt_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 773,
+        "response_time_ms": 442,
         "data_age_hours": 0.0
       }
     },
@@ -266,8 +266,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -275,16 +275,16 @@
         "id": "galaxy-s26-ultra-beta",
         "name": "Galaxy S26 Ultra (Beta)",
         "category": "firmware_beta",
-        "status": "healthy",
-        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
+        "status": "unavailable",
+        "last_attempt_at": "2026-12-12T15:37:02.405900+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 0,
-        "error_type": null,
-        "error_message": null,
-        "collected_count": 1,
+        "consecutive_failures": 1,
+        "error_type": "HTTPStatusError",
+        "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 1060,
-        "data_age_hours": 0.0
+        "response_time_ms": 150,
+        "data_age_hours": 0.2
       }
     },
     {
@@ -422,8 +422,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -431,16 +431,16 @@
         "id": "galaxy-z-fold-8-beta",
         "name": "Galaxy Z Fold 8 (Beta)",
         "category": "firmware_beta",
-        "status": "healthy",
-        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
+        "status": "unavailable",
+        "last_attempt_at": "2026-12-12T15:37:02.405900+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 0,
-        "error_type": null,
-        "error_message": null,
-        "collected_count": 1,
+        "consecutive_failures": 1,
+        "error_type": "HTTPStatusError",
+        "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
+        "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 869,
-        "data_age_hours": 0.0
+        "response_time_ms": 80,
+        "data_age_hours": 0.2
       }
     },
     {
@@ -616,8 +616,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -779,13 +779,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-12T15:27:19.732153+00:00"
+        "checked_at": "2026-12-12T15:37:02.405900+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -794,14 +794,14 @@
         "name": "M1 MacBook Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_attempt_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 275,
+        "response_time_ms": 214,
         "data_age_hours": 0.0
       }
     },
@@ -979,8 +979,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1063,8 +1063,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1094,7 +1094,7 @@
       "release_url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.6",
       "title": "v25.12.6",
       "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the sixth service release of the OpenWrt 25.12 stable series.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=25.12.6\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/25.12.6/targets/\r\n\r\n\r\nMain changes between OpenWrt 25.12.5 and OpenWrt 25.12.6\r\n=========================================================\r\n\r\nOnly the main changes are listed below. See the [full changelog](https://openwrt.org/releases/25.12/changelog-25.12.6) for details.\r\n\r\n\r\nSecurity fixes\r\n==============\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * **uhttpd (web server, enabled by default with LuCI):** uhttpd was updated to a newer version that fixes five published advisories, all reachable without authentication:\r\n    * **CVE-2026-102338** (High): memory-exhaustion denial of service caused by an unlimited number of HTTP request headers. https://github.com/openwrt/uhttpd/security/advisories/GHSA-vhx4-3p5q-m59q\r\n    * **No CVE assigned** (High): out-of-bounds write caused by a type confusion of the `params` field in `POST /ubus/call/` requests. https://github.com/openwrt/uhttpd/security/advisories/GHSA-2mpg-6wp5-435p\r\n    * **No CVE assigned** (High): unlimited memory growth, because the URL path was leaked on every non-POST `/ubus` request. https://github.com/openwrt/uhttpd/security/advisories/GHSA-83vv-qrc6-h3hx\r\n    * **No CVE assigned** (Moderate): HTTP request smuggling (CL.0), because a keep-alive connection was reused while a request body was still unread. https://github.com/openwrt/uhttpd/security/advisories/GHSA-c2wg-hcff-hqrm\r\n    * **No CVE assigned** (Moderate): a leaked client reference on `/ubus/subscribe/` could permanently block the listener. https://github.com/openwrt/uhttpd/security/advisorie...",
-      "changelog_ko": "안녕하세요.\n\nOpenWrt 커뮤니티는 OpenWrt 25.12 안정적인 시리즈의 여섯 번째 서비스 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\n\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\n  * https://firmware-selector.openwrt.org/?version=25.12.6\n\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\n  * https://downloads.openwrt.org/releases/25.12.6/targets/\n\n\nOpenWrt 25.12.5와 OpenWrt 25.12.6 간의 주요 변경 사항\n========================================================\n\n아래에는 주요 변경 사항만 나열되어 있습니다. 자세한 내용은 [전체 변경 로그](https://openwrt.org/releases/25.12/changelog-25.12.6)를 참조하세요.\n\n\n보안 수정\n==============\n\n이 릴리스에서는 핵심 네트워크에서 원격으로 트리거할 수 있는 여러 가지 취약점을 수정합니다.\n기본적으로 활성화된 서비스입니다. 업데이트하는 것이 좋습니다.\n\n  * **uhttpd(웹 서버, LuCI를 통해 기본적으로 활성화됨):** uhttpd는 인증 없이 모두 접근할 수 있는 5개의 게시된 권고를 수정하는 최신 버전으로 업데이트되었습니다.\n    * **CVE-2026-102338**(높음): 무제한의 HTTP 요청 헤더로 인해 발생하는 메모리 고갈 서비스 거부입니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-vhx4-3p5q-m59q\n* **CVE 할당 없음**(높음): `POST /ubus/call/` 요청에서 `params` 필드의 유형 혼동으로 인해 범위를 벗어난 쓰기가 발생했습니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-2mpg-6wp5-435p\n    * **CVE 할당 없음**(높음): POST가 아닌 모든 `/ubus` 요청에서 URL 경로가 유출되었기 때문에 무제한 메모리 증가입니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-83vv-qrc6-h3hx\n    * **CVE 할당 없음**(보통): HTTP 요청 밀수(CL.0), 요청 본문을 아직 읽지 않은 동안 연결 유지 연결이 재사용되었기 때문입니다. https://github.com/openwrt/uhttpd/security/advisori...",
+      "changelog_ko": "안녕하세요.\n\nOpenWrt 커뮤니티는 OpenWrt 25.12 안정 시리즈의 여섯 번째 서비스 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\n\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\n  * https://firmware-selector.openwrt.org/?version=25.12.6\n\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\n  * https://downloads.openwrt.org/releases/25.12.6/targets/\n\n\nOpenWrt 25.12.5와 OpenWrt 25.12.6 간의 주요 변경 사항\n========================================================\n\n아래에는 주요 변경 사항만 나열되어 있습니다. 자세한 내용은 [전체 변경 로그](https://openwrt.org/releases/25.12/changelog-25.12.6)를 참조하세요.\n\n\n보안 수정\n==============\n\n이 릴리스에서는 핵심 네트워크에서 원격으로 트리거할 수 있는 여러 가지 취약점을 수정합니다.\n기본적으로 활성화된 서비스입니다. 업데이트하는 것이 좋습니다.\n\n  * **uhttpd(웹 서버, LuCI를 통해 기본적으로 활성화됨):** uhttpd는 인증 없이 모두 접근할 수 있는 5개의 게시된 권고를 수정하는 최신 버전으로 업데이트되었습니다.\n    * **CVE-2026-102338**(높음): 무제한의 HTTP 요청 헤더로 인해 발생하는 메모리 고갈 서비스 거부. https://github.com/openwrt/uhttpd/security/advisories/GHSA-vhx4-3p5q-m59q\n* **CVE 할당 없음**(높음): `POST /ubus/call/` 요청에서 `params` 필드의 유형 혼동으로 인해 범위를 벗어난 쓰기가 발생했습니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-2mpg-6wp5-435p\n    * **CVE 할당 없음**(높음): POST가 아닌 모든 `/ubus` 요청에서 URL 경로가 유출되었기 때문에 무제한 메모리 증가입니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-83vv-qrc6-h3hx\n    * **CVE 할당 없음**(보통): HTTP 요청 밀수(CL.0), 요청 본문을 아직 읽지 않은 동안 연결 유지 연결이 재사용되었기 때문입니다. https://github.com/openwrt/uhttpd/security/advisori...",
       "is_prerelease": false,
       "tags": [
         "Security",
@@ -1107,7 +1107,7 @@
           "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
           "title": "v24.10.8",
           "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nThis release fixes many security issues, several of them remotely triggerable in network services that are enabled by default. We strongly recommend everyone to upgrade.\r\n\r\nThe OpenWrt 24.10 series is in security maintenance (only security problems are fixed), with end of life (EoL) projected for September 2026. We recommend migrating to OpenWrt 25.12 before then.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nMain changes between OpenWrt 24.10.7 and OpenWrt 24.10.8\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.8](https://openwrt.org/releases/24.10/changelog-24.10.8) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * odhcpd (DHCPv6/DHCPv4/RA server, enabled by default): multiple vulnerabilities reachable by a network-adjacent, unauthenticated attacker were fixed:\r\n    * CVE-2026-53921 (Critical): stack buffer overflow in the DHCPv6 IA reply serialization, triggerable with crafted DHCPv6 REQUEST packets.\r\n      https://github.com/openwrt/odhcpd/security/advisories/GHSA-7fwx-hhrg-3496\r\n    * Reconfigure-Accept stack buffer overflow (High, no CVE assigned): the Reconfigure-Accept reply block wrote 36 bytes into the response buffer without checking the remaining space, leading to a pre-auth out-of-bounds write.\r\n      https://github.com/openwrt/openwrt/security/advisories/GHSA-q6wx-p68j-chp9\r\n    * CVE-2026-53918 (High): use-after-free through a dangling first-lease pointer in the DHCPv6 IA handler.\r\n      https://github.com/openwrt/odhcpd/securi...",
-          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
+          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 트리거될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -1251,8 +1251,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1442,8 +1442,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1630,8 +1630,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
-        "last_success_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
+        "last_success_at": "2026-12-12T15:37:02.405900+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1674,7 +1674,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1716,7 +1716,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1758,7 +1758,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1798,7 +1798,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1839,7 +1839,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-12T15:27:19.732153+00:00",
+        "last_checked_at": "2026-12-12T15:37:02.405900+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
