@@ -1,41 +1,30 @@
 # 📡 Gadget Firmware & News Radar
 
-> **GitHub Actions + GitHub Pages로 운영하는 서버 비용 0원의 개인 맞춤형 펌웨어·가젯 레이더**  
-> 내가 보유한 전자기기의 최신 펌웨어 업데이트와 관심 신제품 소식을 매일 아침 한눈에 확인하세요.
-
----
-
-## 📌 프로젝트 배경 및 차별점
-
-기존의 펌웨어 확인 및 뉴스 트래킹 도구는 다음과 같은 한계가 있습니다.
-* **단일 생태계 한정:** `ipsw.me` 같은 서비스는 Apple 기기에만 특화되어 있어 카메라, 커스텀 키보드, UMPC, 공유기 등을 통합 관리할 수 없음
-* **높은 관리 피로도:** 범용 웹페이지 감시 도구(`changedetection.io` 등)는 별도 서버가 필요하거나 페이지 레이아웃 변경으로 인한 오탐(노이즈)이 잦음
-* **보유 장비 상태 부재:** 단순 RSS 애그리게이터는 뉴스만 나열할 뿐, "내가 가진 기기의 현재 설치 버전 vs 최신 버전" 비교를 지원하지 않음
-
-**Gadget Firmware & News Radar**는 `devices.yaml`에 내 장비 목록과 관심 키워드만 적어두면, GitHub Actions가 매일 자동으로 데이터를 수집해 **업데이트가 필요한 기기만 최상단에 띄워주는 개인화 대시보드**를 제공합니다.
+> **GitHub Actions + GitHub Pages로 운영하는 서버 비용 0원의 개인 맞춤형 펌웨어·베타·글로벌 가젯 레이더 (PWA)**  
+> 스마트폰 홈 화면에 웹 앱으로 추가해 내가 보유한 전자기기의 최신 정식/베타 펌웨어와 전 세계 신제품·루머를 매일 아침 한눈에 확인하세요.
 
 ---
 
 ## ✨ 주요 기능
 
-### 1. 3종 하이브리드 수집 어댑터 (Python)
-* **GitHub Releases 어댑터:** QMK/ZMK 키보드, OpenWrt, UMPC 커뮤니티 툴 등 오픈소스 펌웨어 자동 추적
-* **RSS / Atom 어댑터:** `ipsw.me` 피드, 주요 IT 매체(The Verge, GSMArena 등), 제조사 뉴스룸 수집
-* **정적 HTML / JSON 파서 어댑터:** 제조사 공식 지원 페이지에서 CSS 선택자나 정규식으로 최신 버전 문자열 추출
+### 1. 3종 하이브리드 수집 어댑터 + 베타 채널 병행 추적 (`scripts/`)
+* **GitHub Releases 어댑터 (`github.py`):** ZMK 키보드, OpenWrt, Bazzite(UMPC), Home Assistant 등 오픈소스 정식·프리릴리즈(Beta/RC) 추적
+* **RSS / Atom 어댑터 (`rss.py`):** Apple Developer Releases(iOS·macOS Beta/RC), SamMobile(One UI Beta) 등 피드 추적
+* **정적 HTML / JSON / Samsung FOTA 어댑터 (`html_parser.py`):**
+  * `api.ipsw.me` 공식 서명 펌웨어 (iPhone 16 Pro, M1 MacBook Pro)
+  * 삼성 공식 한국 자급제(`KOO`) 변경 이력 페이지 (`Galaxy S26 Ultra SM-S948N`, `Galaxy Z Fold 8 SM-F971N`)
+  * 한국닌텐도 공식 업데이트 페이지 (`Nintendo Switch`)
 
-### 2. 개인화 대시보드 & 스마트 알림
-* **🔄 내 설치 버전 동기화 (`LocalStorage`):** 브라우저에서 각 기기의 현재 버전을 기록하고 `업데이트 완료`를 클릭하면, 최신 버전과 비교해 업데이트가 필요한 기기만 상단에 강조 표시
-* **📰 신제품·루머 키워드 레이더:** `Thunderbolt 5`, `OLED`, `Handheld` 등 관심 키워드가 포함된 기사만 필터링해 별도 브리핑 탭에 정리
-* **🩺 수집기 헬스 체크 (Source Health):** 제조사 웹페이지 구조 변경 등으로 파싱이 실패하면 조용히 누락되지 않고 대시보드에 `파싱 점검 필요` 배지 표시
-* **🏷️ 변경점 자동 태깅 & 푸시 알림:** 릴리즈 노트에서 `Security`, `Fix`, `New Feature`, `Beta` 키워드를 자동 태깅하고, 신규 버전이 감지된 날에만 Discord/Telegram Webhook 알림 발송
+### 2. 글로벌 신제품·루머 뉴스 레이더 + 한국어 자동 번역 (`translate.py`)
+* **전 세계 테크 뉴스 & 루머 수집:** 미국/글로벌(The Verge, 9to5Mac, MacRumors, SamMobile, GSMArena, Nintendo Life), 한국(ZDNet Korea, 전자신문), 일본(GIGAZINE, PC Watch, GAME Watch), 독일(heise online), 중국(IT之家)
+* **원문 ↔ 한국어 번역 전환:** 수집 시 무료 번역 + JSON 캐시로 한국어 번역을 저장하며, 대시보드 전체 또는 개별 카드에서 **한국어 번역 / 해외 원문**을 즉시 토글 가능
 
----
-
-## 🎨 UI/UX 방향성
-
-* **아침 30초 브리핑 헤더:** 최상단에 `업데이트 대기 N건` · `최근 7일 신규 릴리즈` · `오늘의 관심 신제품` · `마지막 수집 시각` 요약 카드 배치
-* **액션 우선 정렬 + 카테고리 칩:** 가나다순 대신 **`업데이트 필요` → `최근 릴리즈` → `최신 유지 중`** 순으로 자동 정렬하고, 카테고리 칩(`카메라`, `PC/UMPC`, `오디오`, `네트워크`)으로 즉시 필터링
-* **인라인 릴리즈 노트 아코디언:** 외부 링크로 매번 이동하지 않고 카드 안에서 핵심 변경사항(Changelog)과 이전 버전 히스토리를 바로 펼쳐 확인
+### 3. 모바일 퍼스트 PWA 대시보드 (`web/`)
+* **홈 화면 웹 앱 지원:** `manifest.webmanifest`, 앱 아이콘, iOS Safe Area, Service Worker(네트워크 우선 + 오프라인 폴백), 하단 고정 탭바
+* **3단 테마 전환:** `시스템` / `라이트` / `다크` 토글 + 모바일 상태바 `theme-color` 실시간 연동
+* **내 설치 버전 동기화 (`LocalStorage`):** 기기별 현재 설치 버전 입력, 원클릭 `업데이트 완료` 및 `베타 설치됨` 동기화, JSON 백업/복원 지원
+* **액션 우선 정렬 & 헬스 체크:** `업데이트 필요` → `파싱 점검 필요` → `최근 7일 릴리즈` → `최신 유지 중` 순 자동 정렬, 파싱 실패 시 기존 데이터 유지 + 경고 배지
+* **자동 태깅 & Webhook 알림 (`notify.py`):** `Security`, `Fix`, `New Feature`, `Beta` 자동 태깅, 신규 정식/베타 릴리즈 감지 시에만 Discord / Telegram Webhook 알림 발송
 
 ---
 
@@ -46,85 +35,69 @@
         │
         ▼
 [Python 수집기 (scripts/fetch.py)] ◄── config/devices.yaml & keywords.yaml
-        │  (GitHub API / RSS / HTML 파싱 + 개별 예외 격리)
+        │  (GitHub API / RSS / HTML·JSON·Samsung Doc 파싱 + 무료 한국어 번역 캐시)
         ▼
-[Diff 비교 & 데이터 갱신] ──► (신규 버전 감지 시) Discord / Telegram Webhook 알림
+[Diff 비교 & 데이터 갱신] ──► (신규 정식/베타 감지 시) Discord / Telegram Webhook
         │
         ▼
 [data/state.json & data/news.json 커밋]
         │
         ▼
-[Vite + React 정적 빌드] ──► [GitHub Pages 자동 배포]
-```
-
-### 설정 파일 예시 (`config/devices.yaml`)
-```yaml
-devices:
-  - id: "zmk-firmware"
-    name: "커스텀 키보드 (ZMK)"
-    category: "Keyboard"
-    adapter: "github_release"
-    source: "zmkfirmware/zmk"
-
-  - id: "iphone-ios"
-    name: "iPhone (iOS)"
-    category: "Mobile"
-    adapter: "rss"
-    source: "https://ipsw.me/rss"
-    filter_keyword: "iOS"
-
-  - id: "sony-a7c2"
-    name: "Sony A7C II"
-    category: "Camera"
-    adapter: "html_regex"
-    source: "https://www.sony.co.kr/electronics/support/..."
-    pattern: "Ver\\.\\s*([0-9]+\\.[0-9]+)"
+[Vite + React + Tailwind PWA 빌드] ──► [GitHub Pages 자동 배포]
 ```
 
 ---
 
-## 🛠️ 기술 스택 및 폴더 구조
-
-* **Collector (Automation):** Python 3.11+, `httpx`, `feedparser`, `beautifulsoup4`, `pyyaml`
-* **Frontend:** Vite, React, TypeScript, Tailwind CSS
-* **CI/CD & Hosting:** GitHub Actions, GitHub Pages
+## 📂 폴더 구조
 
 ```text
 gadget-firmware-radar/
 ├── config/
-│   ├── devices.yaml        # 추적할 내 장비 및 소스 목록
-│   └── keywords.yaml       # 신제품/루머 필터링 키워드 및 RSS 목록
+│   ├── devices.yaml        # 내 보유 기기 5종 + 예시 기기 및 베타 추적 소스
+│   └── keywords.yaml       # 글로벌 국가별 뉴스 RSS 및 다국어 키워드 설정
 ├── scripts/
-│   ├── adapters/           # github.py, rss.py, html_parser.py
+│   ├── adapters/           # base.py, github.py, rss.py, html_parser.py
+│   ├── tagging.py          # Security / Fix / New Feature / Beta 자동 태깅
+│   ├── translate.py        # 캐시 기반 무료 한국어 번역기
 │   ├── notify.py           # Discord / Telegram Webhook 발송
-│   └── fetch.py            # 메인 수집 및 state.json Diff 스크립트
+│   ├── fetch.py            # 메인 수집·번역·Diff 오케스트레이터
+│   └── tests/              # pytest 단위 테스트
 ├── data/
-│   ├── state.json          # 자동 갱신되는 펌웨어 최신 상태 및 헬스 로그
-│   └── news.json           # 자동 갱신되는 키워드 필터링 가젯 뉴스
-├── web/                    # Vite + React 정적 대시보드 프론트엔드
+│   ├── state.json          # 최신 펌웨어 상태, 히스토리, 베타, 헬스 로그
+│   └── news.json           # 글로벌 키워드 필터링 뉴스 (원문 + 한국어)
+├── web/                    # Vite + React + TypeScript + Tailwind PWA 대시보드
 └── .github/workflows/
     └── update-and-deploy.yml
 ```
 
 ---
 
-## 🗺️ 개발 로드맵
-
-- [ ] **Phase 1 (MVP):** `devices.yaml` 스키마 확정, GitHub Releases / RSS 수집기 구현, 기본 대시보드 UI 및 GitHub Actions 자동 배포 연동
-- [ ] **Phase 2 (개인화):** `LocalStorage` 기반 내 설치 버전 비교 기능, `업데이트 완료` 토글, 수집기 헬스 체크 배지 추가
-- [ ] **Phase 3 (확장):** HTML 정규식 파서 어댑터 추가, 릴리즈 노트 키워드 자동 태깅, Discord/Telegram Webhook 알림 연동
-
----
-
-## 🚀 로컬 테스트
+## 🚀 로컬 실행 및 테스트
 
 ```bash
-# 1. 수집 스크립트 수동 실행
-pip install -r scripts/requirements.txt
-python scripts/fetch.py
+# 1. Python 수집기 실행 & 테스트
+python3 -m venv .venv
+.venv/bin/pip install -r scripts/requirements.txt
+.venv/bin/python -m pytest -v scripts/tests
+.venv/bin/python scripts/fetch.py --skip-notify
 
 # 2. 프론트엔드 로컬 확인
 cd web
 npm install
 npm run dev
 ```
+
+## 🔔 GitHub Pages & 알림 설정
+
+1. **GitHub Pages 활성화:** 저장소 `Settings → Pages → Build and deployment → Source`를 **GitHub Actions**로 설정
+2. **Webhook 알림 (선택):** 저장소 `Settings → Secrets and variables → Actions`에 아래 시크릿을 등록하면 신규 릴리즈가 감지된 날에만 알림이 발송됩니다.
+   * Discord: `DISCORD_WEBHOOK_URL`
+   * Telegram: `TELEGRAM_BOT_TOKEN`, `TELEGRAM_CHAT_ID`
+
+---
+
+## 🗺️ 개발 로드맵
+
+- [x] **Phase 1 (MVP):** `devices.yaml` 스키마 확정, GitHub Releases / RSS 수집기 구현, 기본 대시보드 UI 및 GitHub Actions 자동 배포 연동
+- [x] **Phase 2 (개인화):** `LocalStorage` 기반 내 설치 버전 비교, `업데이트 완료` / `베타 설치됨` 토글, 백업/복원, 수집기 헬스 체크 배지, 모바일 PWA + 3단 테마
+- [x] **Phase 3 (확장):** HTML/JSON/Samsung 공식 파서 어댑터, 베타 채널 추적, 글로벌 다국어 뉴스 + 원문/한국어 번역 토글, 자동 태깅, Discord/Telegram Webhook 알림 연동

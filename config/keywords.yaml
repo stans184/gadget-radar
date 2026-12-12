@@ -1,0 +1,116 @@
+# 글로벌 신제품·루머·펌웨어 뉴스 레이더 설정
+# 모든 국가(미국/글로벌, 한국, 일본, 유럽, 중국)의 테크 뉴스 & 루머 RSS를 수집하고
+# 원문 + 한국어 번역본을 함께 저장합니다.
+
+settings:
+  retention_days: 14
+  max_items: 120
+  max_items_per_feed: 20
+
+# 관심 키워드 목록 (대소문자 무시, 다국어 별칭으로 매칭 후 대표 라벨로 태깅)
+keywords:
+  - label: "iPhone"
+    terms: ["iphone", "아이폰", "ios"]
+  - label: "Galaxy"
+    terms: ["galaxy", "s26", "s27", "samsung", "one ui", "갤럭시", "삼성"]
+  - label: "Foldable"
+    terms: ["fold", "flip", "foldable", "폴드", "플립", "폴더블", "折りたたみ"]
+  - label: "MacBook / macOS"
+    terms: ["macbook", "macos", "apple silicon", "m4", "m5", "m6", "맥북"]
+  - label: "Nintendo Switch"
+    terms: ["nintendo", "switch", "닌텐도", "스위치", "スイッチ", "任天堂"]
+  - label: "Handheld / UMPC"
+    terms: ["handheld", "steam deck", "rog ally", "legion go", "umpc", "bazzite", "휴대용 게임기"]
+  - label: "OLED / Display"
+    terms: ["oled", "tandem", "microled", "qd-oled", "display", "디스플레이"]
+  - label: "Thunderbolt / USB"
+    terms: ["thunderbolt", "usb4", "qi2", "wi-fi 7", "wifi 7", "wi-fi 8"]
+  - label: "Firmware / Beta"
+    terms: ["firmware", "beta", "update", "security patch", "펌웨어", "베타", "업데이트", "アップデート"]
+  - label: "Rumor / Leak"
+    terms: ["rumor", "leak", "leaked", "render", "benchmark", "루머", "유출", "リーク", "爆料"]
+
+# 글로벌 국가별 뉴스 & 루머 RSS 피드
+feeds:
+  # 🇺🇸 US / Global (EN)
+  - id: "the-verge"
+    name: "The Verge"
+    country: "US"
+    lang: "en"
+    url: "https://www.theverge.com/rss/index.xml"
+
+  - id: "9to5mac"
+    name: "9to5Mac"
+    country: "US"
+    lang: "en"
+    url: "https://9to5mac.com/feed/"
+
+  - id: "macrumors"
+    name: "MacRumors"
+    country: "US"
+    lang: "en"
+    url: "https://feeds.macrumors.com/MacRumors-All"
+
+  - id: "sammobile"
+    name: "SamMobile"
+    country: "NL"
+    lang: "en"
+    url: "https://www.sammobile.com/feed/"
+
+  - id: "gsmarena"
+    name: "GSMArena"
+    country: "BG"
+    lang: "en"
+    url: "https://www.gsmarena.com/rss-news-reviews.php3"
+
+  - id: "nintendolife"
+    name: "Nintendo Life"
+    country: "UK"
+    lang: "en"
+    url: "https://www.nintendolife.com/feeds/latest"
+
+  # 🇰🇷 Korea (KO)
+  - id: "zdnet-kr"
+    name: "ZDNet Korea"
+    country: "KR"
+    lang: "ko"
+    url: "https://feeds.feedburner.com/zdkorea"
+
+  - id: "etnews-kr"
+    name: "전자신문 (ETNews)"
+    country: "KR"
+    lang: "ko"
+    url: "https://rss.etnews.com/Section902.xml"
+
+  # 🇯🇵 Japan (JA)
+  - id: "gigazine"
+    name: "GIGAZINE"
+    country: "JP"
+    lang: "ja"
+    url: "https://gigazine.net/news/rss_2.0/"
+
+  - id: "pc-watch"
+    name: "PC Watch"
+    country: "JP"
+    lang: "ja"
+    url: "https://pc.watch.impress.co.jp/data/rss/1.0/pcw/feed.rdf"
+
+  - id: "game-watch"
+    name: "GAME Watch"
+    country: "JP"
+    lang: "ja"
+    url: "https://game.watch.impress.co.jp/data/rss/1.0/gmw/feed.rdf"
+
+  # 🇩🇪 Germany / Europe (DE)
+  - id: "heise"
+    name: "heise online"
+    country: "DE"
+    lang: "de"
+    url: "https://www.heise.de/rss/heise-atom.xml"
+
+  # 🇨🇳 China (ZH)
+  - id: "ithome"
+    name: "IT之家 (ITHome)"
+    country: "CN"
+    lang: "zh"
+    url: "https://www.ithome.com/rss/"

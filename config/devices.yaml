@@ -1,0 +1,137 @@
+# 추적할 전자기기 및 펌웨어 소스 목록
+# owned: true  -> 내가 보유한 기기 (기본 우선 표시)
+# owned: false -> 예시/관심 기기 (필터로 함께 확인 가능)
+# adapter: github_release | rss | html_regex
+# beta_tracker: (선택) 정식 소스 외에 별도 베타/프리릴리즈 피드가 있는 경우 지정
+
+devices:
+  # ============================================================
+  # 1. 내 보유 기기 (My Devices)
+  # ============================================================
+  - id: "iphone-16-pro"
+    name: "iPhone 16 Pro"
+    subtitle: "iOS (정식 + Beta)"
+    category: "Mobile"
+    owned: true
+    adapter: "html_regex"
+    response_format: "json"
+    source: "https://api.ipsw.me/v4/device/iPhone17,1?type=ipsw"
+    items_path: "firmwares"
+    version_field: "version"
+    build_field: "buildid"
+    date_field: "releasedate"
+    url_field: "url"
+    signed_only: true
+    release_page_url: "https://ipsw.me/iPhone17,1"
+    beta_tracker:
+      adapter: "rss"
+      source: "https://developer.apple.com/news/releases/rss/releases.rss"
+      filter_keywords: ["iOS"]
+      exclude_keywords: ["iPadOS", "visionOS", "tvOS", "watchOS"]
+      version_pattern: "iOS\\s+([0-9]+\\.[0-9]+(?:\\.[0-9]+)?(?:\\s+(?:beta|RC)\\s*[0-9]*)?)"
+
+  - id: "galaxy-s26-ultra"
+    name: "Galaxy S26 Ultra"
+    subtitle: "SM-S948N · 한국 자급제 (KOO)"
+    category: "Mobile"
+    owned: true
+    adapter: "html_regex"
+    response_format: "samsung_fota"
+    source: "https://fota-cloud-dn.ospserver.net/firmware/KOO/SM-S948N/version.xml"
+    changelog_url: "https://doc.samsungmobile.com/SM-S948N/KOO/doc.html"
+    release_page_url: "https://doc.samsungmobile.com/SM-S948N/KOO/doc.html"
+    beta_tracker:
+      adapter: "rss"
+      source: "https://www.sammobile.com/feed/"
+      filter_keywords: ["S26", "One UI"]
+      beta_only: true
+      version_pattern: "(One UI\\s+[0-9]+(?:\\.[0-9]+)?\\s*(?:beta|Beta)\\s*[0-9]*)"
+
+  - id: "galaxy-z-fold-8"
+    name: "Galaxy Z Fold 8"
+    subtitle: "SM-F971N · 한국 자급제 (KOO)"
+    category: "Mobile"
+    owned: true
+    adapter: "html_regex"
+    response_format: "samsung_fota"
+    source: "https://fota-cloud-dn.ospserver.net/firmware/KOO/SM-F971N/version.xml"
+    changelog_url: "https://doc.samsungmobile.com/SM-F971N/KOO/doc.html"
+    release_page_url: "https://doc.samsungmobile.com/SM-F971N/KOO/doc.html"
+    beta_tracker:
+      adapter: "rss"
+      source: "https://www.sammobile.com/feed/"
+      filter_keywords: ["Fold 8", "Fold8", "One UI"]
+      beta_only: true
+      version_pattern: "(One UI\\s+[0-9]+(?:\\.[0-9]+)?\\s*(?:beta|Beta)\\s*[0-9]*)"
+
+  - id: "nintendo-switch-1"
+    name: "Nintendo Switch"
+    subtitle: "본체 시스템 소프트웨어 (한국닌텐도)"
+    category: "Console"
+    owned: true
+    adapter: "html_regex"
+    response_format: "html"
+    source: "https://support.nintendo.com/kr/switch/system_update/index.html"
+    css_selector: "body"
+    pattern: "(?:현재\\s*최신\\s*버전\\s*:\\s*|^)([0-9]+\\.[0-9]+\\.[0-9]+)"
+    release_page_url: "https://support.nintendo.com/kr/switch/system_update/index.html"
+
+  - id: "macbook-pro-m1"
+    name: "M1 MacBook Pro"
+    subtitle: "macOS (정식 + Beta)"
+    category: "PC/Mac"
+    owned: true
+    adapter: "html_regex"
+    response_format: "json"
+    source: "https://api.ipsw.me/v4/device/MacBookPro18,3?type=ipsw"
+    items_path: "firmwares"
+    version_field: "version"
+    build_field: "buildid"
+    date_field: "releasedate"
+    url_field: "url"
+    signed_only: true
+    release_page_url: "https://ipsw.me/MacBookPro18,3"
+    beta_tracker:
+      adapter: "rss"
+      source: "https://developer.apple.com/news/releases/rss/releases.rss"
+      filter_keywords: ["macOS"]
+      version_pattern: "macOS\\s+(?:[A-Za-z]+\\s+)?([0-9]+\\.[0-9]+(?:\\.[0-9]+)?(?:\\s+(?:beta|RC)\\s*[0-9]*)?)"
+
+  # ============================================================
+  # 2. 추가 예시 트래킹 (Example Open-Source & Gadget Trackers)
+  # ============================================================
+  - id: "zmk-firmware"
+    name: "커스텀 키보드 (ZMK)"
+    subtitle: "GitHub Releases · 프리릴리즈 포함"
+    category: "Keyboard"
+    owned: false
+    adapter: "github_release"
+    source: "zmkfirmware/zmk"
+    include_prerelease: true
+
+  - id: "openwrt-router"
+    name: "OpenWrt 공유기 펌웨어"
+    subtitle: "GitHub Releases · RC/Beta 포함"
+    category: "Network"
+    owned: false
+    adapter: "github_release"
+    source: "openwrt/openwrt"
+    include_prerelease: true
+
+  - id: "bazzite-umpc"
+    name: "Bazzite (UMPC / Handheld OS)"
+    subtitle: "Steam Deck · ROG Ally · Legion Go"
+    category: "Handheld"
+    owned: false
+    adapter: "github_release"
+    source: "ublue-os/bazzite"
+    include_prerelease: true
+
+  - id: "home-assistant-core"
+    name: "Home Assistant Core"
+    subtitle: "스마트홈 허브 · Beta 포함"
+    category: "Smart Home"
+    owned: false
+    adapter: "github_release"
+    source: "home-assistant/core"
+    include_prerelease: true

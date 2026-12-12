@@ -1,0 +1,1722 @@
+{
+  "updated_at": "2026-12-12T14:38:08.626949+00:00",
+  "keywords": [
+    "iPhone",
+    "Galaxy",
+    "Foldable",
+    "MacBook / macOS",
+    "Nintendo Switch",
+    "Handheld / UMPC",
+    "OLED / Display",
+    "Thunderbolt / USB",
+    "Firmware / Beta",
+    "Rumor / Leak"
+  ],
+  "total_items": 96,
+  "feeds_health": [
+    {
+      "id": "the-verge",
+      "name": "The Verge",
+      "country": "US",
+      "lang": "en",
+      "status": "ok",
+      "matched_count": 2,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "9to5mac",
+      "name": "9to5Mac",
+      "country": "US",
+      "lang": "en",
+      "status": "ok",
+      "matched_count": 11,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "macrumors",
+      "name": "MacRumors",
+      "country": "US",
+      "lang": "en",
+      "status": "ok",
+      "matched_count": 16,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "sammobile",
+      "name": "SamMobile",
+      "country": "NL",
+      "lang": "en",
+      "status": "ok",
+      "matched_count": 10,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "gsmarena",
+      "name": "GSMArena",
+      "country": "BG",
+      "lang": "en",
+      "status": "ok",
+      "matched_count": 14,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "nintendolife",
+      "name": "Nintendo Life",
+      "country": "UK",
+      "lang": "en",
+      "status": "ok",
+      "matched_count": 16,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "zdnet-kr",
+      "name": "ZDNet Korea",
+      "country": "KR",
+      "lang": "ko",
+      "status": "ok",
+      "matched_count": 3,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "etnews-kr",
+      "name": "전자신문 (ETNews)",
+      "country": "KR",
+      "lang": "ko",
+      "status": "ok",
+      "matched_count": 5,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "gigazine",
+      "name": "GIGAZINE",
+      "country": "JP",
+      "lang": "ja",
+      "status": "ok",
+      "matched_count": 5,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "pc-watch",
+      "name": "PC Watch",
+      "country": "JP",
+      "lang": "ja",
+      "status": "ok",
+      "matched_count": 2,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "game-watch",
+      "name": "GAME Watch",
+      "country": "JP",
+      "lang": "ja",
+      "status": "ok",
+      "matched_count": 4,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "heise",
+      "name": "heise online",
+      "country": "DE",
+      "lang": "de",
+      "status": "ok",
+      "matched_count": 3,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    },
+    {
+      "id": "ithome",
+      "name": "IT之家 (ITHome)",
+      "country": "CN",
+      "lang": "zh",
+      "status": "ok",
+      "matched_count": 5,
+      "checked_at": "2026-12-12T14:38:08.626949+00:00",
+      "error": null
+    }
+  ],
+  "items": [
+    {
+      "id": "2d8ca8342dd0",
+      "title": "消息称荣耀 2027 年 15000mAh± 电池已启动量产可行性评估",
+      "title_ko": "Honor의 2027년 15000mAh± 배터리가 대량 생산 타당성 평가를 시작한 것으로 알려졌습니다.",
+      "summary": "IT之家 12 月 12 日消息，据博主 @数码闲聊站 今日爆料，荣耀 Power3 搭载 14000mAh 电池并非终点，2027 年 15000mAh± 已启动量产可行性评估。\n据其透露，春节前预计有四家推出 6 台万级大电池，其中性能最强是天玑 9500S 增强版，电池最大是 14000mAh±。\nIT之家注意到，此前爆料显示荣耀 Power3 手机疑似备案，新机代号 Krupp，搭载天玑 8500 系增强芯、拥有 14000mAh± 超大电池，暂定 1 月登场。\n博主 @数码闲聊站 还透露，\n荣耀正试产 13300mAh 新电池\n。他认为，这块电池有可能在接下来的 7 英寸大屏中端机采用。同时，2027 年还有更大的电池方案。目前，荣耀已推出多款万级容量电池手机，包括 WIN / WIN RT / WIN Turbo（以及二代新机）、Power2、X80 Pro Max 等。",
+      "summary_ko": "12월 12일 IT House 뉴스에 따르면 블로거 @digitalchatstation은 오늘 14000mAh 배터리를 탑재한 Honor Power3가 종착점이 아니라는 소식을 전했습니다. 2027년부터 15000mAh± 양산 타당성 평가가 시작됐다.\n이에 따르면 4개 업체는 춘제 이전에 1만급 대형 배터리 6개를 출시할 예정이며, 그 중 가장 강력한 배터리는 최대 배터리 용량이 14,000mAh±인 Dimensity 9500S 강화 버전이다.\nIT House는 이전 보고서에 Honor Power3 휴대폰이 등록된 것으로 의심되는 것으로 나타났습니다. 새 전화기의 코드명은 Krupp입니다. Dimensity 8500 시리즈 강화 코어를 탑재하고 14000mAh± 대용량 배터리를 탑재했다. 1월 데뷔 예정으로 잠정 결정됐다.\n블로거 @digitalchatstation도 공개되었습니다.\nHonor는 새로운 13300mAh 배터리를 시험 생산하고 있습니다.\n. 그는 이 배터리가 차세대 7인치 대형 스크린 중급 기기에 사용될 수 있다고 믿고 있습니다. 동시에 2027년에는 더 큰 배터리 계획이 있습니다. 현재 Honor는 WIN/WIN RT/WIN Turbo(및 2세대 새 휴대폰), Power2, X80 Pro Max 등을 포함하여 10,000레벨 배터리 용량을 갖춘 여러 휴대폰을 출시했습니다.",
+      "url": "https://www.ithome.com/1/041/047.htm",
+      "source": "IT之家 (ITHome)",
+      "source_id": "ithome",
+      "country": "CN",
+      "lang": "zh",
+      "published_at": "2026-12-12T14:06:58+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "6e09fd03fc72",
+      "title": "Top Stories: iOS 27.3 Next Week, Apple's Early 2027 Release Plans, and More",
+      "title_ko": "주요 뉴스: 다음 주 iOS 27.3, Apple의 2027년 초 출시 계획 등",
+      "summary": "2026 is quickly drawing to a close, but Apple has one more significant batch of updates still to come with iOS 27.3 and related updates seemingly coming next week to deliver a number of new features and improvements.\nThis week also saw us taking a look ahead at Apple's hardware release plans for early 2027, plus another look at the iPhone Duo now that we've had six weeks to spend with it, so read on below for all of...",
+      "summary_ko": "2026년은 빠르게 끝나가고 있지만, Apple은 iOS 27.3과 함께 제공될 또 다른 중요한 업데이트 배치와 다음 주에 출시될 관련 업데이트를 통해 여러 가지 새로운 기능과 개선 사항을 제공할 예정입니다.\n이번 주에는 2027년 초 Apple의 하드웨어 출시 계획을 미리 살펴보고, 이제 6주 동안 사용할 수 있는 iPhone Duo에 대해서도 살펴보았습니다. 아래에서 전체 내용을 읽어보세요.",
+      "url": "https://www.macrumors.com/2026/12/12/top-stories-ios-27-3-next-week/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-12T14:00:13+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "d4f8cbb6da9f",
+      "title": "消息称三星 Galaxy S27 Ultra 开启防窥后，亮度比上代提高 40%",
+      "title_ko": "삼성 갤럭시 S27 울트라의 밝기는 개인정보 보호 기능을 켠 후 이전 세대에 비해 40% 더 높아진 것으로 알려졌습니다.",
+      "summary": "IT之家 12 月 12 日消息，据博主 @i冰宇宙 今日爆料，三星 Galaxy S27 Ultra 的防窥屏 2.0  将带来改善：开启防窥后，亮度比上代提高 40%。\nIT之家注意到，消息源 Lanzuk 此前爆料称三星 Galaxy S27 Ultra 有望搭载升级版\n“隐私屏幕 2.0”\n，而 Galaxy S27 Pro 或将仅配备小幅改进的“隐私屏幕 1.0+”。\n在 Galaxy S26 Ultra 旗舰机型上，三星首次引入了“隐私屏幕”（Privacy Display）功能，通过特殊 OLED 面板控制像素光线的出射方向，从而收窄屏幕侧向可视角度，降低旁人偷看屏幕内容的可能性。不过作为代价，开启该功能后，部分 Galaxy S26 Ultra 用户反馈不仅会收窄可视角度，而且会降低屏幕清晰度。\n而最新消息称 2.0 版本有望改善这个屏幕显示问题，Galaxy S27 Ultra 将采用全新硬件方案；而 Gala...",
+      "summary_ko": "12월 12일 IT House 뉴스에 따르면, 블로거 @i冰Cosmos는 오늘 Samsung Galaxy S27 Ultra의 개인 정보 보호 화면 2.0이 개선될 것이라는 소식을 전했습니다. 개인 정보 보호 기능을 켜면 밝기가 이전 세대보다 40% 더 높아졌습니다.\nIT House는 Lanzuk 소식통이 이전에 Samsung Galaxy S27 Ultra에 업그레이드된 버전이 탑재될 것으로 예상된다는 소식을 전한 것에 주목했습니다.\n\"개인정보 화면 2.0\"\n반면 Galaxy S27 Pro에는 약간 개선된 \"개인 정보 보호 화면 1.0+\"만 장착될 수 있습니다.\n삼성전자는 갤럭시S26 울트라 플래그십 모델에 최초로 '프라이버시 디스플레이' 기능을 도입했다. 특수 OLED 패널을 사용해 픽셀 빛의 출사 방향을 제어해 화면의 측면 시야각을 좁히고 타인이 화면 내용을 엿볼 가능성을 줄이는 기능이다. 하지만 가격만큼 이 기능을 켠 후 일부 갤럭시 S26 울트라 사용자들은 시야각이 좁아질 뿐만 아니라 화면 선명도도 떨어진다고 보고했습니다.\n최신 소식은 버전 2.0에서는 이러한 화면 표시 문제가 개선될 것으로 예상된다는 것입니다. Galaxy S27 Ultra는 새로운 하드웨어 솔루션을 사용합니다. 갈라하면서...",
+      "url": "https://www.ithome.com/1/041/042.htm",
+      "source": "IT之家 (ITHome)",
+      "source_id": "ithome",
+      "country": "CN",
+      "lang": "zh",
+      "published_at": "2026-12-12T13:07:08+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "OLED / Display",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "26496b0deefe",
+      "title": "Digimon Story Time Stranger: A Hero's Eternal Legacy 'Story Trailer' Released",
+      "title_ko": "디지몬 스토리 타임 스트레인저:영웅의 영원한 유산 '스토리 트레일러' 공개",
+      "summary": "The major expansion arrives in 2027.\nBack in September, Bandai Namco announced\nDigimon Story Time Stranger\nwould be getting a major DLC expansion '\nA Hero's Eternal Legacy\n' in\n2027\n.\nFollowing the initial announcement trailer of the \"all-new adventure\", and the news of over 50 new Digimon to collect, the game's official story trailer has now dropped.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "대규모 확장은 2027년에 이뤄집니다.\n반다이남코는 지난 9월 발표했다.\n디지몬 스토리 타임 스트레인저\n대규모 DLC 확장을 받게 될 것입니다.\n영웅의 영원한 유산\n'에\n2027년\n.\n\"완전히 새로운 모험\"의 초기 발표 예고편과 50개 이상의 새로운 디지몬 수집 소식에 이어, 이제 게임의 공식 스토리 예고편이 공개되었습니다.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/news/2026/12/digimon-story-time-stranger-a-heros-eternal-legacy-story-trailer-released",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-12T13:00:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "e7b33c209f0e",
+      "title": "Apple holiday weekend deals: AirPods Pro 3 $100 off, Silver (RED) $130 off, MacBook $400+ off, more from $15",
+      "title_ko": "Apple 휴일 주말 특가: AirPods Pro 3 $100 할인, Silver (RED) $130 할인, MacBook $400 이상 할인, $15부터 추가 혜택",
+      "summary": "As the\nAmazon 2026 Holiday Sale\ncontinues we have the return of\nAirPods Pro 3 back down at the wild $100 off\n(get in there before shipping slips beyond Christmas), Apple’s new\nSilver (RED) AirPods Max 2\ndropping to the best price ever at\n$130 off\n, and the lowest price ever on\nAirPods 5 with Wireless Charging Case\ndown at\n$104 shipped\n(30% off). Those deals join a fleeting chance to score\nApple Watch Series\n12 at $10...",
+      "summary_ko": "다음과 같이\n아마존 2026 홀리데이 세일\n계속해서 우리는\nAirPods Pro 3 다시 $100 할인\n(크리스마스 이후 배송 전표 전에 도착하세요), Apple의 새로운\n실버(빨간색) AirPods Max 2\n역대 최고 가격으로 하락\n$130 할인\n, 사상 최저 가격\n무선 충전 케이스가 포함된 AirPods 5\n아래로\n$104 배송됨\n(30% 할인). 이러한 거래는 일시적인 득점 기회에 합류합니다.\n애플워치 시리즈\n12달러에 10달러...",
+      "url": "https://9to5mac.com/2026/12/12/apple-holiday-weekend-deals-airpods-macbook/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-12T12:56:14+00:00",
+      "matched_keywords": [
+        "MacBook / macOS"
+      ]
+    },
+    {
+      "id": "56bd4230646b",
+      "title": "김현재 교수팀, 거대 결정립 산화물 개발…“차세대 디스플레이·반도체 적용 기대”",
+      "title_ko": "김현재 교수팀, 거대 결정립 산화물 개발…“차세대 디스플레이·반도체 적용 기대”",
+      "summary": "국내 연구진이 기존 대비 21배 큰 거대 결정립 산화물 반도체를 개발하며 차세대 고이동도 옥사이드(HMO) 박막트랜지스터(TFT) 디스플레이와 메모리 반도체 3차원 적층 기술 돌파구를 마련했다. 13일 업계에 따르면, 김현재 연세대 교수 연구팀은 평균 18마이크로미터(㎛) 크기 결정립을 갖춘 산화물 반도체를 구현했다. 결정질 산화물은 비정질 산화물의 반도체 박막에 위치한 원자를 일정한 방향으로 배열해 만든다. 기존 결정질 산화물은 수백 나노미터",
+      "summary_ko": "국내 연구진이 기존 대비 21배 큰 거대 결정립 산화물 반도체를 개발하며 차세대 고이동도 옥사이드(HMO) 박막트랜지스터(TFT) 디스플레이와 메모리 반도체 3차원 적층 기술 돌파구를 마련했다. 13일 업계에 따르면, 김현재 연세대 교수 연구팀은 평균 18마이크로미터(㎛) 크기 결정립을 갖춘 산화물 반도체를 구현했다. 결정질 산화물은 비정질 산화물의 반도체 박막에 위치한 원자를 일정한 방향으로 배열해 만든다. 기존 결정질 산화물은 수백 나노미터",
+      "url": "https://www.etnews.com/20261211000213",
+      "source": "전자신문 (ETNews)",
+      "source_id": "etnews-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T12:00:00+00:00",
+      "matched_keywords": [
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "aafe2290d319",
+      "title": "消息称有厂商考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野",
+      "title_ko": "일부 제조사에서는 곡면 느낌+와이드 화면 뷰 등을 고려해 4곡선 와이드 일자형 스마트폰 출시를 검토 중인 것으로 전해졌다.",
+      "summary": "IT之家 12 月 12 日消息，博主 @数码闲聊站 今日爆料，有手机厂商在考虑推出四曲面阔直板手机，兼顾曲面手感 + 阔屏视野，缺点是不好贴膜。\nIT之家注意到，此前爆料显示京东方 / 华星 / 天马 / 维信诺等面板厂商都在积极送测阔直板，不仅是华为，安卓阵营的阔直板也会在明年迎来集中爆发。\n爆料显示，安卓阵营的阔直板手机中，OPPO 有望率先登场，荣耀紧随其后，剩下几家进度较缓慢，目前立项阶段有影像阔直板手机、中端阔直板手机、性能阔直板手机等。2027 年国产 TOP5 厂商都会上阔直板新机，目前全都立项完成并加速测试中，各种定义都有。\n据IT之家此前报道，\n华为 Pura X View 于 9 月 9 日开启首销\n，搭载麒麟 9030S 处理器，售价 5999 元起。\n华为 Pura X View 阔直板手机搭载了一块 6.39 英寸 2232 × 1320 分辨率屏幕（\n比例 16:9.5\n），四等边黑边宽度均为 1....",
+      "summary_ko": "IT House는 12월 12일 블로거 @digitalchat.com이 일부 휴대폰 제조업체가 곡면 느낌과 와이드 스크린 뷰를 고려한 4곡선 와이드 직선 휴대폰 출시를 고려하고 있다는 소식을 오늘 전했다고 보도했습니다. 단점은 필름 적용이 어렵다는 점이다.\nIT House는 이전 보고서에 따르면 BOE/Huaxing/Tianma/Visionox와 같은 패널 제조업체가 테스트를 위해 적극적으로 넓은 캔디바를 보내고 있는 것으로 나타났습니다. 화웨이뿐 아니라 안드로이드 진영의 넓은 캔디바도 내년 집중폭발을 예고할 전망이다.\n소식에 따르면 OPPO는 안드로이드 진영의 와이드 캔디바 휴대폰 중 가장 먼저 데뷔할 것으로 예상되며, Honor가 그 뒤를 바짝 뒤따를 것으로 예상됩니다. 나머지 소수는 더 느리게 진행되고 있습니다. 현재 프로젝트 승인 단계에는 이미징 와이드 캔디바 휴대폰, 중급 와이드 캔디바 휴대폰, 고성능 와이드 캔디바 휴대폰 등이 있습니다. 2027년에는 국내 상위 5개 제조업체가 새로운 직선 패널 기기를 출시할 예정입니다. 현재 모든 프로젝트가 완료되었으며 다양한 정의에 따라 테스트가 가속화되었습니다.\nIT House의 이전 보고서에 따르면,\n화웨이 Pura X View가 9월 9일 처음으로 판매될 예정입니다.\n, Kirin 9030S 프로세서가 장착되어 있으며 가격은 5,999위안입니다.\nHuawei Pura X View 와이드 스트레이트 휴대폰에는 6.39인치 2232 × 1320 해상도 화면(\n비율 16:9.5\n), 동일한 네 변의 검은색 가장자리의 너비는 1입니다....",
+      "url": "https://www.ithome.com/1/041/029.htm",
+      "source": "IT之家 (ITHome)",
+      "source_id": "ithome",
+      "country": "CN",
+      "lang": "zh",
+      "published_at": "2026-12-12T11:36:05+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "818fe92692c3",
+      "title": "《堕落之主 2》2027 年 4 月 29 日发售，登陆 PC、PS5、Xbox 和任天堂 Switch 2",
+      "title_ko": "Lords of the Fallen 2는 2027년 4월 29일 PC, PS5, Xbox 및 Nintendo Switch 2로 출시됩니다.",
+      "summary": "IT之家 12 月 12 日消息，由 CI Games 开发的黑暗奇幻动作角色扮演游戏《堕落之主 2》（Lords of the Fallen II）在 2026 年 TGA 颁奖典礼上正式公布了其发售日期，确认游戏将于\n2027 年 4 月 29 日\n登陆 PC、PS5、Xbox Series X|S 和 Nintendo Switch 2 平台。\n该作原计划于 2026 年推出，后调整至 2027 年。新预告片展示了游戏战斗系统的进一步扩展，包括威力更强的终结技、新增的完美闪避机制，以及名为 Umbral Grapple 的全新技能。玩家可以利用该技能迅速拉近与敌人的距离，在敌人发动攻击时打断对方，创造反击机会。\n除了基础游戏内容，CI Games 还公布了发售后的扩展内容计划。据官方介绍，《堕落之主 2》将在 2028 年推出首个扩展内容，加入全新生态区域、生物群系、BOSS、敌人、任务和装备。该扩展内容将包含在终极版中，...",
+      "summary_ko": "IT하우스는 CI게임즈가 개발한 다크 판타지 액션 롤플레잉 게임 'Lords of the Fallen II'(Lords of the Fallen II)가 2026년 TGA 시상식에서 출시일을 공식 발표하며 게임 출시를 확정했다고 12일 밝혔다.\n2027년 4월 29일\nPC, PS5, Xbox Series X|S 및 Nintendo Switch 2에서 이용 가능합니다.\n이 게임은 원래 2026년에 출시될 예정이었지만 나중에 2027년으로 조정되었습니다. 새로운 예고편에서는 더욱 강력한 마무리 동작, 새로운 완벽한 회피 메커니즘, Umbral Graapple이라는 새로운 능력을 포함하여 게임의 전투 시스템에 대한 추가 확장을 보여줍니다. 플레이어는 이 스킬을 사용하여 적과의 거리를 빠르게 좁히고, 적의 공격을 방해하며, 반격의 기회를 만들 수 있습니다.\nCI Games는 기본 게임 콘텐츠 외에도 출시 후 확장 콘텐츠에 대한 계획도 발표했습니다. 공식 소개에 따르면, \"Lord of the Fallen 2\"는 2028년에 첫 번째 확장 콘텐츠를 출시할 예정이며, 새로운 생태 지역, 생물군계, BOSS, 적, 임무 및 장비를 추가할 예정입니다. 이 확장팩은 Ultimate Edition에 포함됩니다...",
+      "url": "https://www.ithome.com/1/041/028.htm",
+      "source": "IT之家 (ITHome)",
+      "source_id": "ithome",
+      "country": "CN",
+      "lang": "zh",
+      "published_at": "2026-12-12T11:32:02+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "9009bc1f7c35",
+      "title": "3種類の主要プラグを搭載＆最大100Wの高出力に対応で海外でもコンパクトに複数の機器を同時充電できる「Anker Nano Universal Charger(4-in-1, 100W, Display)」レビュー",
+      "title_ko": "3종류의 주요 플러그를 탑재＆최대 100W의 고출력에 대응해 해외에서도 컴팩트하게 복수의 기기를 동시 충전할 수 있는 「Anker Nano Universal Charger(4-in-1, 100W, Display)」리뷰",
+      "summary": "Ankerは3種類の主要プラグを搭載して世界各国のプラグ形状に変換が可能なユニバーサルチャージャー「Anker Nano Universal Charger(4-in-1, 100W, Display)」を2026年11月24日に発売しました。コンパクトに持ち運び可能＆ディスプレイ付きでリアルタイムの情報を確認可能な海外旅行や出張に最適なアイテムになっているとのことなので、編集部に届いたものをさっそく使用してみました。\n続きを読む...",
+      "summary_ko": "Anker는 3종류의 주요 플러그를 탑재해 세계 각국의 플러그 형상으로 변환이 가능한 유니버설 충전기 「Anker Nano Universal Charger(4-in-1, 100W, Display)」를 2026년 11월 24일에 발매했습니다. 컴팩트하게 운반 가능＆디스플레이 첨부로 리얼타임의 정보를 확인 가능한 해외 여행이나 출장에 최적인 아이템이 되고 있다는 것이므로, 편집부에 도착한 것을 즉시 사용해 보았습니다.\n더 읽기 ...",
+      "url": "https://gigazine.net/news/20261212-anker-nano-universal-charger/",
+      "source": "GIGAZINE",
+      "source_id": "gigazine",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-12T11:30:00+00:00",
+      "matched_keywords": [
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "851b2ce9e3a5",
+      "title": "Deals: Pixel 11 Pro and Pixel 11 Pro XL are up to 20% off, come with a free Pixel Watch 5",
+      "title_ko": "특가: Pixel 11 Pro 및 Pixel 11 Pro XL 최대 20% 할인, 무료 Pixel Watch 5 함께 제공",
+      "summary": "Amazon UK will throw in a free Pixel Watch 5 if you buy a Pixel 11 Pro or 11 Pro XL. It’s the Wi-Fi version of the watch, but you can pick between the 41mm and the 45mm versions – these normally cost £370 and £400, respectively.\nPixel 11 Pro and Pixel 11 Pro XL • The Pixel 11 family\nThe Google Pixel 11 Pro XL starts at £1,050 for the base 12/256GB model. We have versus articles that compare the Pro XL to the Galaxy S...",
+      "summary_ko": "Amazon UK에서는 Pixel 11 Pro 또는 11 Pro XL을 구매하면 Pixel Watch 5를 무료로 제공합니다. Wi-Fi 버전의 시계이지만 41mm 버전과 45mm 버전 중에서 선택할 수 있습니다. 가격은 각각 £370와 £400입니다.\nPixel 11 Pro 및 Pixel 11 Pro XL • Pixel 11 제품군\nGoogle Pixel 11 Pro XL은 기본 12/256GB 모델의 경우 £1,050부터 시작됩니다. Pro XL과 Galaxy S를 비교하는 기사가 있습니다.",
+      "url": "https://www.gsmarena.com/deals_pixel_11_pro_and_pixel_11_pro_xl_are_up_to_20_off_come_with_a_free_pixel_watch_5-news-75880.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-12T11:12:02+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "635c666689d1",
+      "title": "微星 MAG OLED 272QEX24 显示器开售：26.5 英寸 2K 240Hz，2299 元",
+      "title_ko": "MSI MAG OLED 272QEX24 모니터 판매 중: 26.5인치 2K 240Hz, 2299위안",
+      "summary": "IT之家 12 月 12 日消息，微星 MAG OLED 272QEX24 显示器现已开售，\n售价 2299 元\n。\n这款显示器搭载了一块三星 26.5 英寸 QD-OLED 面板，采用全新模具设计，表面硬度提升至 3H，抗刮擦性能提升 2.5 倍；分辨率 2K（2560×1440），刷新率 240Hz，灰阶响应时间低至 0.03ms GTG，通过 VESA ClearMR 13000 动态清晰认证。\n这款显示器色域覆盖 99% DCI-P3、98% Adobe RGB，平均 Delta E ≤ 2，提供出厂校色；搭载 OLED Care 2.0 防烧屏体系，提供三年烧屏质保；提供双 HDMI 2.0b、DP 1.4a、Type-C 及音频接口。\n这款显示器采用龙纹战甲设计，背部带有标志性龙盾信仰图腾，搭配小巧平板底座不占桌面空间，侧置五向摇杆支持单手操控。\nIT之家附这款新品详细参数：\n京东\n微星  MAG OLED 272Q...",
+      "summary_ko": "IT House는 MSI MAG OLED 272QEX24 모니터가 현재 판매 중이라고 12월 12일 보도했습니다.\n가격 : 2299위안\n.\n이 디스플레이에는 새로운 금형 설계를 적용한 삼성 26.5인치 QD-OLED 패널이 탑재되어 표면 경도가 3H로 향상되고 긁힘 방지 기능이 2.5배 향상되었습니다. 해상도 2K(2560×1440), 새로 고침 빈도 240Hz, 그레이스케일 응답 시간 0.03ms GTG, VESA ClearMR 13000 동적 선명도 인증을 통과했습니다.\n이 모니터는 99% DCI-P3, 98% Adobe RGB, 평균 Delta E ≤ 2를 포괄하는 색역을 갖추고 있으며 공장 색상 보정을 제공합니다. OLED Care 2.0 화상 방지 시스템을 탑재하고 3년 번인 보증을 제공합니다. 또한 듀얼 HDMI 2.0b, DP 1.4a, Type-C 및 오디오 인터페이스를 제공합니다.\n이 모니터는 뒷면에 상징적인 용 방패 신앙 토템이 있는 용 패턴의 전투 갑옷 디자인을 채택했습니다. 데스크탑 공간을 차지하지 않는 컴팩트한 태블릿 베이스와 결합됩니다. 측면에 장착된 5방향 조이스틱은 한 손 제어를 지원합니다.\nIT Home은 이 신제품의 세부 매개변수를 첨부합니다.\n징둥\nMSI MAG OLED 272Q...",
+      "url": "https://www.ithome.com/1/041/024.htm",
+      "source": "IT之家 (ITHome)",
+      "source_id": "ithome",
+      "country": "CN",
+      "lang": "zh",
+      "published_at": "2026-12-12T11:08:56+00:00",
+      "matched_keywords": [
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "c358cb5d03c2",
+      "title": "Talking Point: What Are You Playing This Weekend? (12th December)",
+      "title_ko": "요점: 이번 주말에 무엇을 하고 있나요? (12월 12일)",
+      "summary": "Rapturous.\nWelcome folks, to another edition of\nBox Art Br\nThe Weekend!\nGosh, it's been a busy one, huh? The Game Awards happened, and\nNintendo scooped up a few prizes\n, while a\nwhole bunch of announcements\nwere made. We won't go through all of them here, but the highlight was the\nrelease date, collector's edition, and special edition console\nfor\nThe Duskbloods\n. Whoa!\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "기뻐 날뛰는.\n여러분, 다음 버전에 오신 것을 환영합니다.\n박스 아트 브르\n주말!\n맙소사, 그동안 바빴지? 더 게임 어워드(The Game Awards)가 열렸고,\nNintendo는 몇 가지 경품을 훔쳤습니다.\n, 동안\n온갖 공지사항\n만들어졌다. 여기서 모든 내용을 다루지는 않겠지만, 가장 중요한 점은\n출시일, 컬렉터스 에디션, 스페셜 에디션 콘솔\n에 대한\n더스크블러드\n. 와!\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-12th-december",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-12T10:00:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "679ee1571de5",
+      "title": "“입만 뻐끔거려 문자 보낸다”…삼성·아마존도 투자한 '무음 발화 헤드폰'",
+      "title_ko": "“입만 뻐끔거려 문자 보낸다”…삼성·아마존도 투자한 '무음 발화 헤드폰'",
+      "summary": "소리를 내지 않고 입만 움직여도 머릿속에서 떠올린 문장을 문자로 입력할 수 있는 헤드폰이 등장했다. 인공지능(AI)과 전파 감지 기술을 결합한 제품으로, 주변 사람에게 방해를 주지 않고 AI 챗봇이나 스마트기기와 소통할 수 있다는 점이 특징이다. 10일(현지시간) 미국 CNN에 따르면 샌프란시스코에 본사를 둔 스타트업 태싯(Tacit)은 소리를 내지 않고 말을 하는 이른바 '무음 발화'(Silent Speech)를 문자로 변환하는 헤드폰을 개발",
+      "summary_ko": "소리를 내지 않고 입만 움직여도 머릿속에서 떠올린 문장을 문자로 입력할 수 있는 헤드폰이 등장했다. 인공지능(AI)과 전파 감지 기술을 결합한 제품으로, 주변 사람에게 방해를 주지 않고 AI 챗봇이나 스마트기기와 소통할 수 있다는 점이 특징이다. 10일(현지시간) 미국 CNN에 따르면 샌프란시스코에 본사를 둔 스타트업 태싯(Tacit)은 소리를 내지 않고 말을 하는 이른바 '무음 발화'(Silent Speech)를 문자로 변환하는 헤드폰을 개발",
+      "url": "https://www.etnews.com/20261211000284",
+      "source": "전자신문 (ETNews)",
+      "source_id": "etnews-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T10:00:00+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "2ec5137be670",
+      "title": "Ungeplantes Windows-Update und Update-Probleme",
+      "title_ko": "계획되지 않은 Windows 업데이트 및 업데이트 문제",
+      "summary": "Microsoft verteilt ein weiteres ungeplantes Windows-Update. Die Patchday-Updates können zudem Probleme machen.",
+      "summary_ko": "Microsoft는 계획되지 않은 또 다른 Windows 업데이트를 출시하고 있습니다. 화요일 패치 업데이트도 문제를 일으킬 수 있습니다.",
+      "url": "https://www.heise.de/news/Ungeplantes-Windows-Update-und-Update-Probleme-11558454.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "source": "heise online",
+      "source_id": "heise",
+      "country": "DE",
+      "lang": "de",
+      "published_at": "2026-12-12T09:10:00+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "d79a68d8a170",
+      "title": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함",
+      "title_ko": "풀무원, 고객 57만명 개인정보 유출…공동현관 비밀번호 5800여건 포함",
+      "summary": "풀무원의 공식 온라인 쇼핑몰 '샵풀무원(#풀무원)'에서 약 57만명의 고객 개인정보가 유출됐다. 이름과 전화번호, 주소뿐 아니라 배송 정보에 등록된 공동현관 비밀번호도 유출된 것으로 파악됐다. 풀무원은 지난 9일 오후 8시 32분께 외부의 불법적인 시스템 접근으로 고객 개인정보가 유출된 사실을 확인했다고 12일 밝혔다. 풀무원에 따르면 현재까지 파악된 개인정보 유출 대상은 약 57만명이다. 휴면 회원 약 39만3000명, 일반 회원 약 16만2",
+      "summary_ko": "풀무원의 공식 온라인 쇼핑몰 '샵풀무원(#풀무원)'에서 약 57만명의 고객 개인정보가 유출됐다. 이름과 전화번호, 주소뿐 아니라 배송 정보에 등록된 공동현관 비밀번호도 유출된 것으로 파악됐다. 풀무원은 지난 9일 오후 8시 32분께 외부의 불법적인 시스템 접근으로 고객 개인정보가 유출된 사실을 확인했다고 12일 밝혔다. 풀무원에 따르면 현재까지 파악된 개인정보 유출 대상은 약 57만명이다. 휴면 회원 약 39만3000명, 일반 회원 약 16만2",
+      "url": "https://www.etnews.com/20261212000039",
+      "source": "전자신문 (ETNews)",
+      "source_id": "etnews-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T08:48:36+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "a4206d8d00dd",
+      "title": "Samsung may use Exynos more as Qualcomm and MediaTek chips get pricier",
+      "title_ko": "Qualcomm 및 MediaTek 칩 가격이 높아짐에 따라 삼성은 Exynos를 더 많이 사용할 수 있습니다.",
+      "summary": "Rising memory prices have already been pushing up the cost of building smartphones, and now mobile chipset prices are climbing as well. According to Counterpoint Research, the latest flagship chipsets from Qualcomm and MediaTek have become more than 20% more expensive than their predecessors. This is reportedly making Samsung's in-house Exynos chipsets look more attractive.\nCounterpoint attributes the price increases...",
+      "summary_ko": "메모리 가격의 상승은 이미 스마트폰 제조 비용을 상승시켰고, 이제 모바일 칩셋 가격도 상승하고 있습니다. Counterpoint Research에 따르면 Qualcomm과 MediaTek의 최신 주력 칩셋은 이전 제품보다 20% 이상 더 비싸졌습니다. 이로 인해 삼성의 자체 엑시노스 칩셋이 더욱 매력적으로 보이게 되는 것으로 알려졌습니다.\n대위법은 가격이 인상된다고 생각합니다.",
+      "url": "https://www.gsmarena.com/samsung_may_use_exynos_more_as_qualcomm_and_mediatek_chips_get_pricier-news-75881.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-12T08:39:02+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "30d288d1c803",
+      "title": "한국정보보호학회, 이정현 숭실대 교수 새 회장 추인",
+      "title_ko": "한국정보보호학회, 이정현 숭실대 교수 새 회장 추인",
+      "summary": "[지디넷코리아]한국정보보호학회는 11일 오후 서울 잠실 소재 롯데호텔월드에서 제 37차 정기총회를 개최, 이정현 숭실대 교수를 2027년도 회장으로 추인했다. 임기는 1년이다. 이정현 신임 학회장은 네트워크·시스템·모바일 보안 분야 전문가다. 숭실대 전자계산학과 공학사와 공학석사를 거쳐 미국 UC 어바인(University of California, Irvine)에서 컴퓨터학 박사학위를 받았다. 삼성종합기술원 수석연구원과 한국전자통신연구소(ETRI) 연구원, 미국표준기술연구소(NIST) 객원연구원 등을 거쳐 현재 숭실대 소프트웨어학부 교수로 근무하고 있다.학회는 또 이날 2027년도 수석부회장으로 한동국 국민대 교수를 선출, 의결했다. 한 수석부회장은 고려대학교 수학학사와 석사를 거쳐 정보보호로 박사학위(공학박사)를 받았다. 암호와 하드웨어...",
+      "summary_ko": "[지디넷코리아]한국정보보호학회는 11일 오후 서울 잠실 소재 롯데호텔월드에서 제 37차 정기총회를 개최, 이정현 숭실대 교수를 2027년도 회장으로 추인했다. 임기는 1년이다. 이정현 신임 학회장은 네트워크·시스템·모바일 보안 분야 전문가다. 숭실대 전자계산학과 공학사와 공학석사를 거쳐 미국 UC 어바인(University of California, Irvine)에서 컴퓨터학 박사학위를 받았다. 삼성종합기술원 수석연구원과 한국전자통신연구소(ETRI) 연구원, 미국표준기술연구소(NIST) 객원연구원 등을 거쳐 현재 숭실대 소프트웨어학부 교수로 근무하고 있다.학회는 또 이날 2027년도 수석부회장으로 한동국 국민대 교수를 선출, 의결했다. 한 수석부회장은 고려대학교 수학학사와 석사를 거쳐 정보보호로 박사학위(공학박사)를 받았다. 암호와 하드웨어...",
+      "url": "https://zdnet.co.kr/view/?no=20261212170015",
+      "source": "ZDNet Korea",
+      "source_id": "zdnet-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T08:00:15+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "47d1940ca7ae",
+      "title": "折りたたみ式iPhone「iPhone Duo」は画面の開き方に応じてUIがどう変化するのか？2画面マルチタスクや動画再生などを試してみた",
+      "title_ko": "접이식 iPhone \"iPhone Duo\"는 화면을 여는 방법에 따라 UI가 어떻게 변화하는가? 2 화면 멀티 태스킹이나 동영상 재생 등을 시도했습니다.",
+      "summary": "Apple初の折りたたみ式スマートフォン「iPhone Duo」は、端末の向きや折り曲げる角度に応じてアプリのレイアウトが変化する仕組みを備えています。また、内側の大画面ディスプレイでは2つのアプリを左右に並べて操作することも可能です。Appleが開発者向けの講演で紹介したiPhone Duo独自のUI設計を参考に、実際にアプリがどのように動作するのかを動画を交えてチェックしてみました。\n続きを読む...",
+      "summary_ko": "Apple 최초의 접이식 스마트폰 「iPhone Duo」는, 단말의 방향이나 구부리는 각도에 따라 앱의 레이아웃이 변화하는 구조를 갖추고 있습니다. 또한 내부 대형 화면 디스플레이에서는 두 개의 앱을 좌우로 나란히 조작하는 것도 가능합니다. Apple이 개발자를 위한 강연에서 소개한 iPhone Duo 독자적인 UI 설계를 참고로, 실제로 앱이 어떻게 동작하는지를 동영상을 섞어 체크해 보았습니다.\n더 읽기 ...",
+      "url": "https://gigazine.net/news/20261212-apple-iphone-duo-split-view/",
+      "source": "GIGAZINE",
+      "source_id": "gigazine",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-12T08:00:00+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Foldable"
+      ]
+    },
+    {
+      "id": "60017ccf3062",
+      "title": "Injustice 3 Character Roster Revealed",
+      "title_ko": "Injustice 3 캐릭터 명단 공개",
+      "summary": "Including DLC and rumoured characters.\nFollowing a leak, Ed Boon and the team at NetherRealm Studios yesterday officially announced\nInjustice 3\nwould be coming to Switch 2 and other systems in\nApril 2027\n.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "DLC와 소문난 캐릭터가 포함되어 있습니다.\n유출 이후 Ed Boon과 NetherRealm Studios 팀은 어제 공식적으로 발표했습니다.\n불의 3\nSwitch 2 및 기타 시스템에 출시될 예정입니다.\n2027년 4월\n.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/news/2026/12/injustice-3-character-roster-revealed",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-12T06:30:00+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Nintendo Switch",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "765e93c98cca",
+      "title": "iOS版Firefoxがいまだに独自のブラウザエンジン「Gecko」を採用できない理由をMozillaが説明",
+      "title_ko": "iOS판 Firefox가 아직 독자적인 브라우저 엔진 「Gecko」를 채용할 수 없는 이유를 Mozilla가 설명",
+      "summary": "EUや日本ではAppleに対してiOSで独自のブラウザエンジンを使用することを認めるよう求める規制が導入されています。しかし、規制の導入後もApple製のブラウザエンジンであるWebKit以外を採用したブラウザの正式リリースには至っていません。Firefoxを開発するMozillaが2026年11月20日に公式ブログを更新し、iOS版Firefoxへの独自のブラウザエンジン「Gecko」の導入を阻むAppleの条件について説明しています。\n続きを読む...",
+      "summary_ko": "EU와 일본에서는 Apple에 iOS에서 독자적인 브라우저 엔진을 사용하는 것을 인정하도록 요구하는 규제가 도입되고 있습니다. 그러나, 규제의 도입 후에도 Apple제의 브라우저 엔진인 WebKit 이외를 채용한 브라우저의 정식 릴리스에는 이르지 않습니다. Firefox 개발 Mozilla가 2026년 11월 20일에 공식 블로그를 업데이트하고 iOS 버전 Firefox에 독자적인 브라우저 엔진 \"Gecko\"의 도입을 막는 Apple의 조건에 대해 설명합니다.\n더 읽기 ...",
+      "url": "https://gigazine.net/news/20261212firefox-on-ios/",
+      "source": "GIGAZINE",
+      "source_id": "gigazine",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-12T06:00:00+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "92b181545f43",
+      "title": "Googles KI-Brillen: Erste Tests sehen ernsthafte Konkurrenz für Meta",
+      "title_ko": "Google의 AI 안경: 초기 테스트에서 Meta에 대한 심각한 경쟁이 시작되었습니다.",
+      "summary": "Die ersten KI-Brillen von Google und Samsung überzeugen bei Design, Tragekomfort und Technik. Die Datenschutzbedenken bleiben davon unberührt.",
+      "summary_ko": "Google과 Samsung의 첫 번째 AI 안경은 디자인, 편안함, 기술이 인상적입니다. 데이터 보호 문제는 영향을 받지 않습니다.",
+      "url": "https://www.heise.de/news/Googles-KI-Brillen-Erste-Tests-sehen-ernsthafte-Konkurrenz-fuer-Meta-11558230.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "source": "heise online",
+      "source_id": "heise",
+      "country": "DE",
+      "lang": "de",
+      "published_at": "2026-12-12T06:00:00+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "bf893ef11122",
+      "title": "Star Wars: Knights Of The Old Republic Remake Is Still A Legends Story",
+      "title_ko": "스타워즈: 구 공화국의 기사단 리메이크는 여전히 전설적인 이야기입니다",
+      "summary": "But the approach is to make it a \"believable myth\" in canon.\nIn case you missed yesterday's big news, BioWare's classic RPG\nSTAR WARS: Knights of the Old Republic\nis getting a remake for Switch 2 and other platforms.\nWhile there will be changes and updates to this version of the game, game director Uros Banjesevic has confirmed it's still a \"Legends story\" (formerly the Expanded Universe). This information was shared...",
+      "summary_ko": "그러나 접근 방식은 그것을 정경에서 \"믿을 수 있는 신화\"로 만드는 것입니다.\n어제의 빅뉴스를 놓치셨다면, 바이오웨어(BioWare)의 고전 RPG\n스타워즈: 구 공화국의 기사단\nSwitch 2 및 기타 플랫폼에 대한 리메이크를 받고 있습니다.\n이 버전의 게임에 변경 사항과 업데이트가 있을 예정이지만 게임 디렉터 Uros Banjesevic은 이 버전이 여전히 \"전설 스토리\"(이전의 Expanded Universe)임을 확인했습니다. 이 정보는 공유되었습니다...",
+      "url": "https://www.nintendolife.com/news/2026/12/star-wars-knights-of-the-old-republic-remake-is-still-a-legends-story",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-12T05:30:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "313a4e5c930f",
+      "title": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+      "title_ko": "[단독]나이스정보통신 정보 유출…대형 PG사 또 해킹",
+      "summary": "국내 대형 전자지급결제대행(PG) 업체인 나이스정보통신에서 해킹으로 인한 정보 유출 사고가 발생했다. 지난달 NHN KCP, 웰컴페이먼츠, KIS정보통신에 이어 나이스정보통신까지 해킹 피해를 입었다. 중소 PG사뿐 아니라 대형 결제업체에서도 잇따라 해킹 사고가 발생하면서 결제업권 전반으로 보안 우려가 커지고 있다. 12일 본지 취재를 종합하면, 나이스정보통신은 지난 10일 '머니플러스' 서비스를 대상으로 한 해킹 공격으로 가맹점 정보가 유출된",
+      "summary_ko": "국내 대형 전자지급결제대행(PG) 업체인 나이스정보통신에서 해킹으로 인한 정보 유출 사고가 발생했다. 지난달 NHN KCP, 웰컴페이먼츠, KIS정보통신에 이어 나이스정보통신까지 해킹 피해를 입었다. 중소 PG사뿐 아니라 대형 결제업체에서도 잇따라 해킹 사고가 발생하면서 결제업권 전반으로 보안 우려가 커지고 있다. 12일 본지 취재를 종합하면, 나이스정보통신은 지난 10일 '머니플러스' 서비스를 대상으로 한 해킹 공격으로 가맹점 정보가 유출된",
+      "url": "https://www.etnews.com/20261212000034",
+      "source": "전자신문 (ETNews)",
+      "source_id": "etnews-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T05:17:46+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "c4a7eaf0b076",
+      "title": "이재용 회장 장녀 이원주씨, 구글 본사 입사",
+      "title_ko": "이재용 회장 장녀 이원주씨, 구글 본사 입사",
+      "summary": "[지디넷코리아]이재용 삼성전자 회장 장녀 이원주 씨가 구글 본사에 입사했다.12일 뉴스1 등에 따르면 이원주 씨는 이번 주부터 미국 캘리포니아주 실리콘밸리 마운틴뷰 구글 본사에서 데이터 사이언티스트로 근무한 것으로 알려졌다. 이 씨는 2004년 미국 뉴욕 맨해튼에서 태어났다. 서울 용산국제학교와 미국 사립학교 초트 로즈메리 홀을 거쳐 시카고대학교에서 데이터 사이언스를 전공했다. 대학 재학 중에는 퀄컴 등에서 인턴으로 일하며 데이터 사이언스 프로젝트에 참여했다. 이 씨는 올해 시카고대를 졸업했다. 삼성전자는 최근 수년간 구글, 퀄컴 등과 협력을 확대했다. 지난 7월 영국 런던에서 열린 '갤럭시 언팩 2026'에서도 삼성전자는 구글과 퀄컴 협력을 부각했다. '개방성'을 강조하며 폐쇄적 생태계를 구축한 애플도 겨냥했다. 올해 삼성전자 폴더블폰 신제...",
+      "summary_ko": "[지디넷코리아]이재용 삼성전자 회장 장녀 이원주 씨가 구글 본사에 입사했다.12일 뉴스1 등에 따르면 이원주 씨는 이번 주부터 미국 캘리포니아주 실리콘밸리 마운틴뷰 구글 본사에서 데이터 사이언티스트로 근무한 것으로 알려졌다. 이 씨는 2004년 미국 뉴욕 맨해튼에서 태어났다. 서울 용산국제학교와 미국 사립학교 초트 로즈메리 홀을 거쳐 시카고대학교에서 데이터 사이언스를 전공했다. 대학 재학 중에는 퀄컴 등에서 인턴으로 일하며 데이터 사이언스 프로젝트에 참여했다. 이 씨는 올해 시카고대를 졸업했다. 삼성전자는 최근 수년간 구글, 퀄컴 등과 협력을 확대했다. 지난 7월 영국 런던에서 열린 '갤럭시 언팩 2026'에서도 삼성전자는 구글과 퀄컴 협력을 부각했다. '개방성'을 강조하며 폐쇄적 생태계를 구축한 애플도 겨냥했다. 올해 삼성전자 폴더블폰 신제...",
+      "url": "https://zdnet.co.kr/view/?no=20261212141355",
+      "source": "ZDNet Korea",
+      "source_id": "zdnet-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T05:13:55+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "Foldable"
+      ]
+    },
+    {
+      "id": "08dd848aac54",
+      "title": "007 First Light Unveils Free DLC, First '00 Mission' And Surpasses Five Million Sales",
+      "title_ko": "007 First Light, 무료 DLC 공개, 최초의 '00 미션' 공개 및 판매량 500만개 돌파",
+      "summary": "Bond's mission gets underway on Switch 2 next March.\nIO Interactive hasn't slowed down since the launch of the\nexcellent\n007 First Light\n, with regular game updates and free content.\nWith this in mind, it's this week updating the game with new free DLC titled '\nYou Only Live Once\n'. Here's a quick rundown, and you can see it in action in the video above:\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "Bond의 임무는 내년 3월 Switch 2에서 진행됩니다.\nIO Interactive는 출시 이후 속도가 느려지지 않았습니다.\n훌륭하다\n007 퍼스트 라이트\n, 정기적인 게임 업데이트와 무료 콘텐츠가 제공됩니다.\n이를 염두에 두고 이번 주에는 ''라는 제목의 새로운 무료 DLC로 게임을 업데이트합니다.\n당신은 한 번만 산다\n'. 다음은 간략한 요약이며, 위 동영상에서 실제 작동 모습을 볼 수 있습니다.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/news/2026/12/007-first-light-unveils-free-dlc-first-00-mission-and-surpasses-five-million-sales",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-12T04:30:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "cdc1788f2881",
+      "title": "이재용 장녀 이원주, 첫 직장은 구글…삼성 '경쟁자이자 고객사' 택했다",
+      "title_ko": "이재용 장녀 이원주, 첫 직장은 구글…삼성 '경쟁자이자 고객사' 택했다",
+      "summary": "이재용 삼성전자 회장의 장녀 이원주 씨가 미국 구글에 입사했다. 스마트기기 시장에서 삼성전자와 경쟁하는 동시에 핵심 고객사이기도 한 빅테크를 첫 직장으로 택했다. 12일 재계에 따르면 이씨는 최근 미국 실리콘밸리 마운틴뷰 구글 본사에서 데이터 사이언티스트로 근무를 시작했다. 데이터 사이언티스트는 대규모 데이터를 분석해 서비스 개선과 의사결정에 필요한 근거를 도출하는 직무다. 2004년생인 이씨는 서울용산국제학교와 미국 사립학교 초트 로즈메리 홀",
+      "summary_ko": "이재용 삼성전자 회장의 장녀 이원주 씨가 미국 구글에 입사했다. 스마트기기 시장에서 삼성전자와 경쟁하는 동시에 핵심 고객사이기도 한 빅테크를 첫 직장으로 택했다. 12일 재계에 따르면 이씨는 최근 미국 실리콘밸리 마운틴뷰 구글 본사에서 데이터 사이언티스트로 근무를 시작했다. 데이터 사이언티스트는 대규모 데이터를 분석해 서비스 개선과 의사결정에 필요한 근거를 도출하는 직무다. 2004년생인 이씨는 서울용산국제학교와 미국 사립학교 초트 로즈메리 홀",
+      "url": "https://www.etnews.com/20261212000031",
+      "source": "전자신문 (ETNews)",
+      "source_id": "etnews-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T04:08:54+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "42a350059d03",
+      "title": "아이폰 에어2가 마지막…초슬림 아이폰 단종설 솔솔",
+      "title_ko": "아이폰 에어2가 마지막…초슬림 아이폰 단종설 솔솔",
+      "summary": "[지디넷코리아]애플이 내년 초 아이폰 에어2를 출시한 뒤 후속 모델인 아이폰 에어3를 내놓지 않고 초슬림 아이폰 라인업을 중단할 수 있다는 전망이 나왔다.IT매체 폰아레나는 11일(현지시간) 중국 IT 팁스터 픽스드포커스디지털(Fixed Focus Digital)을 인용해 이같이 보도했다.해당 팁스터는 애플이 향후 몇 년간의 제품 출시 계획에 새로운 아이폰 에어 모델을 포함하지 않고 있다고 밝혔다. 특히 애플이 2027년과 2028년 출시를 준비 중인 제품 목록에 초슬림 아이폰인 아이폰 에어3의 모델 번호가 확인되지 않았다고 전했다.이는 아이폰 에어2가 아이폰16 플러스나 아이폰13 미니처럼 후속 모델 없이 단종되는 마지막 제품이 될 가능성을 시사한다.애플이 아이폰 에어 생산을 중단할 가능성은 그리 놀라운 일이 아니다. 아이폰 에어의 판매 부...",
+      "summary_ko": "[지디넷코리아]애플이 내년 초 아이폰 에어2를 출시한 뒤 후속 모델인 아이폰 에어3를 내놓지 않고 초슬림 아이폰 라인업을 중단할 수 있다는 전망이 나왔다.IT매체 폰아레나는 11일(현지시간) 중국 IT 팁스터 픽스드포커스디지털(Fixed Focus Digital)을 인용해 이같이 보도했다.해당 팁스터는 애플이 향후 몇 년간의 제품 출시 계획에 새로운 아이폰 에어 모델을 포함하지 않고 있다고 밝혔다. 특히 애플이 2027년과 2028년 출시를 준비 중인 제품 목록에 초슬림 아이폰인 아이폰 에어3의 모델 번호가 확인되지 않았다고 전했다.이는 아이폰 에어2가 아이폰16 플러스나 아이폰13 미니처럼 후속 모델 없이 단종되는 마지막 제품이 될 가능성을 시사한다.애플이 아이폰 에어 생산을 중단할 가능성은 그리 놀라운 일이 아니다. 아이폰 에어의 판매 부...",
+      "url": "https://zdnet.co.kr/view/?no=20261212073226",
+      "source": "ZDNet Korea",
+      "source_id": "zdnet-kr",
+      "country": "KR",
+      "lang": "ko",
+      "published_at": "2026-12-12T02:07:16+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "56545cc6a04b",
+      "title": "Google Fitbit Air gets 12 new sports modes and improved tracking",
+      "title_ko": "Google Fitbit Air에는 12가지 새로운 스포츠 모드와 향상된 추적 기능이 추가되었습니다.",
+      "summary": "Google's screenless fitness tracker, the Fitbit Air, is getting several new sports modes and improved activity tracking with its latest software update.\nThe update adds 12 new sports modes, including badminton, basketball, baseball, boxing, cricket, mountain biking, padel, pickleball, and soccer, among others.\nAccording to Google, the Fitbit Air can now also track heart rate during swimming and provide a post-workout...",
+      "summary_ko": "Google의 화면 없는 피트니스 추적기인 Fitbit Air는 최신 소프트웨어 업데이트를 통해 몇 가지 새로운 스포츠 모드와 향상된 활동 추적 기능을 제공합니다.\n이 업데이트에는 배드민턴, 농구, 야구, 복싱, 크리켓, 산악자전거, 패들, 피클볼, 축구 등 12개의 새로운 스포츠 모드가 추가되었습니다.\nGoogle에 따르면 Fitbit Air는 이제 수영 중 심박수를 추적하고 운동 후...",
+      "url": "https://www.gsmarena.com/google_fitbit_air_gets_12_new_sports_modes_and_improved_tracking-news-75875.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-12T01:01:02+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "2ef2ede8f354",
+      "title": "Modder Puts Working iOS 27 on GTA VI's In-Game Phone",
+      "title_ko": "Modder는 GTA VI의 게임 내 휴대폰에 iOS 27을 작동시킵니다.",
+      "summary": "Jason and Lucia, the main characters in Grand Theft Auto VI, don't use an iPhone, but one player made a modification to force\niOS 27\nonto the in-game smartphone.\nX user BunnyRabbit said they were able to mod GTA VI using an existing open-source project for running ‌iOS 27‌ on a Windows PC, and shared a video of the GTA VI in-game smartphone running iOS.\nI Put FULL iOS 27 PHONE inside of GTA 6...\nhttps://t.co/jQoFHCE8...",
+      "summary_ko": "Grand Theft Auto VI의 주인공인 Jason과 Lucia는 iPhone을 사용하지 않지만 한 플레이어가 강제로 수정했습니다.\niOS 27\n게임 내 스마트폰에\nX 사용자 BunnyRabbit은 Windows PC에서 iOS 27을 실행하기 위해 기존 오픈 소스 프로젝트를 사용하여 GTA VI를 수정할 수 있었고 iOS를 실행하는 GTA VI 게임 내 스마트폰의 비디오를 공유했다고 말했습니다.\nGTA 6에 전체 iOS 27 휴대폰을 넣었습니다...\nhttps://t.co/jQoFHCE8...",
+      "url": "https://www.macrumors.com/2026/12/11/ios-27-in-gta-vi/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-12T00:17:48+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "3d8241774aed",
+      "title": "Samsung Galaxy Z Fold9 series to have a thinner design and a bigger battery",
+      "title_ko": "삼성 갤럭시 Z 폴드9 시리즈, 더 얇아진 디자인과 더 커진 배터리 탑재",
+      "summary": "Multiple reports have suggested that next year's Galaxy Z Fold9 and Galaxy Z Fold9 Ultra will have the same cameras as their predecessors. While that's disappointing, the Fold9 series will improve in two areas: battery and thickness.\nAccording to a post on Naver by tipster Lanzuk, the Galaxy Z Fold9 series will be slimmer than its predecessors while still offering higher battery capacities. The increase will be betwe...",
+      "summary_ko": "여러 보고서에 따르면 내년 갤럭시 Z 폴드9과 갤럭시 Z 폴드9 울트라에는 전작과 동일한 카메라가 탑재될 것이라고 합니다. 실망스럽기는 하지만 Fold9 시리즈는 배터리와 두께라는 두 가지 영역에서 개선될 것입니다.\n정보 제공자 Lanzuk가 네이버에 게시한 게시물에 따르면 Galaxy Z Fold9 시리즈는 이전 제품보다 얇으면서도 여전히 더 높은 배터리 용량을 제공할 것이라고 합니다. 증가폭은 다음과 같습니다...",
+      "url": "https://www.gsmarena.com/samsung_galaxy_z_fold9_series_bigger_battery_thinner_design_tipped-news-75870.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T22:59:02+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "Foldable"
+      ]
+    },
+    {
+      "id": "27f4c2a978b7",
+      "title": "The best microSD Express card for the Switch 2 is the cheapest one you can find",
+      "title_ko": "Switch 2에 가장 적합한 microSD Express 카드는 가장 저렴한 카드입니다.",
+      "summary": "Unlike the original Nintendo Switch, the Switch 2 uses microSD Express cards to store and play games. While physically identical to microSD cards (aside from a small, somewhat easy-to-miss “EX” emblem etched onto the front of the card, as highlighted in the image above), microSD Express cards are significantly faster. They advertise a 4.4x increase […]",
+      "summary_ko": "원래 Nintendo Switch와 달리 Switch 2는 microSD Express 카드를 사용하여 게임을 저장하고 플레이합니다. microSD Express 카드는 물리적으로 microSD 카드와 동일하지만(위 이미지에서 강조된 것처럼 카드 전면에 작은, 다소 놓치기 쉬운 \"EX\" 엠블럼이 새겨져 있는 것을 제외하고) microSD Express 카드는 훨씬 더 빠릅니다. 그들은 4.4배 증가를 광고합니다 [...]",
+      "url": "https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy",
+      "source": "The Verge",
+      "source_id": "the-verge",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T21:30:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "c1988565c5bf",
+      "title": "【本日みつけたお買い得品】有機ELが2万7,927円引き！ASUSの240Hzモニターがお得。Amazonセール",
+      "title_ko": "【오늘 찾은 저렴한 상품】유기 EL이 2만 7,927엔 할인! ASUS의 240Hz 모니터가 유익. 아마존 세일",
+      "summary": "Amazonにおいて、ASUSのゲーミングモニターがタイムセール中。240Hz表示に対応した26.5型の「ROG Strix OLED XG27AQDMG」は、直近価格から2万7,927円引きの6万2,800円で購入できる。",
+      "summary_ko": "Amazon에서 ASUS의 게이밍 모니터가 타임 세일 중. 240Hz 표시에 대응한 26.5형의 「ROG Strix OLED XG27AQDMG」는, 최근 가격으로부터 2만7,927엔 할인의 6만2,800엔으로 구입할 수 있다.",
+      "url": "https://pc.watch.impress.co.jp/docs/news/todays_sales/2164294.html",
+      "source": "PC Watch",
+      "source_id": "pc-watch",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T21:26:00+00:00",
+      "matched_keywords": [
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "1388419d68de",
+      "title": "Apple explains why the new Custom EQ feature on AirPods is so simple",
+      "title_ko": "Apple은 AirPods의 새로운 Custom EQ 기능이 왜 그렇게 간단한지 설명합니다.",
+      "summary": "With iOS 27 this year, Apple\nadded a long-awaited feature\nfor AirPods users: Custom EQ. This gives you more control over how your\nAirPods\nsound, with the ability to adjust the highs, the mids, and the lows.\nApple’s implementation of Custom EQ is basic, but in a new interview the company says that was exactly the goal.\n9to5Mac is supported by Sony\n: Score Sony’s latest, top-of-the-line, BRAVIA 6 OLED Smart TVs at up t...",
+      "summary_ko": "올해 iOS 27을 통해 Apple은\n오랫동안 기다려온 기능이 추가되었습니다\nAirPods 사용자의 경우: 맞춤형 EQ. 이를 통해 귀하의 작업 방식을 보다 효과적으로 제어할 수 있습니다.\n에어팟\n사운드는 고음, 중음, 저음 조절이 가능합니다.\nApple의 Custom EQ 구현은 기본이지만 새로운 인터뷰에서 회사는 그것이 바로 목표라고 말했습니다.\n9to5Mac은 Sony에서 지원됩니다.\n: Sony의 최신 최고급 BRAVIA 6 OLED 스마트 TV를 최고 수준으로 만나보세요.",
+      "url": "https://9to5mac.com/2026/12/11/apple-explains-why-the-new-custom-eq-feature-on-airpods-is-so-simple/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T21:01:33+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "09dfc2a32fa7",
+      "title": "OpenAI Launches GPT-6.3 Astra as New ChatGPT Flagship",
+      "title_ko": "OpenAI, 새로운 ChatGPT 플래그십으로 GPT-6.3 Astra 출시",
+      "summary": "OpenAI\ntoday announced\na new flagship model for ChatGPT and Codex, GPT–6.3 Astra. The company says GPT–6.3 Astra communicates more clearly and better understands context. It outperforms models like Claude Fable 5.2 and Gemini 4 Neon on most benchmarks measuring coding and professional work, while also offering the lowest cost per task at medium effort.\nThe model can perceive sound and video directly for the first tim...",
+      "summary_ko": "오픈AI\n오늘 발표\nChatGPT 및 Codex의 새로운 주력 모델인 GPT–6.3 Astra. 회사는 GPT–6.3 Astra가 더 명확하게 의사소통하고 상황을 더 잘 이해한다고 말합니다. 코딩 및 전문 작업을 측정하는 대부분의 벤치마크에서 Claude Fable 5.2 및 Gemini 4 Neon과 같은 모델을 능가하는 동시에 중간 노력으로 작업당 가장 낮은 비용을 제공합니다.\n모델은 처음으로 소리와 영상을 직접 인식할 수 있습니다.",
+      "url": "https://www.macrumors.com/2026/12/11/openai-gpt-6-3-astra/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T20:57:16+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "9ee7dd77060b",
+      "title": "Gemini in Chrome can now build skills with you and use them automatically",
+      "title_ko": "Chrome의 Gemini는 이제 당신과 함께 기술을 구축하고 자동으로 사용할 수 있습니다.",
+      "summary": "Google launched skills, reusable instructions that help Gemini handle tasks you repeat, in Gemini in Chrome back in April. Since then, people have created millions of them for things like comparing products and summarizing research. Today, the company is rolling out three updates that it says will make skills more powerful, simpler to build, and easier to use.\nThe first update lets you add reference files to a skill...",
+      "summary_ko": "Google은 지난 4월 Chrome의 Gemini에서 Gemini가 반복 작업을 처리하는 데 도움이 되는 기술과 재사용 가능한 지침을 출시했습니다. 그 이후로 사람들은 제품 비교, 연구 요약 등을 위해 수백만 개의 문서를 만들었습니다. 오늘 회사는 기술을 더욱 강력하고, 구축하기 쉽고, 사용하기 쉽게 만드는 세 가지 업데이트를 발표했습니다.\n첫 번째 업데이트를 통해 스킬에 참조 파일을 추가할 수 있습니다.",
+      "url": "https://www.gsmarena.com/gemini_in_chrome_can_now_build_skills_with_you_and_use_them_automatically-news-75866.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T20:39:02+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "168d116ca208",
+      "title": "This one macOS setting has made my Downloads folder much less cluttered",
+      "title_ko": "이 macOS 설정 하나로 다운로드 폴더가 훨씬 덜 복잡해졌습니다.",
+      "summary": "Depending on what your workflow looks like, you might deal with large volumes of compressed files. This little-known macOS setting makes it much easier to handle them.\nmore…",
+      "summary_ko": "작업 흐름의 모양에 따라 대량의 압축 파일을 처리할 수도 있습니다. 잘 알려지지 않은 이 macOS 설정을 사용하면 처리하기가 훨씬 쉬워집니다.\n더…",
+      "url": "https://9to5mac.com/2026/12/11/this-one-macos-setting-has-made-my-downloads-folder-much-less-cluttered/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T20:36:55+00:00",
+      "matched_keywords": [
+        "Foldable",
+        "MacBook / macOS"
+      ]
+    },
+    {
+      "id": "2959264710ea",
+      "title": "iOS 27.3 launches next week: Here are my three favorite new features",
+      "title_ko": "다음 주에 iOS 27.3 출시: 제가 가장 좋아하는 세 가지 새로운 기능은 다음과 같습니다.",
+      "summary": "iOS 27.3 is almost here, with a launch coming on iPhone in the next few days. Here are my three favorite new features after a month of testing.\nmore…",
+      "summary_ko": "iOS 27.3이 곧 출시될 예정이며, 며칠 내로 iPhone에 출시될 예정입니다. 한 달 간의 테스트를 거쳐 제가 가장 좋아하는 세 가지 새로운 기능은 다음과 같습니다.\n더…",
+      "url": "https://9to5mac.com/2026/12/11/ios-27-3-launches-next-week-here-are-my-three-favorite-new-features/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T20:23:05+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "c06b206ec2b3",
+      "title": "Resident Evil Requiem is half off for the first time for a few more hours",
+      "title_ko": "레지던트 이블 레퀴엠이 처음으로 몇 시간 동안 절반 할인됩니다",
+      "summary": "The “I’ll wait until it’s on sale” crowd can finally get caught up with Capcom’s fantastic Resident Evil Requiem now that it’s steeply discounted until 8:00PM ET. Originally $69.99, it’s down to $34.99 on PlayStation 5, Xbox Series X, and on Nintendo Switch 2 (Game-Key Card) at Amazon — not bad for one of the […]",
+      "summary_ko": "\"판매될 때까지 기다리겠습니다\" 군중은 마침내 Capcom의 환상적인 레지던트 이블 레퀴엠(Resident Evil Requiem)을 따라잡을 수 있게 되었습니다. 이제 이 게임은 동부 표준시 기준 오후 8시까지 대폭 할인됩니다. 원래 $69.99였지만 Amazon의 PlayStation 5, Xbox Series X 및 Nintendo Switch 2(게임 키 카드)에서는 $34.99로 인하되었습니다. […]",
+      "url": "https://www.theverge.com/gadgets/1054984/resident-evil-requiem-half-off-deal-sale-ps5-switch-2-xbox",
+      "source": "The Verge",
+      "source_id": "the-verge",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T20:00:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "44449e5d38f8",
+      "title": "Exclusive: Expert RAW is getting filters, and you’ll make them in Galaxy Enhance-X",
+      "title_ko": "독점: Expert RAW에 필터가 추가되었으며 Galaxy Enhance-X에서 만들 수 있습니다.",
+      "summary": "Samsung is working on a feature that lets you create your own photo filters in Galaxy Enhance-X and then use them while shooting in Expert RAW. This will be the first time Expert RAW gets filters. The feature shows up as a card in the new Discover tab that One UI 9.5 brings to Enhance-X. […]",
+      "summary_ko": "삼성은 Galaxy Enhance-X에서 나만의 사진 필터를 만든 다음 Expert RAW로 촬영하는 동안 사용할 수 있는 기능을 개발하고 있습니다. Expert RAW가 필터를 얻는 것은 이번이 처음입니다. 이 기능은 One UI 9.5가 Enhance-X에 제공하는 새로운 Discover 탭에 카드로 표시됩니다. […]",
+      "url": "https://www.sammobile.com/news/expert-raw-getting-filters-make-them-in-enhance-x/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T19:44:21+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "53848be9f38c",
+      "title": "HomeKit Weekly: SwitchBot Hub 4 gives Apple Home a knob, buttons, and a screen",
+      "title_ko": "HomeKit Weekly: SwitchBot Hub 4는 Apple Home에 손잡이, 버튼 및 화면을 제공합니다.",
+      "summary": "Apple Home is great at automations, but I always love having physical control over various aspects of my smart home when possible. The\nSwitchBot Hub 4\nputs a small color display, a rotary knob, and four shortcut buttons on a small hub that also bridges SwitchBot devices into Apple Home over the Matter protocol\nmore…",
+      "summary_ko": "Apple Home은 자동화 기능이 뛰어나지만 가능하면 스마트 홈의 다양한 측면을 물리적으로 제어할 수 있는 기능을 항상 좋아합니다. 는\n스위치봇 허브 4\nMatter 프로토콜을 통해 SwitchBot 장치를 Apple Home에 연결하는 작은 허브에 작은 컬러 디스플레이, 회전식 손잡이 및 4개의 바로가기 버튼을 배치합니다.\n더…",
+      "url": "https://9to5mac.com/2026/12/11/switchbot-hub-4-gives-apple-home-a-knob-buttons-and-a-screen/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T19:13:14+00:00",
+      "matched_keywords": [
+        "Nintendo Switch",
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "78c4bbc1d0c0",
+      "title": "OpenAI updates ChatGPT with Astra GPT-6.3 model, here’s what’s new",
+      "title_ko": "OpenAI는 Astra GPT-6.3 모델로 ChatGPT를 업데이트합니다. 새로운 기능은 다음과 같습니다.",
+      "summary": "OpenAI has officially detailed its new model, GPT-6.3 Astra. OpenAI says it’s smarter, faster, and better at collaborating. Details below.\nmore…",
+      "summary_ko": "OpenAI는 공식적으로 새로운 모델인 GPT-6.3 Astra를 자세히 설명했습니다. OpenAI는 더 스마트하고 빠르며 협업 능력이 더 뛰어나다고 말합니다. 자세한 내용은 아래를 참조하세요.\n더…",
+      "url": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T19:07:39+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "69850eb76ddd",
+      "title": "Gerüchte: Apple spaltet iPhone-Pro-Reihe 2027 in zwei Varianten auf",
+      "title_ko": "소문: Apple은 2027년에 iPhone Pro 시리즈를 두 가지 변형으로 분할할 예정입니다.",
+      "summary": "Neue Berichte aus der Lieferkette deuten darauf hin, dass Apple 2027 gleich vier Pro-Modelle vorstellen könnte – zwei mit gebogenem, zwei mit flachem Display.",
+      "summary_ko": "공급망의 새로운 보고서에 따르면 Apple은 2027년에 4개의 Pro 모델(2개는 곡면 디스플레이, 2개는 평면 디스플레이)을 출시할 수 있습니다.",
+      "url": "https://www.heise.de/news/Vier-Pro-iPhones-2027-Apple-plant-angeblich-zwei-Designlinien-parallel-11558240.html?wt_mc=rss.red.ho.ho.atom.beitrag.beitrag",
+      "source": "heise online",
+      "source_id": "heise",
+      "country": "DE",
+      "lang": "de",
+      "published_at": "2026-12-11T17:43:00+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "c7337ea51218",
+      "title": "New iPhone Duo ad arrives as supply catches up just in time for the holidays",
+      "title_ko": "연휴에 맞춰 공급이 늘어나면서 새로운 iPhone Duo 광고가 게재됩니다.",
+      "summary": "The Apple iPhone Duo, Apple's first foldable, has been hard to get since pre-orders opened in October. Shipping estimates quickly slipped to January, and in early November Apple's CEO said the shortages would continue for the foreseeable future. Later that month, shipping times in the US started getting shorter. Today, things are massively improved, just as Apple released a new ad for the device.\n[#InlinePriceWidget,...",
+      "summary_ko": "애플의 첫 폴더블폰인 애플 아이폰 듀오(iPhone Duo)는 지난 10월 사전 주문이 시작된 이후 구하기가 어려웠다. 배송 추정치는 빠르게 1월로 떨어졌고, 11월 초 Apple의 CEO는 가까운 미래에도 부족 현상이 계속될 것이라고 말했습니다. 그 달 말, 미국 내 배송 시간이 점점 짧아지기 시작했습니다. 오늘날 Apple이 장치에 대한 새로운 광고를 출시한 것처럼 상황이 크게 개선되었습니다.\n[#인라인프라이스위젯,...",
+      "url": "https://www.gsmarena.com/new_iphone_duo_ad_arrives_as_the_foldable_gets_easier_to_buy_before_the_holidays-news-75865.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T17:41:02+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Foldable"
+      ]
+    },
+    {
+      "id": "a2c4d47d0945",
+      "title": "iOS 27.3 gives you a new reason to try Apple Fitness+",
+      "title_ko": "iOS 27.3은 Apple Fitness+를 사용해야 할 새로운 이유를 제공합니다.",
+      "summary": "Apple Fitness+ is about to get a big strength training upgrade. With iOS 27.3, the service is adding Gym Strength, a new feature that creates a lifting plan around your goals, schedule, and available equipment.\nApple\nreleased the iOS 27.3 release candidate this week\n, and the update is\ncoming to everyone this month\n. Here’s what Fitness+ subscribers have to look forward to.\nmore…",
+      "summary_ko": "Apple Fitness+는 근력 트레이닝을 대폭 업그레이드할 예정입니다. iOS 27.3에서는 목표, 일정 및 사용 가능한 장비에 대한 리프팅 계획을 생성하는 새로운 기능인 Gym Strength가 추가되었습니다.\n사과\n이번 주에 iOS 27.3 릴리스 후보를 발표했습니다.\n이며 업데이트는 다음과 같습니다.\n이번 달에는 모두에게 찾아오겠습니다\n. Fitness+ 가입자가 기대해야 할 사항은 다음과 같습니다.\n더…",
+      "url": "https://9to5mac.com/2026/12/11/apple-fitness-plus-gym-strength-ios-27-3/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T17:23:30+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "7a8081f6a553",
+      "title": "PSA: AirPods Pro 3 are back in stock at $149, last chance for Christmas delivery",
+      "title_ko": "공익 광고: AirPods Pro 3가 149달러에 재입고되었습니다. 크리스마스 배송의 마지막 기회입니다",
+      "summary": "Update December 12, 2026:\nAmazon just dropped\nAirPods 5 with Wireless Charging Case to the lowest price ever at\n$104 shipped\n(30% off).\nJust when it seemed as though it might be gone for good, Amazon has now brought back the wild\n$100\nprice drop\non\nApple’s AirPods Pro 3\n. You might want to jump in sooner rather than later if you’re after the latest Pro set. Currently, Amazon is showing delivery before Christmas in mo...",
+      "summary_ko": "2026년 12월 12일 업데이트:\n아마존이 방금 떨어졌어요\n무선 충전 케이스를 갖춘 AirPods 5가 역대 최저 가격으로 판매됩니다.\n$104 배송됨\n(30% 할인).\n영원히 사라질 것 같았던 때, 아마존은 이제 야생을 되찾았습니다.\n$100\n가격 하락\n에\n애플의 에어팟 프로 3\n. 최신 Pro 세트를 구매했다면 더 빨리 시작하고 싶을 수도 있습니다. 현재 아마존은 2019년 11월 크리스마스 이전 배송을 선보이고 있습니다.",
+      "url": "https://9to5mac.com/2026/12/11/psa-airpods-pro-3-are-back-in-stock-at-149-last-chance-for-christmas-delivery/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T17:16:07+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "5b249174d692",
+      "title": "iPhone Duo Diary: This purchase decision is simple, but not easy",
+      "title_ko": "아이폰 듀오 다이어리: 이번 구매결정은 간단하지만 쉽지는 않다",
+      "summary": "Warren Buffett famously said that “investing is simple, but it’s not easy.” By this, he meant that his own personal rules were very simple to understand, but it isn’t always easy to ensure you have both the information and the emotional detachment needed to follow them.\nI feel the same way about an\niPhone Duo\npurchase decision after Apple lent me one for a few weeks: it’s simple, but not easy …\nmore…",
+      "summary_ko": "워렌 버핏은 “투자는 간단하지만 쉽지는 않다”고 말했습니다. 이는 자신의 개인적인 규칙이 이해하기 매우 간단하지만 이를 준수하는 데 필요한 정보와 정서적 분리를 모두 갖추는 것이 항상 쉬운 것은 아니라는 의미입니다.\n나도 a에 대해 같은 생각을 해\n아이폰 듀오\nApple이 몇 주 동안 하나를 빌려준 후 구매 결정: 간단하지만 쉽지는 않습니다.\n더…",
+      "url": "https://9to5mac.com/2026/12/11/iphone-duo-diary-this-purchase-decision-is-simple-but-not-easy/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T17:00:00+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "7f6c4bb67411",
+      "title": "New leak fills in the camera specs of the Huawei Pura 100 Pro and Pro Max",
+      "title_ko": "새로운 유출로 Huawei Pura 100 Pro 및 Pro Max의 카메라 사양이 채워집니다.",
+      "summary": "Huawei unveiled the Pura 90 Pro and Pura 90 Pro Max back in April, and rumors about their successors have been picking up lately. Last week, the Pura 100 Pro Max was said to get two periscope telephoto cameras, one of them a 50MP unit with up to 10x optical zoom. Today, a tipster on Weibo has shared a fuller list of camera and display specs for the Pura 100 Pro, the Pura 100 Pro Max, and a Pura 100 Pro Max Collector'...",
+      "summary_ko": "화웨이는 지난 4월 Pura 90 Pro와 Pura 90 Pro Max를 공개했으며 최근 후속 제품에 대한 소문이 돌고 있습니다. 지난주 Pura 100 Pro Max에는 잠망경 망원 카메라 2대가 장착된 것으로 알려졌습니다. 그 중 하나는 최대 10배 광학 줌을 갖춘 50MP 장치입니다. 오늘 Weibo의 한 정보 제공자는 Pura 100 Pro, Pura 100 Pro Max 및 Pura 100 Pro Max Collector에 대한 전체 카메라 및 디스플레이 사양 목록을 공유했습니다.",
+      "url": "https://www.gsmarena.com/new_leak_fills_in_the_camera_specs_of_the_huawei_pura_100_pro_and_pro_max-news-75876.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T16:51:02+00:00",
+      "matched_keywords": [
+        "OLED / Display",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "053b9e749816",
+      "title": "Apple’s new iPhone lineup next year is huge, here’s what’s coming",
+      "title_ko": "내년 애플의 새로운 iPhone 라인업은 엄청납니다. 앞으로 나올 내용은 다음과 같습니다.",
+      "summary": "Apple is reportedly planning its biggest iPhone lineup ever for next year, with as many as eight new models set to launch throughout 2027. Here’s what’s coming.\nmore…",
+      "summary_ko": "Apple은 내년에 사상 최대 규모의 iPhone 라인업을 계획하고 있는 것으로 알려졌으며, 2027년 내내 최대 8개의 새로운 모델이 출시될 예정입니다. 앞으로 일어날 일은 다음과 같습니다.\n더…",
+      "url": "https://9to5mac.com/2026/12/11/apples-new-iphone-lineup-next-year-is-huge-heres-whats-coming/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T16:49:03+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "ec0876f6337f",
+      "title": "The MacRumors Show: Looking Back on 5 Years of the Podcast",
+      "title_ko": "MacRumors 쇼: 팟캐스트 5년을 되돌아보며",
+      "summary": "On this week's episode of\nThe MacRumors Show\n, we celebrate five years of the podcast with a look back at how it began, the Apple predictions we got wrong, and what could change over the next five years.\nSubscribe to\nThe MacRumors Show\nYouTube channel for more videos\nWe reflect on the show's early recordings, our first impressions of each other, and the challenges of producing an episode every week. The conversation...",
+      "summary_ko": "이번주 방송에서는\n맥루머스 쇼\n, 우리는 팟캐스트가 어떻게 시작되었는지 되돌아보고, Apple의 예측이 틀렸으며, 향후 5년 동안 무엇이 바뀔 수 있는지를 되돌아보며 팟캐스트 5주년을 기념합니다.\n구독하기\n맥루머스 쇼\n더 많은 동영상을 볼 수 있는 YouTube 채널\n프로그램 초반 녹화, 서로에 대한 첫인상, 매주 한 편씩 제작하며 겪은 어려움 등을 되돌아봅니다. 대화는 ...",
+      "url": "https://www.macrumors.com/2026/12/11/the-macrumors-show-looking-back-on-5-years/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T16:37:18+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "9f0334708175",
+      "title": "Deals: Silver (RED) AirPods Max 2 $130 off, MacBook Air $999, M5 iPad Pro $300 off, more",
+      "title_ko": "특가: 실버(RED) AirPods Max 2 $130 할인, MacBook Air $999, M5 iPad Pro $300 할인 등",
+      "summary": "While we are waiting on Amazon to re-stock the\nAirPods 5\nand\nAirPods Pro 3\n(now\nback in-stock at\n$100 off\nwith Christmas delivery) deals, it has now dropped the new\nSilver (RED) AirPods Max 2\neven lower to a new all-time low at\n$130 off\n. While some of the more pricey models are jumping up in price, you can still land the most affordable\nM5 MacBook Air\nat the impressive\n$999 Black Friday low\nright now, and this\nM5 iP...",
+      "summary_ko": "아마존에서 재입고를 기다리는 동안\n에어팟 5\n그리고\n에어팟 프로 3\n(지금\n에 다시 재고가 있음\n$100 할인\n크리스마스 배송 포함) 거래로 인해 이제 새로운 상품이 삭제되었습니다.\n실버(빨간색) AirPods Max 2\n심지어 사상 최저치까지 낮아졌습니다.\n$130 할인\n. 일부 고가 모델의 가격이 급등하고 있지만 여전히 가장 저렴한 모델을 구입할 수 있습니다.\nM5 맥북에어\n인상적인\n$999 블랙 프라이데이 최저가\n지금 당장 그리고 이건\nM5 아이피...",
+      "url": "https://9to5mac.com/2026/12/11/deals-silver-red-airpods-max-2-macbook-air-ipad-pro/",
+      "source": "9to5Mac",
+      "source_id": "9to5mac",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T16:28:15+00:00",
+      "matched_keywords": [
+        "MacBook / macOS"
+      ]
+    },
+    {
+      "id": "f84bed901c42",
+      "title": "It looks like Samsung gave up on the S Pen, but the real story is what Apple can get away with",
+      "title_ko": "삼성이 S펜을 포기한 것처럼 보이지만, 실제 이야기는 애플이 S펜을 포기할 수 있다는 것이다.",
+      "summary": "The S Pen has been one of Samsung’s biggest selling points for as long as I’ve been covering the company. The Galaxy Note made it famous, it went to the Galaxy S Ultra when the Note line ended, and the Galaxy Z Fold 3 brought it to foldables in 2021. If you wanted a phone […]",
+      "summary_ko": "S펜은 내가 회사를 취재하는 동안 삼성의 가장 큰 판매 포인트 중 하나였습니다. 갤럭시 노트로 유명해졌고, 노트 라인이 끝나자 갤럭시 S 울트라로 갔으며, 2021년에는 갤럭시 Z 폴드 3로 폴더블까지 가져왔습니다. 휴대폰을 원하신다면 […",
+      "url": "https://www.sammobile.com/opinion/samsung-s-pen-retreat-shows-what-apple-can-get-away-with/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T16:01:49+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "Foldable"
+      ]
+    },
+    {
+      "id": "aa1587a55599",
+      "title": "Review: Barbie Rewind (Switch 2) - Nostalgia Can't Fix Our Pinkwashed Past",
+      "title_ko": "검토: Barbie Rewind(스위치 2) - 향수는 분홍빛 과거를 고칠 수 없습니다",
+      "summary": "Girls just wanna have fun, but not like this.\nBarbie Rewind\nis complicated, and it made me feel complicated.\nThe collection of 17 Barbie games is aimed at a demographic of women who often don't get catered to when it comes to nostalgia-bait, but even nostalgia's rose-tinted glasses can't soften the sharp edges of sexism inherent in this collection, and neither can the efforts of Digital Eclipse to recontextualise and...",
+      "summary_ko": "여자들은 그냥 즐기고 싶어하지만 이렇지는 않아요.\n바비 리와인드\n복잡해서 기분이 복잡해졌습니다.\n17개의 Barbie 게임 컬렉션은 향수를 불러일으키는 미끼로 종종 만족받지 못하는 여성 인구통계를 목표로 합니다. 하지만 향수를 불러일으키는 장밋빛 안경조차도 이 컬렉션에 내재된 성차별주의의 날카로운 모서리를 누그러뜨릴 수 없으며 Digital Eclipse의 재맥락화 노력도 마찬가지입니다.",
+      "url": "https://www.nintendolife.com/reviews/nintendo-switch-2/barbie-rewind",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T16:00:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "6f8f27b64ee6",
+      "title": "WhatsApp is letting some beta users on Android share media in original quality without compression",
+      "title_ko": "WhatsApp에서는 일부 Android 베타 사용자가 압축 없이 원본 품질의 미디어를 공유할 수 있습니다.",
+      "summary": "Right now, WhatsApp users can share photos and videos in \"Standard quality\" or \"HD quality,\" which compress the files when sending. However, some beta users on Android now have the option to share media in \"Original quality\" without compression.\nWABetaInfo discovered this development in beta version 2.26.49.4 of WhatsApp for Android. Users can set the default media upload quality to \"Original quality\" to send all med...",
+      "summary_ko": "현재 WhatsApp 사용자는 전송 시 파일을 압축하는 \"표준 품질\" 또는 \"HD 품질\"로 사진과 비디오를 공유할 수 있습니다. 그러나 이제 일부 Android 베타 사용자에게는 압축 없이 '원본 품질'로 미디어를 공유할 수 있는 옵션이 제공됩니다.\nWABetaInfo는 Android용 WhatsApp 베타 버전 2.26.49.4에서 이 개발을 발견했습니다. 사용자는 기본 미디어 업로드 품질을 \"원본 품질\"로 설정하여 모든 미디어를 보낼 수 있습니다.",
+      "url": "https://www.gsmarena.com/whatsapp_original_quality_media_uploads_android_beta_users-news-75869.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T15:01:02+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "757d8f92cc54",
+      "title": "京都市のゲームイベント「京都ゲームホリデー2026」が本日12月12日に開催「なぞときスタンプラリー」など飛び入り参加できる催しも",
+      "title_ko": "교토시의 게임 이벤트 「교토 게임 홀리데이 2026」이 오늘 12월 12일에 개최 「수수께끼 때 스탬프 랠리」등 뛰어들어 참가할 수 있는 행사도",
+      "summary": "コミュニティ・バンク京信が運営する共創施設「QUESTION」と、京都を拠点とするroom6は、ゲームをきっかけに京都のまちを巡り、作品や人、地域文化との出会いを楽しむイベント「京都ゲームホリデー2026」を本日12月12日に開催する。会場は京都府京都市のゼスト御池・QUESTIONで、入場料は無料。トークイベントのみ有料となる。",
+      "summary_ko": "커뮤니티 뱅크 교신이 운영하는 공창 시설 「QUESTION」과 교토를 거점으로 하는 room6은 게임을 계기로 교토의 거리를 둘러싸고 작품이나 사람, 지역 문화와의 만남을 즐기는 이벤트 「교토 게임 홀리데이 2026」을 오늘 12월 12일에 개최한다. 회장은 교토부 교토시의 제스트 오이케·QUESTION에서 입장료는 무료. 토크 이벤트만 유료가 된다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2162026.html",
+      "source": "GAME Watch",
+      "source_id": "game-watch",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T15:00:00+00:00",
+      "matched_keywords": [
+        "MacBook / macOS"
+      ]
+    },
+    {
+      "id": "4279d7ec2779",
+      "title": "Apple Watch Series 12 All-Time Low Prices Beginning to Slip, Get One at $99 Off for Christmas",
+      "title_ko": "Apple Watch Series 12 사상 최저 가격 하락 시작, 크리스마스 선물로 $99 할인",
+      "summary": "Amazon's big $99 Black Friday discounts on the Apple Watch Series 12 are still available today, with prices starting at\n$299.99\nfor the 42mm GPS device, down from $399.00. Some of these models have guaranteed Christmas delivery, but there are some that are starting to slip into the New Year.\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a...",
+      "summary_ko": "Apple Watch Series 12에 대한 Amazon의 99달러 블랙 프라이데이 할인은 오늘도 여전히 이용 가능하며 가격은\n$299.99\n42mm GPS 장치의 경우 $399.00에서 인하되었습니다. 이 모델 중 일부는 크리스마스 배송을 보장하지만 일부는 새해를 맞이하기 시작합니다.\n참고: MacRumors는 일부 공급업체의 제휴 파트너입니다. 링크를 클릭하여 구매하시면 당사에서...",
+      "url": "https://www.macrumors.com/2026/12/11/apple-watch-series-12-99-off/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T14:57:22+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "f5a494688780",
+      "title": "Thousands of internal Samsung documents leaked in latest cyberattack",
+      "title_ko": "최근 사이버 공격으로 삼성 내부 문서 수천 건 유출",
+      "summary": "An indirect cyberattack has reportedly led to thousands of internal documents from Samsung Electronics being leaked. According to a report out of South Korea, the attackers targeted the domestic cloud outsourcing partner for the company, and not the network of Samsung Electronics itself. No word as yet on what files were leaked The report mentions […]",
+      "summary_ko": "간접적인 사이버 공격으로 인해 삼성전자 내부 문서 수천 건이 유출된 것으로 알려졌다. 국내 보고서에 따르면 공격자는 삼성전자 네트워크 자체가 아닌 삼성전자의 국내 클라우드 아웃소싱 파트너를 표적으로 삼았다. 어떤 파일이 유출되었는지에 대해서는 아직 언급이 없습니다. 보고서에는 [...]",
+      "url": "https://www.sammobile.com/news/thousands-of-internal-samsung-documents-leaked-in-latest-cyberattack/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T14:27:52+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "a15b3a514dc3",
+      "title": "New Galaxy Watch 9 update brings November 2026 security patch",
+      "title_ko": "새로운 갤럭시 워치 9 업데이트에 2026년 11월 보안 패치 제공",
+      "summary": "Samsung has released a new software update for one of its two latest smartwatches, the Galaxy Watch 9. It brings the November 2026 security patch, which addresses 179 vulnerabilities present in the previous firmware. The brand is rolling out the update first in its home country, South Korea. The update for the non-cellular variant of […]",
+      "summary_ko": "삼성은 최신 스마트워치 2개 중 하나인 갤럭시 워치 9에 대한 새로운 소프트웨어 업데이트를 출시했습니다. 이는 이전 펌웨어에 존재하는 179개의 취약점을 해결하는 2026년 11월 보안 패치를 제공합니다. 브랜드는 본국인 한국에서 먼저 업데이트를 출시하고 있습니다. 비세포 변종에 대한 업데이트는 [...]",
+      "url": "https://www.sammobile.com/news/new-galaxy-watch-9-update-brings-november-2026-security-patch/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T14:12:20+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "15b4401ffb9f",
+      "title": "iPhone Air 3 Reportedly Missing From Apple's 2028 Roadmap",
+      "title_ko": "Apple의 2028년 로드맵에서 iPhone Air 3가 누락된 것으로 알려졌습니다.",
+      "summary": "Apple currently has no third-generation iPhone Air on its 2027-2028 product roadmap, claims a Chinese leaker, raising the possibility that its ultra-thin smartphone will be discontinued after just two generations.\nApple is\nwidely expected\nto release an iPhone Air 2 in the first half of 2027. Indeed, its model identifier was spotted last December in\nleaked internal Apple software\n. But when the device is released in t...",
+      "summary_ko": "애플은 현재 2027~2028년 제품 로드맵에 3세대 아이폰에어가 없다고 중국 유출자가 주장해 단 2세대 만에 초박형 스마트폰이 단종될 가능성이 제기되고 있다.\n애플은\n널리 예상됨\n2027년 상반기에 아이폰 에어 2를 출시할 예정이다. 실제로 모델 식별자는 지난 12월에 발견됐다.\nApple 내부 소프트웨어 유출\n. 하지만 이 장치가 t에 출시되면 ...",
+      "url": "https://www.macrumors.com/2026/12/11/iphone-air-3-missing-apple-roadmap/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T14:02:53+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "0baca7030a2c",
+      "title": "Windows・macOS・LinuxでローカルとクラウドのAIを使い分け会議の文字起こし・複数話者認識・音声文字入力・音声や動画ファイルの書き起こしができるオープンソースアプリ「OpenWhispr」",
+      "title_ko": "Windows·macOS·Linux에서 로컬과 클라우드의 AI를 구분하여 회의의 문자 일어나기·복수화자 인식·음성 문자 입력·오디오나 동영상 파일의 기여를 할 수 있는 오픈 소스 앱 “OpenWhispr”",
+      "summary": "音声文字入力・会議の文字起こし・録音ファイルのテキスト化を1つのアプリで完結させたい場合、課金やプライバシーが課題になります。そこで、Windows・macOS・Linuxで無料で利用でき、ローカルとクラウドのAIを切り替えて複数話者認識に対応した会議の文字起こしや音声・動画ファイルの書き起こしまで行えるオープンソースアプリ「OpenWhispr」を使ってみました。\n続きを読む...",
+      "summary_ko": "음성 문자 입력 · 회의의 문자 발생 · 녹음 파일의 텍스트화를 하나의 앱으로 완결시키고 싶은 경우, 과금이나 프라이버시가 과제가 됩니다. 거기서, Windows·macOS·Linux에서 무료로 이용할 수 있어 로컬과 클라우드의 AI를 전환해 복수화자 인식에 대응한 회의의 문자 일으키기나 음성·동영상 파일의 기발해 실시할 수 있는 오픈 소스 앱 「OpenWhispr」를 사용해 보았습니다.\n더 읽기 ...",
+      "url": "https://gigazine.net/news/20261211-openwhispr/",
+      "source": "GIGAZINE",
+      "source_id": "gigazine",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T14:00:00+00:00",
+      "matched_keywords": [
+        "MacBook / macOS"
+      ]
+    },
+    {
+      "id": "3861c68ffdac",
+      "title": "Apple's (RED) AirPods Max 2 Hits New Low Price of $429",
+      "title_ko": "Apple의 (RED) AirPods Max 2가 429달러의 새로운 최저 가격을 기록했습니다.",
+      "summary": "Apple\nlaunched\nthe new line of (RED) products last week, including a Silver AirPods Max 2 with (RED) detailing. On\nAmazon\nand\nBest Buy\n, you can now get this model for\n$429.00\n, down from $549.00, beating the previous discount by $20 and representing a new record low price.\nNote: MacRumors is an affiliate partner with some of these vendors. When you click a link and make a purchase, we may receive a small payment, wh...",
+      "summary_ko": "사과\n출시됨\n(RED) 디테일이 적용된 Silver AirPods Max 2를 포함하여 지난 주 새로운 (RED) 제품 라인이 출시되었습니다. 켜짐\n아마존\n그리고\n베스트바이\n, 이제 이 모델을 다음 가격으로 구입할 수 있습니다.\n$429.00\n, $549.00에서 인하되어 이전 할인 가격을 $20 상회하고 새로운 최저 가격을 기록했습니다.\n참고: MacRumors는 일부 공급업체의 제휴 파트너입니다. 링크를 클릭하여 구매를 하시면 저희가 소액의 결제를 받을 수도 있습니다.",
+      "url": "https://www.macrumors.com/2026/12/11/red-airpods-max-2-new-low-price/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T13:49:14+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "be6828a346f6",
+      "title": "Tomb Raider: Legacy Of Atlantis Is Shaping Up To Be Much More Than A Simple Remake",
+      "title_ko": "툼 레이더: 레거시 오브 아틀란티스(Legacy Of Atlantis)는 단순한 리메이크 이상의 작품이 될 예정입니다.",
+      "summary": "A Lara new content.\nWe were already suitably excited to hear that\nTomb Raider: Legacy of Atlantis\nwould also be coming to Switch 2 on\n12th Feb\n, but yesterday's TGA trailer has left us feeling even more hyped. As it turns out, there's more to this remake than we had assumed.\nThe new trailer gives us another look at the remade levels familiar to all those who played the PS1 original, but it also introduces a new 'pres...",
+      "summary_ko": "라라의 새로운 콘텐츠입니다.\n우리는 그 소식을 듣고 이미 충분히 흥분했습니다.\n툼레이더: 레거시 오브 아틀란티스\n스위치 2에도 나올 예정\n2월 12일\n, 그러나 어제의 TGA 예고편은 우리를 더욱 흥분되게 만들었습니다. 알고 보니 이번 리메이크에는 우리가 예상했던 것보다 더 많은 내용이 담겨 있었습니다.\n새로운 예고편은 PS1 원본을 플레이했던 모든 사람들에게 친숙한 리메이크 레벨을 다시 한 번 보여주지만, 새로운 'Press...",
+      "url": "https://www.nintendolife.com/news/2026/12/tomb-raider-legacy-of-atlantis-is-shaping-up-to-be-much-more-than-a-simple-remake",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T13:30:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "46d248efb7cf",
+      "title": "Poll: So, How Would You Rate The Game Awards 2026?",
+      "title_ko": "설문조사: 그렇다면 The Game Awards 2026을 어떻게 평가하시겠습니까?",
+      "summary": "Game The Awards.\nThis year's TGAs have come and gone and, as expected, Rockstar cleaned up at GeoffFest 2026.\nIn a bumper year for game releases, latecomer\nGTA 6\ntook home\na whopping eight awards\n, including Best Performance (for Manni L. Perez), Best Game Direction, Narrative, Audio Design, Game of the Year, and Players' Voice.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "게임 어워드.\n올해의 TGA는 왔다 갔다 했으며 예상대로 Rockstar는 GeoffFest 2026에서 정리를 마쳤습니다.\n게임 출시가 급증한 해, 후발주자\nGTA 6\n집에 가져갔다\n무려 8개의 상\n에는 최우수 퍼포먼스(Manni L. Perez 대상), 최우수 게임 방향, 내러티브, 오디오 디자인, 올해의 게임, 플레이어 보이스 등이 포함됩니다.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/features/poll-so-how-would-you-rate-the-game-awards-2026",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T13:15:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "f36c3ed17731",
+      "title": "iPhone 21 Could Feature a 'Privacy Island' to Hide On-Screen Content",
+      "title_ko": "iPhone 21에는 화면 콘텐츠를 숨기는 '프라이버시 아일랜드' 기능이 탑재될 수 있습니다.",
+      "summary": "The iPhone 21 could feature a privacy area that hides information in the\nDynamic Island\nfrom people viewing the screen at an angle, a new post from the leaker known as \"\nIce Universe\n\" suggests.\nIn a new\npost on Weibo\n, Ice Universe referred specifically to an \"iPhone 21\" model equipped with the feature and shared two concept images illustrating how it would work.\nThe images show a Blinkit delivery tracker occupying...",
+      "summary_ko": "iPhone 21에는 정보를 숨기는 개인 정보 보호 영역이 있을 수 있습니다.\n다이나믹 아일랜드\n화면을 비스듬히 보고 있는 사람들로부터 ''라는 유출자의 새 게시물이 올라왔습니다.\n아이스 유니버스\n\"라고 제안합니다.\n새로운\n웨이보에 올린 글\n, 아이스유니버스는 이 기능이 탑재된 '아이폰 21' 모델을 구체적으로 언급하며, 이 기능이 어떻게 작동하는지 보여주는 두 개의 컨셉 이미지를 공유했다.\n이미지는 Blinkit 배달 추적기가 점유하고 있는 것을 보여줍니다...",
+      "url": "https://www.macrumors.com/2026/12/11/iphone-21-could-feature-privacy-island/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T12:56:53+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "9a4df28c28e8",
+      "title": "iPhone Duo crosses the 1 million-fold mark in durability test",
+      "title_ko": "iPhone Duo, 내구성 테스트 100만 배 돌파",
+      "summary": "For around seven weeks, CNET has been livestreaming a durability test in which a custom-built machine repeatedly folds and unfolds the iPhone Duo. The foldable has now crossed the 1 million-fold milestone.\nThe iPhone Duo's launch hasn't been without issues, with a small number of units reportedly suffering from cracked displays.\nTo put the foldable's durability to the test, CNET set up a custom folding machine and be...",
+      "summary_ko": "약 7주 동안 CNET은 맞춤형 기계가 iPhone Duo를 반복적으로 접고 펼치는 내구성 테스트를 실시간 스트리밍해 왔습니다. 폴더블이 이제 100만 배를 넘어섰습니다.\niPhone Duo의 출시에는 문제가 없었으며 소수의 장치가 디스플레이 깨짐으로 어려움을 겪고 있는 것으로 알려졌습니다.\n폴더블의 내구성을 테스트하기 위해 CNET은 맞춤형 폴더블 기계를 설정하고...",
+      "url": "https://www.gsmarena.com/iphone_duo_crosses_the_1_millionfold_mark_in_durability_test-news-75868.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T12:47:02+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Foldable",
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "f8ae550046b3",
+      "title": "How to know if your Galaxy will get One UI 9.5, and why 2023 devices like the S23 are out of luck",
+      "title_ko": "Galaxy에 One UI 9.5가 제공되는지 확인하는 방법과 S23과 같은 2023 장치가 운이 좋지 않은 이유",
+      "summary": "Samsung opened the One UI 9.5 beta program for the Galaxy S26 series last month, and the stable update is expected to debut with the Galaxy S27 series in early 2027. Older Galaxy phones and tablets will get it after that, but not all of them. If your Galaxy device launched with Android 13, you […]",
+      "summary_ko": "삼성은 지난달 갤럭시 S26 시리즈용 One UI 9.5 베타 프로그램을 오픈했으며, 안정적인 업데이트는 2027년 초 갤럭시 S27 시리즈에서 선보일 것으로 예상됩니다. 구형 갤럭시 휴대폰과 태블릿은 그 이후에 제공되지만 전부는 아닙니다. Galaxy 기기가 Android 13으로 출시된 경우 […]",
+      "url": "https://www.sammobile.com/news/one-ui-9-end-of-road-galaxy-s23-other-android-13-era-devices/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T12:33:53+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "3faa25bfa9a1",
+      "title": "Chants Of Sennaar Dev Returns With More Language Puzzles In 'The Fall Of Sil Myrrha'",
+      "title_ko": "Sennaar Dev의 Chants가 'The Fall of Sil Myrrha'에서 더 많은 언어 퍼즐과 함께 돌아왔습니다.",
+      "summary": "Word up.\nChants of Sennaar\nwas an easy GOTY nominee for some of us at Nintendo Life Towers when it launched on Switch back in 2023, so you can imagine how excited we are to see Focus Entertainment and Rundisc announce that they have even more language puzzles in store for us.\nThe Fall of Sil Myrrha\nwas announced at The Game Awards last night, and it looks like the Sennaar fans among us are in for a treat.\nRead the\nfu...",
+      "summary_ko": "말해봐.\n세나르의 성가\n는 2023년 Switch에서 출시되었을 때 Nintendo Life Towers에서 우리 중 일부에게 쉬운 GOTY 후보였습니다. 따라서 Focus Entertainment와 Rundisc가 우리를 위해 더 많은 언어 퍼즐을 준비했다고 발표하는 것을 보고 얼마나 기뻤는지 상상할 수 있습니다.\n실 미라의 몰락\n어젯밤 The Game Awards에서 발표되었으며 우리 중 Sennaar 팬들이 대접을 받고 있는 것 같습니다.\n읽기\n푸...",
+      "url": "https://www.nintendolife.com/news/2026/12/chants-of-sennaar-dev-returns-with-more-language-puzzles-in-the-fall-of-sil-myrrha",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T12:30:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "5577165ca3e0",
+      "title": "Upcoming Galaxy AI feature lets you recompose images to correct crooked angles",
+      "title_ko": "곧 출시될 갤럭시 AI 기능을 통해 이미지를 재구성하여 비뚤어진 각도를 교정할 수 있습니다",
+      "summary": "Earlier today, we gave you a closer look at an upcoming Galaxy AI feature called Gen Video, which lets you turn images into short videos. Now, we are bringing you a look at another Galaxy AI feature Samsung is working on: Recompose. Recompose lets you change an image’s perspective or adjust crooked angles Recompose will […]",
+      "summary_ko": "오늘 오전에는 이미지를 짧은 비디오로 변환할 수 있는 Gen Video라는 곧 출시될 Galaxy AI 기능에 대해 자세히 살펴보았습니다. 이제 삼성이 개발 중인 또 다른 갤럭시 AI 기능인 Recompose를 살펴보겠습니다. Recompose를 사용하면 이미지의 관점을 변경하거나 비뚤어진 각도를 조정할 수 있습니다. Recompose는 [...]",
+      "url": "https://www.sammobile.com/news/one-ui-9-5-galaxy-ai-feature-recompose-images-correct-crooked-angles/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T12:29:26+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "eb4ceb3609aa",
+      "title": "Resident Evil Fragments Tells Stories From The First Nine Mainline Games",
+      "title_ko": "Resident Evil Fragments는 첫 9개 메인라인 게임의 이야기를 전합니다.",
+      "summary": "A new animated anthology.\nCapcom has revealed\nResident Evil Fragments\n, a new animated anthology that tells stories based on the first nine mainline games. Just so you're not confused, that doesn't mean RE 1-9, but rather RE 0-8.\nAll episodes have been crafted by different animation studios and will tell previously untold stories within the RE universe. It looks neat, and it's cool to see characters like Sheva Aloma...",
+      "summary_ko": "새로운 애니메이션 선집.\n캡콤이 공개했다\n레지던트 이블 조각\n는 처음 9개의 메인라인 게임을 기반으로 스토리를 전달하는 새로운 애니메이션 선집입니다. 혼동하지 않도록 RE 1-9가 아니라 RE 0-8을 의미합니다.\n모든 에피소드는 다양한 애니메이션 스튜디오에서 제작되었으며 RE 세계에서 이전에 알려지지 않은 이야기를 들려줍니다. 깔끔해보이기도 하고, 셰바 알로마 같은 캐릭터를 보는 것도 멋있네요...",
+      "url": "https://www.nintendolife.com/news/2026/12/resident-evil-fragments-tells-stories-from-the-first-nine-mainline-games",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T12:00:00+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "322d16d38fc7",
+      "title": "Prices and chipsets for the entire Realme 17 series leak",
+      "title_ko": "전체 Realme 17 시리즈 유출에 대한 가격 및 칩셋",
+      "summary": "Realme officially confirmed the Realme 17 Ultra a couple of days ago, and a leak from the same day pointed to a January 2027 India launch for the standard Realme 17 5G. Today, a tipster on X has shared how much he expects the three main members of the Realme 17 series to cost in India, along with their chipsets.\nThe Realme 17 5G (model number RMX6001) is expected to cost around ₹40,000 (about $430) and come with eith...",
+      "summary_ko": "Realme은 며칠 전 Realme 17 Ultra를 공식적으로 확인했으며, 같은 날 유출된 내용에 따르면 표준 Realme 17 5G의 2027년 1월 인도 출시가 지적되었습니다. 오늘 X의 한 정보 제공자는 Realme 17 시리즈의 세 가지 주요 제품이 칩셋과 함께 인도에서 얼마나 들 것으로 예상되는지 공유했습니다.\nRealme 17 5G(모델 번호 RMX6001)의 가격은 약 ₹40,000(약 430달러)로 예상되며 다음 중 하나가 제공됩니다.",
+      "url": "https://www.gsmarena.com/prices_and_chipsets_for_the_entire_realme_17_series_leak-news-75867.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T11:43:02+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "8e7715f330ba",
+      "title": "Sea Of Stars Dev's Next Game Is A Nostalgic Throwback To N64 3D Adventures",
+      "title_ko": "Sea Of Stars Dev의 다음 게임은 N64 3D 모험에 대한 향수를 불러일으키는 게임입니다.",
+      "summary": "Polygonal pleasantries.\nNobody does throwbacks quite like Sabotage Studios. After taking us back to NES platforming with\nThe Messenger\nand SNES RPGs in\nSea of Stars\n, it felt like there was only one place it could go next, and yes, it's going there.\nThe dev revealed its next game,\nOvates of the Wheel\n, at The Game Awards last night. This is a 3D adventure reminiscent of the N64 days, complete with blocky environments...",
+      "summary_ko": "다각형의 즐거움.\nSabotage Studios만큼 후퇴하는 사람은 없습니다. 우리를 NES 플랫폼으로 다시 데려간 후\n메신저\n그리고 SNES RPG\n별의 바다\n, 다음에 갈 수 있는 곳은 단 한 곳밖에 없는 것 같았고, 그렇습니다. 그곳으로 갈 것입니다.\n개발진이 차기작을 공개했다.\n바퀴의 난소\n, 어젯밤 The Game Awards에서요. 이것은 블록형 환경으로 완성된 N64 시절을 연상시키는 3D 모험입니다...",
+      "url": "https://www.nintendolife.com/news/2026/12/sea-of-stars-devs-next-game-is-a-nostalgic-throwback-to-n64-3d-adventures",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T11:30:00+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "2cdf80895b93",
+      "title": "Persona 6 Shows Off Its New Protagonist In A Brief Teaser",
+      "title_ko": "페르소나 6는 간단한 티저에서 새로운 주인공을 선보입니다.",
+      "summary": "Come for the tease, stay for the music.\nWe honestly weren't expecting\nPersona 6\nto actually show up during The Game Awards, but there it was.\nIt was the briefest of brief teases, mind you, with the majority of the segment dedicated to an awesome live performance celebrating the series' 30th anniversary.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "놀러 오세요. 음악을 즐기세요.\n우리는 솔직히 기대하지 않았습니다\n페르소나 6\nThe Game Awards에 실제로 나타나려고 했는데 거기까지였습니다.\n그것은 시리즈의 30주년을 축하하는 멋진 라이브 공연에 전념하는 세그먼트의 대부분을 포함하는 가장 간단한 예고편이었습니다.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/news/2026/12/persona-6-shows-off-its-new-protagonist-in-a-brief-teaser",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T11:00:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "fe7f422c13ae",
+      "title": "20th Anniversary iPhone Among Four 2027 Pro Models, Says Leaker",
+      "title_ko": "유출자에 따르면 2027년 4개의 Pro 모델 중 20주년 기념 iPhone이 포함되어 있다고 합니다.",
+      "summary": "A second Chinese leaker with sources in Apple's supply chain has corroborated a rumor that Apple is developing\nfour new iPhone Pro models\nfor a fall 2027 launch. Weibo user \"\nDigital Chat Station\n\" says Apple has tested two models with edge-to-edge quad-curved OLED displays in addition to two flat-screen versions.\nKorea's\nETNews\non\nThursday\nsaid the two curved-glass models will make up two sizes of Apple's ultra-prem...",
+      "summary_ko": "Apple 공급망에 소식통을 둔 두 번째 중국 유출자는 Apple이 개발 중이라는 소문을 확증했습니다.\n4개의 새로운 iPhone Pro 모델\n2027년 가을 출시 예정입니다. 웨이보 사용자 \"\n디지털 채팅 스테이션\n\" Apple은 평면 스크린 버전 2개 외에 전폭 쿼드 커브드 OLED 디스플레이를 탑재한 두 가지 모델을 테스트했다고 밝혔습니다.\n한국의\n전자신문\n에\n목요일\n두 개의 곡면 유리 모델이 Apple의 초프리미엄 제품의 두 가지 크기를 구성할 것이라고 말했습니다.",
+      "url": "https://www.macrumors.com/2026/12/11/four-iphones-20th-anniversary-pro-models/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-11T10:45:29+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "OLED / Display",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "3a2e2fb50a6b",
+      "title": "Huawei MatePad Air Z goes global",
+      "title_ko": "화웨이 메이트패드 에어Z(MatePad Air Z)가 글로벌 시장에 진출한다",
+      "summary": "Yesterday Huawei introduced a plethora of devices for the global market, including its Pura X Max foldable, Watch Air and three pairs of wireless earbuds. But those were not the only devices that took the stage, as we also got the global launch of the MatePad Air Z tablet. This one was previously announced in China back in late September and brings a balanced mix between size and performance.\nThe slate is built aroun...",
+      "summary_ko": "어제 화웨이는 Pura X Max 폴더블, Watch Air 및 3쌍의 무선 이어버드를 포함하여 글로벌 시장을 위한 수많은 장치를 출시했습니다. 하지만 MatePad Air Z 태블릿이 전 세계적으로 출시되면서 무대에 오른 유일한 장치는 아니었습니다. 이 제품은 이전에 9월 말에 중국에서 발표되었으며 크기와 성능이 균형 있게 혼합되어 있습니다.\n슬레이트는 주변에 지어졌습니다 ...",
+      "url": "https://www.gsmarena.com/huawei_matepad_air_z_goes_global-news-75871.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T10:39:02+00:00",
+      "matched_keywords": [
+        "Foldable"
+      ]
+    },
+    {
+      "id": "bf162e218ca1",
+      "title": "It Takes Two Sequel Is Bringing More Co-Op Chaos To Switch 2 In 2028",
+      "title_ko": "2028년 스위치 2에 더 많은 협동 혼란을 가져오는 두 개의 속편이 필요합니다",
+      "summary": "Another one?\nHazelight popped up at The Game Awards to announce that it has another co-op game in the works for Switch 2, and it's an\nIt Takes Two\nsequel!\nIt Takes Another Two\nwill launch in\n2028\n, and it sees us back in the miniaturised shoes of Cody, who this time teams up with his daughter Rose on another shrunken adventure.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "또 하나?\nHazelight는 The Game Awards에서 스위치 2용 작업에 또 다른 협동 게임이 있다고 발표했습니다.\n두 가지가 필요합니다\n속편!\n두 개가 더 필요해요\n에 출시됩니다\n2028년\n, 그리고 이번에는 그의 딸 로즈와 함께 또 다른 축소된 모험을 떠나는 코디의 소형화된 신발을 신은 우리를 다시 봅니다.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/news/2026/12/it-takes-two-sequel-is-bringing-more-co-op-chaos-to-switch-2-in-2028",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T10:15:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "90148e7fde8b",
+      "title": "A closer look at Samsung’s Galaxy AI feature that turns photos into short videos",
+      "title_ko": "사진을 짧은 동영상으로 바꿔주는 삼성 갤럭시 AI 기능 자세히 살펴보기",
+      "summary": "Although Samsung has released the beta version of One UI 9.5 for the Galaxy S26 series, it has not included all the new features it is currently working on, likely reserving them for the Galaxy S27 series. One such feature is Gen Video, which can turn photos into short videos using AI. We managed to […]",
+      "summary_ko": "삼성은 갤럭시 S26 시리즈용 One UI 9.5 베타 버전을 출시했지만 현재 작업 중인 새로운 기능을 모두 포함하지 않아 갤럭시 S27 시리즈용으로 남겨둘 가능성이 높습니다. 그러한 기능 중 하나는 AI를 사용하여 사진을 짧은 비디오로 변환할 수 있는 Gen Video입니다. 우리는 […]",
+      "url": "https://www.sammobile.com/news/samsung-galaxy-ai-gen-video-turns-photos-into-short-videos/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T10:01:18+00:00",
+      "matched_keywords": [
+        "Galaxy",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "f3f1216e832b",
+      "title": "Mega Man: Dual Override Release Date Coming Next Week In New Presentation",
+      "title_ko": "메가맨: 듀얼 오버라이드 출시일이 다음 주에 새로운 프레젠테이션으로 공개됩니다",
+      "summary": "Blue bombs away!\nCapcom has announced that it will be hosting an Anniversary Special presentation for\nMega Man\non\n16th December at 2 pm PT / 5pm ET / 10pm GMT / 11pm CET\n.\nThe presentation will celebrate the Blue Bomber's 39th anniversary, with Capcom looking back on past games while also providing more details on the upcoming\nMega Man: Dual Override\n.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "파란 폭탄이 떨어져요!\nCapcom은 기념일 특별 프리젠테이션을 개최할 것이라고 발표했습니다.\n메가맨\n에\n12월 16일 오후 2시(PT) / 오후 5시(ET) / 오후 10시(GMT) / 오후 11시(CET)\n.\n프레젠테이션은 Blue Bomber의 39주년을 기념할 예정이며, Capcom은 과거 게임을 되돌아보는 동시에 다가오는 게임에 대한 자세한 내용을 제공합니다.\n메가맨: 듀얼 오버라이드\n.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/news/2026/12/mega-man-dual-override-release-date-coming-next-week-in-new-presentation",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T09:45:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "2781157f88e7",
+      "title": "2026年12月11日のヘッドラインニュース",
+      "title_ko": "2026년 12월 11일 헤드라인 뉴스",
+      "summary": "2005年にPlayStation 2向けに発売されたRPG「テイルズ オブ ジ アビス」が、20年以上の時を経てフルリメイクされることが発表されました。オリジナル版は「テイルズ オブ」シリーズの10周年記念作品で、フルリメイク版はシリーズ30周年を記念した作品となっています。タイトルは「テイルズ オブ ジ アビス リプライズ」で、2027年にPlayStation 5、Nintendo Switch 2、Xbox Series X|S、Steam向けに発売予定です。\n続きを読む...",
+      "summary_ko": "2005년 PlayStation 2용으로 발매된 RPG '테일즈 오브 디 어비스'가 20년 이상의 시간을 거쳐 완전 리메이크되는 것이 발표되었습니다. 오리지널판은 「테일즈 오브」시리즈의 10주년 기념 작품으로, 풀 리메이크판은 시리즈 30주년을 기념한 작품이 되고 있습니다. 타이틀은 「테일즈 오브 디 어비스 리프라이즈」로, 2027년 PlayStation 5, Nintendo Switch 2, Xbox Series X|S, Steam용으로 발매 예정입니다.\n더 읽기 ...",
+      "url": "https://gigazine.net/news/20261211-headline/",
+      "source": "GIGAZINE",
+      "source_id": "gigazine",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T09:38:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "14000a22c576",
+      "title": "Xiaomi to be the first to use Qualcomm's Firewheel AI coprocessor",
+      "title_ko": "Xiaomi는 Qualcomm의 Firewheel AI 보조 프로세서를 최초로 사용합니다.",
+      "summary": "Earlier this month, Qualcomm CEO Cristiano Amon revealed that the company will announce a dedicated AI coprocessor for phones and tablets at Mobile World Congress in March. Leaks have since named it CPN3050, codenamed \"Firewheel\", and said it comes with its own co-packaged memory that offers what Qualcomm calls \"HBM-class internal bandwidth\". Today, a new report says Xiaomi will be the first manufacturer to use it.\nX...",
+      "summary_ko": "이달 초 Qualcomm CEO Cristiano Amon은 회사가 3월 모바일 월드 콩그레스(Mobile World Congress)에서 휴대폰 및 태블릿 전용 AI 보조 프로세서를 발표할 것이라고 밝혔습니다. 유출된 정보에 따르면 코드명은 \"Firewheel\"인 CPN3050이며 Qualcomm이 \"HBM급 내부 대역폭\"이라고 부르는 기능을 제공하는 자체 공동 패키지 메모리가 함께 제공된다고 밝혔습니다. 오늘 새로운 보고서에 따르면 Xiaomi가 이를 사용하는 최초의 제조업체가 될 것이라고 합니다.\n엑스...",
+      "url": "https://www.gsmarena.com/xiaomi_to_be_the_first_to_use_qualcomms_firewheel_ai_coprocessor-news-75864.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T09:36:02+00:00",
+      "matched_keywords": [
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "6312eeab7e7d",
+      "title": "Samsung’s new cellular tech makes Verizon’s network faster and more efficient",
+      "title_ko": "Samsung의 새로운 셀룰러 기술로 Verizon의 네트워크가 더욱 빠르고 효율적으로 만들어졌습니다.",
+      "summary": "Samsung has announced the successful launch of upgraded commercial sites for Verizon’s cellular network. The South Korean firm has used its new virtualized Radio Access Network (vRAN) at these sites, which is now powered by Intel’s Xeon 6 processing chip with 72 CPU cores. Compared to older deployments that use 4th Gen. Intel Xeon processors, […]",
+      "summary_ko": "삼성전자는 버라이즌(Verizon)의 셀룰러 네트워크를 위한 업그레이드된 상용 사이트의 성공적인 출시를 발표했습니다. 한국 회사는 이러한 사이트에서 새로운 vRAN(가상화 무선 액세스 네트워크)을 사용했습니다. vRAN은 현재 72개의 CPU 코어를 갖춘 Intel의 Xeon 6 처리 칩으로 구동됩니다. 4세대 Intel Xeon 프로세서를 사용하는 이전 배포와 비교하여 [...]",
+      "url": "https://www.sammobile.com/news/samsungs-new-cellular-tech-makes-verizons-network-faster-and-more-efficient/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T09:23:25+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "3c6f5ad69665",
+      "title": "Galaxy Z Fold 9 could have a bigger battery despite slimmer design",
+      "title_ko": "갤럭시 Z 폴드 9은 더 얇은 디자인에도 불구하고 더 큰 배터리를 가질 수 있습니다.",
+      "summary": "The Galaxy Z Fold 8 was Samsung’s first wide foldable phone, and it did a solid job competing against Apple’s first foldable, the iPhone Duo. Now, all eyes are on what improvements their successors will bring. According to a new rumor, the Galaxy Z Fold 9 will feature both a bigger battery and a slimmer […]",
+      "summary_ko": "갤럭시 Z 폴드 8은 삼성의 첫 번째 와이드 폴더블폰이었으며, 애플의 첫 번째 폴더블인 아이폰 듀오와 경쟁하면서 탄탄한 성과를 냈습니다. 이제 후임자들이 어떤 개선을 가져올지 모두의 관심이 쏠리고 있습니다. 새로운 소문에 따르면 갤럭시 Z 폴드 9은 더 큰 배터리와 더 얇은 […]",
+      "url": "https://www.sammobile.com/news/galaxy-z-fold-9-bigger-battery-slimmer-design/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T09:17:59+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Galaxy",
+        "Foldable",
+        "Rumor / Leak"
+      ]
+    },
+    {
+      "id": "de1fd458515b",
+      "title": "Round Up: Everything Announced At The Game Awards 2026 - All Switch 2 Reveals",
+      "title_ko": "정리: The Game Awards 2026에서 발표된 모든 것 - 모든 Switch 2 공개",
+      "summary": "Homeric.\nThe Game Awards 2026 has concluded, and in terms of announcements, it was a pretty darn good show!\nIn addition to\nNintendo picking up a few awards\n(GOTY, predictably, went to\nGTA 6\n), we got a whole bunch of reveals for Switch 2, perhaps highlighted by the\nfinal release date and limited edition console\nfor\nThe Duskbloods\n.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "호메로스.\nThe Game Awards 2026이 마무리되었습니다. 발표 내용만 놓고 보면 정말 좋은 쇼였습니다!\n게다가\nNintendo는 몇 가지 상을 수상했습니다.\n(GOTY는 예상대로\nGTA 6\n), 우리는 스위치 2에 대한 수많은 공개를 얻었습니다.\n최종 출시일 및 한정판 콘솔\n에 대한\n더스크블러드\n.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/features/round-up-everything-announced-at-the-game-awards-2026-all-switch-2-reveals",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T09:15:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "2b7bf51837b7",
+      "title": "Samsung won’t launch a 128GB Galaxy S27 after all",
+      "title_ko": "삼성은 결국 128GB 갤럭시 S27을 출시하지 않을 것이다",
+      "summary": "Due to the ongoing memory and storage chip shortage, smartphone brands are scaling back hardware upgrades and increasing phone prices. Earlier this week, signs of a 128GB variant of the Galaxy S27 emerged, leading to speculation that Samsung might downgrade storage space on the base variant. However, that speculation has now been debunked. Base Galaxy […]",
+      "summary_ko": "지속적인 메모리 및 저장 칩 부족으로 인해 스마트폰 브랜드는 하드웨어 업그레이드를 축소하고 휴대폰 가격을 인상하고 있습니다. 이번 주 초 갤럭시 S27의 128GB 변형 징후가 나타나 삼성이 기본 변형의 저장 공간을 다운그레이드할 수도 있다는 추측이 나왔습니다. 그러나 그 추측은 이제 사실이 아닌 것으로 드러났습니다. 베이스 갤럭시 […]",
+      "url": "https://www.sammobile.com/news/galaxy-s27-launch-no-128gb-variant/",
+      "source": "SamMobile",
+      "source_id": "sammobile",
+      "country": "NL",
+      "lang": "en",
+      "published_at": "2026-12-11T09:00:30+00:00",
+      "matched_keywords": [
+        "Galaxy"
+      ]
+    },
+    {
+      "id": "7a3ccf188f92",
+      "title": "WhatsApp introduces Sound Stickers",
+      "title_ko": "WhatsApp, 사운드 스티커 출시",
+      "summary": "After the Sound Stickers rolled out to WhatsApp beta users some time ago, the company is officially introducing them to everyone. Sound Stickers are exactly what they sound like - stickers with sounds.\nThe app allows you to convert videos into stickers and retain the video's original audio or remove the audio and add a custom one. Or simply attach your voice to the photo.\nBy default, Sound Stickers will appear in the...",
+      "summary_ko": "사운드 스티커가 얼마 전 WhatsApp 베타 사용자에게 출시된 후 회사는 공식적으로 모든 사람에게 소개하고 있습니다. 사운드 스티커는 말 그대로 소리가 포함된 스티커입니다.\n이 앱을 사용하면 비디오를 스티커로 변환하고 비디오의 원본 오디오를 유지하거나 오디오를 제거하고 사용자 정의 오디오를 추가할 수 있습니다. 아니면 사진에 음성을 첨부하세요.\n기본적으로 사운드 스티커는 다음 위치에 나타납니다.",
+      "url": "https://www.gsmarena.com/whatsapp_introduces_sound_stickers-news-75857.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T08:33:02+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "70bd736fb7af",
+      "title": "Huawei teases the global launch of the Mate X8",
+      "title_ko": "화웨이, 메이트 X8 글로벌 출시 예고",
+      "summary": "Huawei's star of the day is the now-globally available Pura X Max (review out now!), but Huawei also had time to tease its conventional book style foldable, the Mate X8.\nThe teaser on X focuses on the Mate X8's bigger, brighter, and flatter folding display. It's now a tandem OLED with a theoretical peak brightness of 12,000.\nThe inner screen's improved flatness (read less crease), compared with the Mate X7, is down t...",
+      "summary_ko": "오늘의 Huawei의 스타는 현재 전 세계적으로 출시된 Pura X Max(지금 검토하세요!)이지만 Huawei는 기존 북 스타일 폴더블인 Mate X8을 소개할 시간도 가졌습니다.\nX의 티저는 Mate X8의 더 크고, 더 밝고, 더 평평한 접이식 디스플레이에 중점을 둡니다. 이제 이론적 피크 밝기가 12,000인 직렬 OLED입니다.\n내부 화면의 향상된 평탄도(읽기 주름 감소)는 Mate X7에 비해 떨어집니다.",
+      "url": "https://www.gsmarena.com/huawei_teases_the_global_launch_of_the_mate_x8-news-75862.php",
+      "source": "GSMArena",
+      "source_id": "gsmarena",
+      "country": "BG",
+      "lang": "en",
+      "published_at": "2026-12-11T07:31:02+00:00",
+      "matched_keywords": [
+        "Foldable",
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "3b26ebc9d272",
+      "title": "「The Duskbloods」仕様のSwitch2本体が2027年3月に発売決定！世界観を表現した特別デザインで登場",
+      "title_ko": "「The Duskbloods」사양의 Switch2 본체가 2027년 3월에 발매 결정! 세계관을 표현한 특별 디자인으로 등장",
+      "summary": "任天堂は、「Nintendo Switch 2（日本語・国内専用）The Duskbloods Limited Edition」を2027年3月18日に発売する。価格は62,980円。",
+      "summary_ko": "닌텐도는, 「Nintendo Switch 2(일본어·국내 전용) The Duskbloods Limited Edition」를 2027년 3월 18일에 발매한다. 가격은 62,980엔.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164104.html",
+      "source": "GAME Watch",
+      "source_id": "game-watch",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T07:00:23+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "08b3023136a3",
+      "title": "「ロストオーダー」サイゲームス＆サイデザイネイションにて開発進行中！プラチナゲームズの開発契約は終了",
+      "title_ko": "「로스트 오더」사이게임스＆사이디자이네이션에서 개발 진행중! 플래티넘 게임즈 개발 계약 종료",
+      "summary": "Cygames及びプラチナゲームズは、2027年配信予定のAndroid/iOS/PS（Steam）用リアルタイムタクティクスバトルRPG「ロストオーダー」において、開発体制の変更を発表した。",
+      "summary_ko": "Cygames 및 플래티넘 게임즈는 2027년 전송 예정인 Android/iOS/PS(Steam)용 실시간 택틱스 배틀 RPG '로스트 오더'에서 개발 체제 변경을 발표했다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164112.html",
+      "source": "GAME Watch",
+      "source_id": "game-watch",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T06:59:38+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "68c96ad068f4",
+      "title": "「キングダム ハーツIV」に新ステージ「ホーンテッドマンション」が登場。2027年後期に発売決定",
+      "title_ko": "「킹덤 하츠 IV」에 새로운 스테이지 「혼테드 맨션」이 등장. 2027년 후기 발매 결정",
+      "summary": "スクウェア・エニックスは、プレイステーション 5/XBOX Series X|S/Nintendo Switch 2/PC向けアクションRPG「キングダム ハーツIV」の最新映像を公開した。",
+      "summary_ko": "스퀘어 에닉스는 플레이 스테이션 5/XBOX Series X|S/Nintendo Switch 2/PC용 액션 RPG '킹덤 하츠 IV'의 최신 영상을 공개했다.",
+      "url": "https://game.watch.impress.co.jp/docs/news/2164108.html",
+      "source": "GAME Watch",
+      "source_id": "game-watch",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T06:55:16+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "e10fd2484c4f",
+      "title": "展示機のCPUは正体不明のES品、新HP EliteBook X Flipを見てきた",
+      "title_ko": "전시기의 CPU는 정체 불명의 ES품, 새로운 HP EliteBook X Flip을 보았다",
+      "summary": "HPは、12月9日(現地時間)より米国ワシントン州シアトル市の会場において、同社の年次イベント「HP Amplify」を開催した。この中で、HPはビジネス向けノートPCのフラグシップ製品となる「HP EliteBook X G3i」および「HP EliteBook X Flip G3i」を発表し、会場展示を行なった。本レポートでは、最新製品の展示を紹介していきたい。",
+      "summary_ko": "HP는 12월 9일(현지시간)부터 미국 워싱턴주 시애틀시 회장에서 이 회사의 연차 이벤트 'HP Amplify'를 개최했다. 이 가운데 HP는 비즈니스용 노트북 PC의 플래그십 제품이 되는 HP EliteBook X G3i 및 HP EliteBook X Flip G3i를 발표하고 회장 전시를 진행했다. 본 보고서에서는 최신 제품의 전시를 소개하고 싶다.",
+      "url": "https://pc.watch.impress.co.jp/docs/news/2164046.html",
+      "source": "PC Watch",
+      "source_id": "pc-watch",
+      "country": "JP",
+      "lang": "ja",
+      "published_at": "2026-12-11T04:39:45+00:00",
+      "matched_keywords": [
+        "Foldable"
+      ]
+    },
+    {
+      "id": "6ab857903aac",
+      "title": "The Game Awards GOTY For 2026 Is Grand Theft Auto 6",
+      "title_ko": "2026년 게임 어워드 GOTY는 Grand Theft Auto 6입니다",
+      "summary": "Nintendo picked up some awards as well.\nThe Game Awards has wrapped up for another year, and unsurprisingly,\nGrand Theft Auto 6\nby Rockstar Games has been crowned '\nGame of the Year\n'.\nApart from GTA6, the nominees in the running for this award included\n007 First Light\n,\nControl Resonan\nt\n,\nPhantom Blade 0\n,\nResident Evil Requiem\nand\nZelda: Ocarina of Time\n.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "Nintendo는 또한 일부 상을 받았습니다.\nThe Game Awards가 또 한 해를 마무리했습니다.\n그랜드 테프트 오토 6\nRockstar Games가 ''로 선정되었습니다.\n올해의 게임\n'.\nGTA6 외에도 이 상 후보에는 다음이 포함됩니다.\n007 퍼스트 라이트\n,\n공진 제어\n티\n,\n팬텀 블레이드 0\n,\n레지던트 이블 레퀴엠\n그리고\n젤다: 시간의 오카리나\n.\n읽기\nnintendolife.com의 전체 기사",
+      "url": "https://www.nintendolife.com/news/2026/12/the-game-awards-goty-for-2026-is-grand-theft-auto-6",
+      "source": "Nintendo Life",
+      "source_id": "nintendolife",
+      "country": "UK",
+      "lang": "en",
+      "published_at": "2026-12-11T04:15:00+00:00",
+      "matched_keywords": [
+        "Nintendo Switch"
+      ]
+    },
+    {
+      "id": "44e6f386f974",
+      "title": "Apple Releases Safari Technology Preview 258 With Bug Fixes and Performance Improvements",
+      "title_ko": "Apple, 버그 수정 및 성능 개선이 포함된 Safari Technology Preview 258 출시",
+      "summary": "Apple today\nreleased a new update\nfor\nSafari Technology Preview\n, the experimental browser that was\nfirst introduced\nin March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test features that are planned for future release versions of the Safari browser.\n‌Safari Technology Preview‌ 258 includes fixes and updates for Accessibility, Animations, CSS, Canvas, Forms, HTML, JavaScript, Media, Networking...",
+      "summary_ko": "오늘의 애플\n새로운 업데이트를 출시했습니다\n에 대한\nSafari 기술 미리보기\n, 실험적인 브라우저\n처음 소개된\nApple은 사용자가 Safari 브라우저의 향후 릴리스 버전에 계획된 기능을 테스트할 수 있도록 ‌Safari Technology Preview‌를 설계했습니다.\n‌Safari Technology Preview‌ 258에는 접근성, 애니메이션, CSS, 캔버스, 양식, HTML, JavaScript, 미디어, 네트워킹...에 대한 수정 및 업데이트가 포함되어 있습니다.",
+      "url": "https://www.macrumors.com/2026/12/10/apple-releases-safari-technology-preview-258/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-10T23:41:05+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "5b43be5eeb19",
+      "title": "Apple Commissions Miniature Winter Village Inspired by Apple TV Shows",
+      "title_ko": "Apple, Apple TV 프로그램에서 영감을 받아 제작한 소형 겨울 마을 제작 의뢰",
+      "summary": "Apple\nrecently commissioned\nDavid Miniatures Studios\nto build a tiny winter village featuring details from 30\nApple TV\nshows and movies. The diorama was shown off at Apple The Grove in Los Angeles last weekend, and now you can get a close-up look in a new video.\nApple's mini village has elements from Widow's Bay, including some of the buildings, the lighthouse, and a spooky rolling fog. There's an underground entranc...",
+      "summary_ko": "사과\n최근 위탁\n데이비드 미니어처 스튜디오\n30세의 세부 사항을 담은 작은 겨울 마을을 건설하기 위해\n애플티비\n쇼와 영화. 이 디오라마는 지난 주말 로스앤젤레스의 Apple The Grove에서 공개되었으며, 이제 새로운 영상을 통해 자세히 보실 수 있습니다.\nApple의 미니 마을에는 일부 건물, 등대, 으스스하게 굴러가는 안개 등 Widow's Bay의 요소가 포함되어 있습니다. 지하 입구가 있습니다..",
+      "url": "https://www.macrumors.com/2026/12/10/apple-miniature-winter-village/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-10T22:02:52+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "5e95bb7928af",
+      "title": "Discord Rolling Out Rebuilt App With Faster Performance",
+      "title_ko": "Discord, 더 빠른 성능으로 재구축된 앱 출시",
+      "summary": "Discord today\nannounced\nthe early-access launch of Project Phoenix, a rebuilt version of its app that promises faster performance and reduced memory usage. The overhaul uses the Rust programming language, replacing Electron on the Mac and React Native on the iPhone.\nPhoenix will become available to Discord Nitro subscribers over the next few days and can be enabled by navigating to Settings > Phoenix. Discord is soli...",
+      "summary_ko": "오늘의 불화\n발표\n더 빠른 성능과 메모리 사용량 감소를 약속하는 앱의 재구축 버전인 Project Phoenix의 조기 액세스 출시입니다. 정밀 검사에서는 Rust 프로그래밍 언어를 사용하여 Mac의 Electron과 iPhone의 React Native를 대체합니다.\nPhoenix는 앞으로 며칠 내에 Discord Nitro 가입자에게 제공될 예정이며 설정 > Phoenix로 이동하여 활성화할 수 있습니다. 불화는 솔직한데...",
+      "url": "https://www.macrumors.com/2026/12/10/discord-rebuilt-app/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-10T21:44:52+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "4087225f9c0c",
+      "title": "iPhone Duo Hits 1 Million Folds and Still Works",
+      "title_ko": "iPhone Duo가 100만 번 접었고 여전히 작동함",
+      "summary": "For over a month,\nCNET\nhas been stress-testing the\niPhone Duo\n's hinge on a livestream using a machine that folds it over and over again. Today, the ‌iPhone Duo‌\nsurpassed a million folds\n.\nWhen starting the test,\nCNET\nsaid it would continue until the ‌iPhone Duo‌'s display failed, which hasn't happened yet. Around the\n400,000-fold mark\n, the hinge started showing signs of wear and was looser than before. It lost the...",
+      "summary_ko": "한 달 넘게,\n씨넷\n스트레스 테스트를 거쳤습니다.\n아이폰 듀오\n반복해서 접는 기계를 사용하여 라이브 스트리밍에 경첩을 달고 있습니다. 오늘은 아이폰 듀오\n백만배를 넘어섰다\n.\n테스트를 시작할 때,\n씨넷\n아이폰 듀오의 디스플레이가 고장날 때까지 계속될 것이라고 말했는데, 아직 그런 일은 일어나지 않았습니다. 주위에\n40만배 마크\n, 힌지가 마모된 흔적을 보이기 시작했고 이전보다 느슨해졌습니다. 그것은 잃었다...",
+      "url": "https://www.macrumors.com/2026/12/10/iphone-duo-1-million-folds/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-10T21:16:53+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "Foldable",
+        "OLED / Display"
+      ]
+    },
+    {
+      "id": "1aefcc91e0c8",
+      "title": "HomeView 27.3 Adds AI Apps, Soundscapes, and Door Lock Fix",
+      "title_ko": "HomeView 27.3에는 AI 앱, Soundscapes 및 도어 잠금 수정 사항이 추가되었습니다.",
+      "summary": "With the HomeView 27.3 software update, the home hub now supports running Anthropic's Claude, OpenAI's ChatGPT, and more.\nIf you have a HomeView and a connected iPhone running iOS 27.3, you'll see compatible AI apps on the HomeView display after installing the update. AI apps on HomeView use the same interface as\nCarPlay\n, so it's a voice-only input experience.\nAfter launching an AI app, you can resume an existing ch...",
+      "summary_ko": "HomeView 27.3 소프트웨어 업데이트를 통해 홈 허브는 이제 Anthropic의 Claude, OpenAI의 ChatGPT 등의 실행을 지원합니다.\nHomeView가 있고 iOS 27.3을 실행하는 연결된 iPhone이 있는 경우 업데이트 설치 후 HomeView 디스플레이에 호환되는 AI 앱이 표시됩니다. HomeView의 AI 앱은 다음과 동일한 인터페이스를 사용합니다.\n카플레이\n이므로 음성 전용 입력 환경입니다.\nAI 앱을 실행한 후 기존 채널을 재개할 수 있습니다.",
+      "url": "https://www.macrumors.com/2026/12/10/homeview-27-3-features/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-10T18:54:41+00:00",
+      "matched_keywords": [
+        "iPhone",
+        "OLED / Display",
+        "Firmware / Beta"
+      ]
+    },
+    {
+      "id": "6e1acbcf26c1",
+      "title": "iPhone's New 'Restricted Mode' Can Block Apps If You Miss a Payment",
+      "title_ko": "iPhone의 새로운 '제한 모드'로 결제를 놓치면 앱이 차단될 수 있음",
+      "summary": "Apple this week\ndetailed\na new \"Managed Financing\" option that is rolling out at participating resellers in some countries, starting with South Africa.\nNotably, if a customer purchases an iPhone with Managed Financing and then misses a payment, Apple says the lender might restrict access to some iPhone apps and functionality by placing the device into \"Restricted Mode.\" While in this mode, app icons will be dimmed on...",
+      "summary_ko": "이번주 애플\n상세한\n남아프리카공화국을 시작으로 일부 국가의 참여 리셀러에게 출시되는 새로운 \"관리형 금융\" 옵션입니다.\n특히, 고객이 관리형 파이낸싱을 통해 iPhone을 구입한 후 결제를 놓친 경우 대출 기관이 기기를 \"제한 모드\"로 전환하여 일부 iPhone 앱 및 기능에 대한 액세스를 제한할 수 있다고 Apple은 말합니다. 이 모드에서는 앱 아이콘이 흐리게 표시됩니다...",
+      "url": "https://www.macrumors.com/2026/12/10/iphone-managed-financing-restricted-mode/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-10T18:43:02+00:00",
+      "matched_keywords": [
+        "iPhone"
+      ]
+    },
+    {
+      "id": "7d3d1315aba2",
+      "title": "Apple Releases 27.3 HomeView Software Update",
+      "title_ko": "Apple, 27.3 HomeView 소프트웨어 업데이트 출시",
+      "summary": "Apple today released new 27.3 software for the HomeView, just a week after releasing the 27.2.2 software.\nThere are no on-device notes that mention what's new in the update, but Apple's\nHomeView software support document\nhasn't been updated yet.\nHomeView updates can be downloaded through the Settings app on the device itself or through the Home app.\nRelated Roundup:\nApple HomeView\nBuyer's Guide:\nHomeView (Buy Now)\nRe...",
+      "summary_ko": "Apple은 오늘 27.2.2 소프트웨어를 출시한 지 불과 일주일 만에 HomeView용 새로운 27.3 소프트웨어를 출시했습니다.\n업데이트의 새로운 기능을 언급하는 기기 내 메모는 없지만 Apple의\nHomeView 소프트웨어 지원 문서\n아직 업데이트되지 않았습니다.\nHomeView 업데이트는 기기 자체의 설정 앱이나 홈 앱을 통해 다운로드할 수 있습니다.\n관련 검거:\n애플 홈뷰\n구매자 가이드:\nHomeView(지금 구매)\n다시...",
+      "url": "https://www.macrumors.com/2026/12/10/apple-releases-27-3-homeview-software/",
+      "source": "MacRumors",
+      "source_id": "macrumors",
+      "country": "US",
+      "lang": "en",
+      "published_at": "2026-12-10T18:18:30+00:00",
+      "matched_keywords": [
+        "Firmware / Beta"
+      ]
+    }
+  ]
+}

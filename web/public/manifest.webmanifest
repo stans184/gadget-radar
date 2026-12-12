@@ -1,0 +1,33 @@
+{
+  "name": "Gadget Firmware & News Radar",
+  "short_name": "Firmware Radar",
+  "description": "보유 전자기기의 최신 펌웨어·베타와 글로벌 가젯 뉴스·루머를 매일 아침 확인하는 개인화 레이더",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "lang": "ko",
+  "categories": ["utilities", "news", "productivity"],
+  "icons": [
+    {
+      "src": "./icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "./icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
