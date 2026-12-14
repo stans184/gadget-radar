@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-13T09:50:36.039982+00:00",
+  "updated_at": "2026-12-14T10:19:00.207148+00:00",
   "summary": {
     "total_devices": 15,
     "supported_firmware_devices": 10,
     "healthy_devices": 10,
     "error_devices": 0,
     "new_releases_detected": 0,
-    "translations_performed": 129
+    "translations_performed": 260
   },
   "notified_keys": [],
   "devices": [
@@ -54,13 +54,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-13T09:50:36.039982+00:00"
+        "checked_at": "2026-12-14T10:19:00.207148+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -69,14 +69,14 @@
         "name": "iPhone 16 Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 330,
+        "response_time_ms": 341,
         "data_age_hours": 0.0
       }
     },
@@ -266,8 +266,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -276,15 +276,15 @@
         "name": "Galaxy S26 Ultra (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 3,
+        "consecutive_failures": 4,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 68,
-        "data_age_hours": 18.4
+        "response_time_ms": 57,
+        "data_age_hours": 42.9
       }
     },
     {
@@ -422,8 +422,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -432,15 +432,15 @@
         "name": "Galaxy Z Fold 8 (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 3,
+        "consecutive_failures": 4,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 66,
-        "data_age_hours": 18.4
+        "response_time_ms": 62,
+        "data_age_hours": 42.9
       }
     },
     {
@@ -616,8 +616,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -779,13 +779,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-13T09:50:36.039982+00:00"
+        "checked_at": "2026-12-14T10:19:00.207148+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -794,14 +794,14 @@
         "name": "M1 MacBook Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 241,
+        "response_time_ms": 236,
         "data_age_hours": 0.0
       }
     },
@@ -979,8 +979,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1063,8 +1063,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1107,7 +1107,7 @@
           "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
           "title": "v24.10.8",
           "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nThis release fixes many security issues, several of them remotely triggerable in network services that are enabled by default. We strongly recommend everyone to upgrade.\r\n\r\nThe OpenWrt 24.10 series is in security maintenance (only security problems are fixed), with end of life (EoL) projected for September 2026. We recommend migrating to OpenWrt 25.12 before then.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nMain changes between OpenWrt 24.10.7 and OpenWrt 24.10.8\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.8](https://openwrt.org/releases/24.10/changelog-24.10.8) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * odhcpd (DHCPv6/DHCPv4/RA server, enabled by default): multiple vulnerabilities reachable by a network-adjacent, unauthenticated attacker were fixed:\r\n    * CVE-2026-53921 (Critical): stack buffer overflow in the DHCPv6 IA reply serialization, triggerable with crafted DHCPv6 REQUEST packets.\r\n      https://github.com/openwrt/odhcpd/security/advisories/GHSA-7fwx-hhrg-3496\r\n    * Reconfigure-Accept stack buffer overflow (High, no CVE assigned): the Reconfigure-Accept reply block wrote 36 bytes into the response buffer without checking the remaining space, leading to a pre-auth out-of-bounds write.\r\n      https://github.com/openwrt/openwrt/security/advisories/GHSA-q6wx-p68j-chp9\r\n    * CVE-2026-53918 (High): use-after-free through a dangling first-lease pointer in the DHCPv6 IA handler.\r\n      https://github.com/openwrt/odhcpd/securi...",
-          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 트리거될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
+          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -1251,8 +1251,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1442,8 +1442,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1630,8 +1630,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
-        "last_success_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1674,7 +1674,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1716,7 +1716,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1758,7 +1758,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1798,7 +1798,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1839,7 +1839,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-13T09:50:36.039982+00:00",
+        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
