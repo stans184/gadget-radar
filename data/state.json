@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-14T10:19:00.207148+00:00",
+  "updated_at": "2026-12-15T16:18:01.132841+00:00",
   "summary": {
     "total_devices": 15,
     "supported_firmware_devices": 10,
     "healthy_devices": 10,
     "error_devices": 0,
-    "new_releases_detected": 0,
+    "new_releases_detected": 5,
     "translations_performed": 260
   },
   "notified_keys": [],
@@ -31,16 +31,28 @@
       ],
       "adapter": "html_regex",
       "source": "https://api.ipsw.me/v4/device/iPhone17,1?type=ipsw",
-      "latest_version": "27.2.1",
-      "build": "24B156",
-      "published_at": "2026-11-09T18:28:03+00:00",
+      "latest_version": "27.3",
+      "build": "24C69",
+      "published_at": "2026-12-14T18:21:01+00:00",
       "release_url": "https://ipsw.me/iPhone17,1",
-      "title": "27.2.1 (24B156)",
-      "changelog": "Version 27.2.1 · Build: 24B156 · Status: Officially Signed (Apple)",
-      "changelog_ko": "버전 27.2.1 · 빌드: 24B156 · 상태: 공식 서명됨(Apple)",
+      "title": "27.3 (24C69)",
+      "changelog": "Version 27.3 · Build: 24C69 · Status: Officially Signed (Apple)",
+      "changelog_ko": "버전 27.3 · 빌드: 24C69 · 상태: 공식 서명됨(Apple)",
       "is_prerelease": false,
       "tags": [],
-      "history": [],
+      "history": [
+        {
+          "version": "27.2.1",
+          "published_at": "2026-11-09T18:28:03+00:00",
+          "url": "https://ipsw.me/iPhone17,1",
+          "title": "27.2.1 (24B156)",
+          "changelog": "Version 27.2.1 · Build: 24B156 · Status: Officially Signed (Apple)",
+          "changelog_ko": "버전 27.2.1 · 빌드: 24B156 · 상태: 공식 서명됨(Apple)",
+          "build": "24B156",
+          "is_prerelease": false,
+          "tags": []
+        }
+      ],
       "beta": {
         "version": "27.3 RC",
         "published_at": "2026-12-07T18:00:00+00:00",
@@ -53,14 +65,14 @@
         "tags": [
           "Beta"
         ],
-        "is_stale": false,
-        "checked_at": "2026-12-14T10:19:00.207148+00:00"
+        "is_stale": true,
+        "checked_at": "2026-12-15T16:18:01.132841+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -68,16 +80,16 @@
         "id": "iphone-16-pro-beta",
         "name": "iPhone 16 Pro (Beta)",
         "category": "firmware_beta",
-        "status": "healthy",
-        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
+        "status": "stale",
+        "last_attempt_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 341,
-        "data_age_hours": 0.0
+        "response_time_ms": 262,
+        "data_age_hours": 30.0
       }
     },
     {
@@ -266,8 +278,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -276,15 +288,15 @@
         "name": "Galaxy S26 Ultra (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_attempt_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 4,
+        "consecutive_failures": 5,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 57,
-        "data_age_hours": 42.9
+        "response_time_ms": 37,
+        "data_age_hours": 72.8
       }
     },
     {
@@ -313,18 +325,31 @@
       ],
       "adapter": "html_regex",
       "source": "https://fota-cloud-dn.ospserver.net/firmware/KOO/SM-F971N/version.xml",
-      "latest_version": "F971NKSS4AZK5",
-      "build": "F971NKSS4AZK5",
-      "published_at": "2026-11-17T00:00:00+00:00",
+      "latest_version": "F971NKSS5AZL8",
+      "build": "F971NKSS5AZL8",
+      "published_at": "2026-12-14T00:00:00+00:00",
       "release_url": "https://doc.samsungmobile.com/SM-F971N/039289260801/kor.html",
-      "title": "F971NKSS4AZK5 · Android C(Android 17) · 보안패치 2026-11-05",
-      "changelog": "빌드번호 :\nF971NKSS4AZK5\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-11-17\n보안 패치 레벨 :\n2026-11-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
-      "changelog_ko": "빌드번호 :\nF971NKSS4AZK5\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-11-17\n보안 패치 레벨 :\n2026-11-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+      "title": "F971NKSS5AZL8 · Android C(Android 17) · 보안패치 2026-12-05",
+      "changelog": "빌드번호 :\nF971NKSS5AZL8\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-12-14\n보안 패치 레벨 :\n2026-12-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+      "changelog_ko": "빌드번호 :\nF971NKSS5AZL8\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-12-14\n보안 패치 레벨 :\n2026-12-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
       "is_prerelease": false,
       "tags": [
         "Security"
       ],
       "history": [
+        {
+          "version": "F971NKSS4AZK5",
+          "published_at": "2026-11-17T00:00:00+00:00",
+          "url": "https://doc.samsungmobile.com/SM-F971N/039289260801/kor.html",
+          "title": "F971NKSS4AZK5 · Android C(Android 17) · 보안패치 2026-11-05",
+          "changelog": "빌드번호 :\nF971NKSS4AZK5\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-11-17\n보안 패치 레벨 :\n2026-11-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": "빌드번호 :\nF971NKSS4AZK5\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-11-17\n보안 패치 레벨 :\n2026-11-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+          "build": "F971NKSS4AZK5",
+          "is_prerelease": false,
+          "tags": [
+            "Security"
+          ]
+        },
         {
           "version": "F971NKSS4AZK1",
           "published_at": "2026-11-09T00:00:00+00:00",
@@ -357,7 +382,7 @@
           "url": "https://doc.samsungmobile.com/SM-F971N/039289260801/kor.html",
           "title": "F971NKSS3AZIJ · Android C(Android 17) · 보안패치 2026-10-05",
           "changelog": "빌드번호 :\nF971NKSS3AZIJ\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-10-01\n보안 패치 레벨 :\n2026-10-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
-          "changelog_ko": "빌드번호 :\nF971NKSS3AZIJ\n안드로이드 버전 :\nC(Android 17)\n릴리즈 일자 :\n2026-10-01\n보안 패치 레벨 :\n2026-10-05\n• 보안 코드 적용\n보안 관련 안정화 코드가 적용되었습니다.",
+          "changelog_ko": null,
           "build": "F971NKSS3AZIJ",
           "is_prerelease": false,
           "tags": [
@@ -422,8 +447,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -432,15 +457,15 @@
         "name": "Galaxy Z Fold 8 (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_attempt_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 4,
+        "consecutive_failures": 5,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 62,
-        "data_age_hours": 42.9
+        "response_time_ms": 55,
+        "data_age_hours": 72.8
       }
     },
     {
@@ -616,8 +641,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -645,16 +670,27 @@
       ],
       "adapter": "html_regex",
       "source": "https://api.ipsw.me/v4/device/MacBookPro18,3?type=ipsw",
-      "latest_version": "27.2.1",
-      "build": "26B131",
-      "published_at": "2026-11-09T18:23:21+00:00",
+      "latest_version": "27.3",
+      "build": "26C62",
+      "published_at": "2026-12-14T18:24:01+00:00",
       "release_url": "https://ipsw.me/MacBookPro18,3",
-      "title": "27.2.1 (26B131)",
-      "changelog": "Version 27.2.1 · Build: 26B131 · Status: Officially Signed (Apple)",
-      "changelog_ko": "버전 27.2.1 · 빌드: 26B131 · 상태: 공식 서명됨(Apple)",
+      "title": "27.3 (26C62)",
+      "changelog": "Version 27.3 · Build: 26C62 · Status: Officially Signed (Apple)",
+      "changelog_ko": "버전 27.3 · 빌드: 26C62 · 상태: 공식 서명됨(Apple)",
       "is_prerelease": false,
       "tags": [],
       "history": [
+        {
+          "version": "27.2.1",
+          "published_at": "2026-11-09T18:23:21+00:00",
+          "url": "https://ipsw.me/MacBookPro18,3",
+          "title": "27.2.1 (26B131)",
+          "changelog": "Version 27.2.1 · Build: 26B131 · Status: Officially Signed (Apple)",
+          "changelog_ko": "버전 27.2.1 · 빌드: 26B131 · 상태: 공식 서명됨(Apple)",
+          "build": "26B131",
+          "is_prerelease": false,
+          "tags": []
+        },
         {
           "version": "27.2",
           "published_at": "2026-10-26T18:14:16+00:00",
@@ -683,7 +719,7 @@
           "url": "https://ipsw.me/MacBookPro18,3",
           "title": "27.0 (26A428)",
           "changelog": "Version 27.0 · Build: 26A428 · Status: Officially Signed (Apple)",
-          "changelog_ko": "버전 27.0 · 빌드: 26A428 · 상태: 공식 서명됨(Apple)",
+          "changelog_ko": null,
           "build": "26A428",
           "is_prerelease": false,
           "tags": []
@@ -778,14 +814,14 @@
         "tags": [
           "Beta"
         ],
-        "is_stale": false,
-        "checked_at": "2026-12-14T10:19:00.207148+00:00"
+        "is_stale": true,
+        "checked_at": "2026-12-15T16:18:01.132841+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -793,16 +829,16 @@
         "id": "macbook-pro-m1-beta",
         "name": "M1 MacBook Pro (Beta)",
         "category": "firmware_beta",
-        "status": "healthy",
-        "last_attempt_at": "2026-12-14T10:19:00.207148+00:00",
+        "status": "stale",
+        "last_attempt_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": "2026-12-14T10:19:00.207148+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 236,
-        "data_age_hours": 0.0
+        "response_time_ms": 190,
+        "data_age_hours": 30.0
       }
     },
     {
@@ -826,19 +862,33 @@
       ],
       "adapter": "html_regex",
       "source": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
-      "latest_version": "26.08-14.40.00",
+      "latest_version": "26.08-14.42.00",
       "build": null,
       "published_at": null,
       "release_url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
-      "title": "버전: 26.08-14.40.00",
-      "changelog": "버전: 26.08-14.40.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.\nPS5 콘솔용 이전 시스템 소프트웨어 업데이트",
-      "changelog_ko": "버전: 26.08-14.40.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.\nPS5 콘솔용 이전 시스템 소프트웨어 업데이트",
+      "title": "버전: 26.08-14.42.00",
+      "changelog": "버전: 26.08-14.42.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\nPS5 콘솔용 이전 시스템 소프트웨어 업데이트",
+      "changelog_ko": "버전: 26.08-14.42.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\nPS5 콘솔용 이전 시스템 소프트웨어 업데이트",
       "is_prerelease": false,
       "tags": [
         "Security",
         "Fix"
       ],
       "history": [
+        {
+          "version": "26.08-14.40.00",
+          "published_at": null,
+          "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
+          "title": "버전: 26.08-14.40.00",
+          "changelog": "버전: 26.08-14.40.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.",
+          "changelog_ko": "버전: 26.08-14.40.00\n시스템 소프트웨어에 대한 몇 가지 보안 수정 사항이 있습니다.\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.",
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Security",
+            "Fix"
+          ]
+        },
         {
           "version": "26.07-14.23.00",
           "published_at": null,
@@ -873,7 +923,7 @@
           "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
           "title": "버전: 26.07-14.20.00",
           "changelog": "버전: 26.07-14.20.00\n일부 화면의 메시지와 사용 편의성을 개선했습니다.",
-          "changelog_ko": "버전: 26.07-14.20.00\n일부 화면의 메시지와 사용 편의성을 개선했습니다.",
+          "changelog_ko": null,
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -899,7 +949,7 @@
           "published_at": null,
           "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
           "title": "버전: 26.06-14.00.00",
-          "changelog": "버전: 26.06-14.00.00\n기본 설정으로\nPSSR 이미지 품질 향상\n을 활성화했습니다. 시스템 소프트웨어를 업데이트하면 이 설정이 자동으로 활성화됩니다. 이 기능을 활성화하면 이전 버전의 PSSR을 지원하는 게임에도 향상된 PSSR이 적용되어 더욱 선명하고 또렷한 시각적 경험을 즐길 수 있습니다.\n이 설정을 끄려면\n[설정]\n>\n[화면 및 영상]\n>\n[영상 출력]\n>\n[PSSR 이미지 품질 향상]",
+          "changelog": "버전: 26.06-14.00.00\n기본 설정으로\nPSSR 이미지 품질 향상\n을 활성화했습니다. 시스템 소프트웨어를 업데이트하면 이 설정이 자동으로 활성화됩니다. 이 기능을 활성화하면 이전 버전의 PSSR을 지원하는 게임에도 향상된 PSSR이 적용되어 더욱 선명하고 또렷한 시각적 경험을 즐길 수 있습니다.\n이 설정을 끄려면\n[설정]\n>\n[화면 및 비디오]\n>\n[비디오 출력]\n>\n[PSSR 영상 품질 향상]",
           "changelog_ko": null,
           "build": null,
           "is_prerelease": false,
@@ -937,8 +987,8 @@
           "version": "26.04-13.40.00",
           "published_at": null,
           "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
-          "title": "버전: 26.04-13.40.00",
-          "changelog": "버전: 26.04-13.40.00\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.",
+          "title": "버전: 26.04-13.40.00",
+          "changelog": "버전: 26.04-13.40.00\n시스템 소프트웨어 성능과 안정성이 향상되었습니다.",
           "changelog_ko": null,
           "build": null,
           "is_prerelease": false,
@@ -951,7 +1001,7 @@
           "published_at": null,
           "url": "https://www.playstation.com/ko-kr/support/hardware/ps5/system-software-info/",
           "title": "버전: 26.03-13.20.00",
-          "changelog": "버전: 26.03-13.20.00\n메시지 반응에 사용할 수 있는 이모티콘이 추가되었습니다.\n일부 화면의 메시지와 사용 편의성을 개선했습니다.",
+          "changelog": "버전: 26.03-13.20.00\n메시지 반응에 사용할 수 있는 이모티콘이 추가되었습니다.\n일부 화면의 메시지와 사용 편의성을 개선했습니다.\n버전: 26.02-13.00.00\nPS5 Pro에서 PSSR(PlayStation Spectral Super Resolution)을 개선했습니다. 지원되는 게임에서 더욱 선명하고 깨끗한 화질을 즐길 수 있습니다.\n개선된 모델을 사용하지 않는 PSSR 호환 게임에 대해 개선된 PSSR 모델을 활성화하려면\n[설정]\n>\n[스크린 및 비디오]\n>\n[비디오 출력]\n>",
           "changelog_ko": null,
           "build": null,
           "is_prerelease": false,
@@ -979,8 +1029,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1063,8 +1113,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1094,7 +1144,7 @@
       "release_url": "https://github.com/openwrt/openwrt/releases/tag/v25.12.6",
       "title": "v25.12.6",
       "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the sixth service release of the OpenWrt 25.12 stable series.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=25.12.6\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/25.12.6/targets/\r\n\r\n\r\nMain changes between OpenWrt 25.12.5 and OpenWrt 25.12.6\r\n=========================================================\r\n\r\nOnly the main changes are listed below. See the [full changelog](https://openwrt.org/releases/25.12/changelog-25.12.6) for details.\r\n\r\n\r\nSecurity fixes\r\n==============\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * **uhttpd (web server, enabled by default with LuCI):** uhttpd was updated to a newer version that fixes five published advisories, all reachable without authentication:\r\n    * **CVE-2026-102338** (High): memory-exhaustion denial of service caused by an unlimited number of HTTP request headers. https://github.com/openwrt/uhttpd/security/advisories/GHSA-vhx4-3p5q-m59q\r\n    * **No CVE assigned** (High): out-of-bounds write caused by a type confusion of the `params` field in `POST /ubus/call/` requests. https://github.com/openwrt/uhttpd/security/advisories/GHSA-2mpg-6wp5-435p\r\n    * **No CVE assigned** (High): unlimited memory growth, because the URL path was leaked on every non-POST `/ubus` request. https://github.com/openwrt/uhttpd/security/advisories/GHSA-83vv-qrc6-h3hx\r\n    * **No CVE assigned** (Moderate): HTTP request smuggling (CL.0), because a keep-alive connection was reused while a request body was still unread. https://github.com/openwrt/uhttpd/security/advisories/GHSA-c2wg-hcff-hqrm\r\n    * **No CVE assigned** (Moderate): a leaked client reference on `/ubus/subscribe/` could permanently block the listener. https://github.com/openwrt/uhttpd/security/advisorie...",
-      "changelog_ko": "안녕하세요.\n\nOpenWrt 커뮤니티는 OpenWrt 25.12 안정적인 시리즈의 여섯 번째 서비스 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\n\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\n  * https://firmware-selector.openwrt.org/?version=25.12.6\n\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\n  * https://downloads.openwrt.org/releases/25.12.6/targets/\n\n\nOpenWrt 25.12.5와 OpenWrt 25.12.6 간의 주요 변경 사항\n========================================================\n\n아래에는 주요 변경 사항만 나열되어 있습니다. 자세한 내용은 [전체 변경 로그](https://openwrt.org/releases/25.12/changelog-25.12.6)를 참조하세요.\n\n\n보안 수정\n==============\n\n이 릴리스에서는 핵심 네트워크에서 원격으로 트리거할 수 있는 여러 가지 취약점을 수정합니다.\n기본적으로 활성화된 서비스입니다. 업데이트하는 것이 좋습니다.\n\n  * **uhttpd(웹 서버, LuCI를 통해 기본적으로 활성화됨):** uhttpd는 인증 없이 모두 접근할 수 있는 5개의 게시된 권고를 수정하는 최신 버전으로 업데이트되었습니다.\n    * **CVE-2026-102338**(높음): 무제한의 HTTP 요청 헤더로 인해 발생하는 메모리 고갈 서비스 거부. https://github.com/openwrt/uhttpd/security/advisories/GHSA-vhx4-3p5q-m59q\n* **CVE 할당 없음**(높음): `POST /ubus/call/` 요청에서 `params` 필드의 유형 혼동으로 인해 범위를 벗어난 쓰기가 발생했습니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-2mpg-6wp5-435p\n    * **CVE 할당 없음**(높음): POST가 아닌 모든 `/ubus` 요청에서 URL 경로가 유출되었기 때문에 무제한 메모리 증가입니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-83vv-qrc6-h3hx\n    * **CVE 할당 없음**(보통): HTTP 요청 밀수(CL.0), 요청 본문을 아직 읽지 않은 동안 연결 유지 연결이 재사용되었기 때문입니다. https://github.com/openwrt/uhttpd/security/advisori...",
+      "changelog_ko": "안녕하세요.\n\nOpenWrt 커뮤니티는 OpenWrt 25.12 안정 시리즈의 여섯 번째 서비스 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\n\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\n  * https://firmware-selector.openwrt.org/?version=25.12.6\n\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\n  * https://downloads.openwrt.org/releases/25.12.6/targets/\n\n\nOpenWrt 25.12.5와 OpenWrt 25.12.6 간의 주요 변경 사항\n========================================================\n\n아래에는 주요 변경 사항만 나열되어 있습니다. 자세한 내용은 [전체 변경 로그](https://openwrt.org/releases/25.12/changelog-25.12.6)를 참조하세요.\n\n\n보안 수정\n==============\n\n이 릴리스에서는 핵심 네트워크에서 원격으로 트리거할 수 있는 여러 가지 취약점을 수정합니다.\n기본적으로 활성화된 서비스입니다. 업데이트하는 것이 좋습니다.\n\n  * **uhttpd(웹 서버, LuCI를 통해 기본적으로 활성화됨):** uhttpd는 인증 없이 모두 접근할 수 있는 5개의 게시된 권고를 수정하는 최신 버전으로 업데이트되었습니다.\n    * **CVE-2026-102338**(높음): 무제한의 HTTP 요청 헤더로 인해 발생하는 메모리 고갈 서비스 거부. https://github.com/openwrt/uhttpd/security/advisories/GHSA-vhx4-3p5q-m59q\n* **CVE 할당 없음**(높음): `POST /ubus/call/` 요청에서 `params` 필드의 유형 혼동으로 인해 범위를 벗어난 쓰기가 발생했습니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-2mpg-6wp5-435p\n    * **CVE 할당 없음**(높음): POST가 아닌 모든 `/ubus` 요청에서 URL 경로가 유출되었기 때문에 무제한 메모리 증가입니다. https://github.com/openwrt/uhttpd/security/advisories/GHSA-83vv-qrc6-h3hx\n    * **CVE 할당 없음**(보통): HTTP 요청 밀수(CL.0), 요청 본문을 아직 읽지 않은 동안 연결 유지 연결이 재사용되었기 때문입니다. https://github.com/openwrt/uhttpd/security/advisori...",
       "is_prerelease": false,
       "tags": [
         "Security",
@@ -1107,7 +1157,7 @@
           "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
           "title": "v24.10.8",
           "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nThis release fixes many security issues, several of them remotely triggerable in network services that are enabled by default. We strongly recommend everyone to upgrade.\r\n\r\nThe OpenWrt 24.10 series is in security maintenance (only security problems are fixed), with end of life (EoL) projected for September 2026. We recommend migrating to OpenWrt 25.12 before then.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nMain changes between OpenWrt 24.10.7 and OpenWrt 24.10.8\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.8](https://openwrt.org/releases/24.10/changelog-24.10.8) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * odhcpd (DHCPv6/DHCPv4/RA server, enabled by default): multiple vulnerabilities reachable by a network-adjacent, unauthenticated attacker were fixed:\r\n    * CVE-2026-53921 (Critical): stack buffer overflow in the DHCPv6 IA reply serialization, triggerable with crafted DHCPv6 REQUEST packets.\r\n      https://github.com/openwrt/odhcpd/security/advisories/GHSA-7fwx-hhrg-3496\r\n    * Reconfigure-Accept stack buffer overflow (High, no CVE assigned): the Reconfigure-Accept reply block wrote 36 bytes into the response buffer without checking the remaining space, leading to a pre-auth out-of-bounds write.\r\n      https://github.com/openwrt/openwrt/security/advisories/GHSA-q6wx-p68j-chp9\r\n    * CVE-2026-53918 (High): use-after-free through a dangling first-lease pointer in the DHCPv6 IA handler.\r\n      https://github.com/openwrt/odhcpd/securi...",
-          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
+          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며, 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -1251,8 +1301,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1280,19 +1330,34 @@
       ],
       "adapter": "github_release",
       "source": "ublue-os/bazzite",
-      "latest_version": "testing-45.20261211",
+      "latest_version": "unstable-45.20261215",
       "build": null,
-      "published_at": "2026-12-11T00:37:15+00:00",
-      "release_url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261211",
-      "title": "testing-45.20261211: Testing (F45.20261211, #ea3e99b)",
-      "changelog": "This is an automatically generated changelog for release `testing-45.20261211`.\n\nFrom previous `testing` version `testing-45.20261210` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.8-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.84.0-4 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[ea3e99b](https://github.com/ublue-os/bazzite/commit/ea3e99b46f76539e5b7a90ecd49ce8531a4af7dd)** | chore(yafti): add Polish translation for Amethyst Mod Manager (#6574) | Kamil Maciąg |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase testing\n# For this specific image:\nbazzite-rollback-helper rebase testing-45.20261211\n```",
-      "changelog_ko": "이는 'testing-45.20261211' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `testing` 버전 `testing-45.20261210`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.8-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.1-2 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261002git.08e65a6-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.84.0-4 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-1 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-1 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)** | 0.1.2-3 |\n| **엔비디아 오픈** | 620.85.02-1 |\n| **엔비디아 LTS** | 580.196.11-1 |\n\n### 커밋\n| 해시 | 주제 | 작성자 |\n| --- | --- | --- |\n| **[ea3e99b](https://github.com/ublue-os/bazzite/commit/ea3e99b46f76539e5b7a90ecd49ce8531a4af7dd)** | 잡일(yafti): Amethyst Mod Manager에 대한 폴란드어 번역 추가(#6574) | 카밀 마시옹 |\n\n\n\n### 리베이스하는 방법\n현재 사용자의 경우 다음을 입력하여 이 버전으로 리베이스하세요.\n``배쉬\n# 이 브랜치의 경우(최신인 경우):\nbazzite-rollback-helper 리베이스 테스트\n# 이 특정 이미지의 경우:\nbazzite-rollback-helper 리베이스 테스트-45.20261211\n````",
+      "published_at": "2026-12-15T06:47:23+00:00",
+      "release_url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261215",
+      "title": "unstable-45.20261215: Unstable (F45.20261215, #4df9fef)",
+      "changelog": "This is an automatically generated changelog for release `unstable-45.20261215`.\n\nFrom previous `unstable` version `unstable-45.20261214.2` there have been the following changes. **One package per new version shown.**\n\nImages without a previous version (excluded from comparisons): `bazzite`, `bazzite-deck`, `bazzite-deck-nvidia`, `bazzite-dx`, `bazzite-dx-nvidia`, `bazzite-nvidia`, `bazzite-nvidia-open`.\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.8-ogc4.1 |\n| **Kernel (Nvidia LTS)** | 6.18.67-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[49406b0](https://github.com/ublue-os/bazzite/commit/49406b02a8a3cb18cfae1a939ee90e7a37121390)** | fix: Restore toolbox due to regression in Konsole | Kyle Gospodnetich |\n| **[14d4f0f](https://github.com/ublue-os/bazzite/commit/14d4f0f595ac085e9b789bf15043857a8f2a652c)** | chore(deps): update github/codeql-action digest to 536ab0c | ubot-7274[bot] |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ✨ | generic-logos | | 18.0.0-29 |\n| ✨ | toolbox | | 0.4-1 |\n| 🔄 | ca-certificates | 2026.2.92_v9.0.319-2 | 2026.2.94_v10.0.405-1 |\n| 🔄 | curl | 8.21.0-12 | 8.21.0-13 |\n| 🔄 | davs2-libs | 1.7-2.20220903gitb41cf11 | 1.7^20220903gitb41cf11-7 |\n| 🔄 | dbus | 1.16.4-2 | 1.16.6-1 |\n| 🔄 | evolution-data-server | 3.62.1-1 | 3.62.2-1 |\n| 🔄 | gdm | 5...",
+      "changelog_ko": "이것은 'unstable-45.20261215' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `불안정` 버전 `unstable-45.20261214.2`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n이전 버전이 없는 이미지(비교에서 제외): `bazzite`, `bazzite-deck`, `bazzite-deck-nvidia`, `bazzite-dx`, `bazzite-dx-nvidia`, `bazzite-nvidia`, `bazzite-nvidia-open`.\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.8-ogc4.1 |\n| **커널(Nvidia LTS)** | 6.18.67-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 해당 없음 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)** | 0.1.2-3 |\n| **엔비디아 오픈** | 620.85.02-1 |\n| **엔비디아 LTS** | 580.196.11-1 |\n\n### 커밋\n| 해시 | 주제 | 작성자 |\n| --- | --- | --- |\n| **[49406b0](https://github.com/ublue-os/bazzite/commit/49406b02a8a3cb18cfae1a939ee90e7a37121390)** | 수정: Konsole의 회귀로 인한 도구 상자 복원 | 카일 고스포드네티치 |\n| **[14d4f0f](https://github.com/ublue-os/bazzite/commit/14d4f0f595ac085e9b789bf15043857a8f2a652c)** | 잡일(deps): github/codeql-action 다이제스트를 536ab0c로 업데이트 | ubot-7274[봇] |\n\n### 모든 이미지\n| | 이름 | 이전 | 신규 |\n| --- | --- | --- | --- |\n| ✨ | 일반 로고 | | 18.0.0-29 |\n| ✨ | 도구 상자 | | 0.4-1 |\n| 🔄 | CA 인증서 | 2026.2.92_v9.0.319-2 | 2026.2.94_v10.0.405-1 |\n| 🔄 | 컬...",
       "is_prerelease": true,
       "tags": [
         "Beta",
+        "Fix",
         "New Feature"
       ],
       "history": [
+        {
+          "version": "testing-45.20261211",
+          "published_at": "2026-12-11T00:37:15+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261211",
+          "title": "testing-45.20261211: Testing (F45.20261211, #ea3e99b)",
+          "changelog": "This is an automatically generated changelog for release `testing-45.20261211`.\n\nFrom previous `testing` version `testing-45.20261210` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.8-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.84.0-4 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[ea3e99b](https://github.com/ublue-os/bazzite/commit/ea3e99b46f76539e5b7a90ecd49ce8531a4af7dd)** | chore(yafti): add Polish translation for Amethyst Mod Manager (#6574) | Kamil Maciąg |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase testing\n# For this specific image:\nbazzite-rollback-helper rebase testing-45.20261211\n```",
+          "changelog_ko": "이는 'testing-45.20261211' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `testing` 버전 `testing-45.20261210`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.8-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.1-2 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261002git.08e65a6-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.84.0-4 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-1 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-1 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)**...",
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "New Feature"
+          ]
+        },
         {
           "version": "unstable-45.20261210",
           "published_at": "2026-12-10T23:10:04+00:00",
@@ -1329,7 +1394,7 @@
           "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261209.1",
           "title": "unstable-45.20261209.1: Unstable (F45.20261209, #0d6a140)",
           "changelog": "This is an automatically generated changelog for release `unstable-45.20261209.1`.\n\nFrom previous `unstable` version `unstable-45.20261209` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc5.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[0d6a140](https://github.com/ublue-os/bazzite/commit/0d6a140764e0d98fb3cb90c488b853ae5b6d04c2)** | fix: Preinstall gamescope vulkan layer flaptak Fixes #6519 | Kyle Gospodnetich |\n| **[0a83129](https://github.com/ublue-os/bazzite/commit/0a83129023538b0680319911e5e6b988d7a0c033)** | chore: Update flatpaks in ISO | Kyle Gospodnetich |\n| **[143dc5c](https://github.com/ublue-os/bazzite/commit/143dc5cc6815d09e4609419508239bb4e8d9d528)** | fix(jupiter-hw-support): don't automount disks managed by /etc/fstab (#6505) | kjames2001 |\n| **[3c1e766](https://github.com/ublue-os/bazzite/commit/3c1e76679261d2b51ef920c83496aeceedb5f51d)** | fix(plymouth): wait for user session before shutdown splash (#6511) (#6528) | Quinn! |\n| **[6caa660](https://github.com/ublue-os/bazzite/commit/6caa660b0a09139975abf5bcba4ec90afab80275)** | chore(deps): update system_files/desktop/silverblue/usr/share/gnome-shell/extensions/logomenu@aryan_k digest to 0d1765c | ubot-7274[...",
-          "changelog_ko": "이것은 'unstable-45.20261209.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 '불안정' 버전 'unstable-45.20261209'에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.6-ogc5.1 |\n| **커널(Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.1-2 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261002git.08e65a6-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 해당 없음 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-1 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)**...",
+          "changelog_ko": null,
           "build": null,
           "is_prerelease": true,
           "tags": [
@@ -1442,8 +1507,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1630,8 +1695,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
-        "last_success_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
+        "last_success_at": "2026-12-15T16:18:01.132841+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1674,7 +1739,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1716,7 +1781,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1758,7 +1823,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1798,7 +1863,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1839,7 +1904,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-14T10:19:00.207148+00:00",
+        "last_checked_at": "2026-12-15T16:18:01.132841+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
