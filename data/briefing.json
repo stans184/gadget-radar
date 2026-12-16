@@ -1,59 +1,52 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-15T16:18:01.132841+00:00",
+  "updated_at": "2026-12-16T09:59:45.195591+00:00",
   "counts": {
     "owned_devices": 5,
     "watched_devices": 6,
-    "security_updates": 1,
-    "top_stories": 10,
+    "security_updates": 4,
+    "top_stories": 12,
     "unconfirmed_rumors": 10,
-    "user_issues": 7,
-    "health_warnings": 7
+    "user_issues": 2,
+    "health_warnings": 5
   },
   "top_story_ids": [
-    "13e0f5055a1d",
-    "c94cdf6d0219",
-    "adda68c8b68d",
-    "4eff9dfcfc9f",
-    "817c6c85c665",
-    "3c8200249fea",
-    "983b15f46bf5",
-    "c0d34ae798f3",
-    "297f22e370df",
-    "45765d6c963d"
+    "5f5557ac2547",
+    "b46e0908ea37",
+    "0f3a6f749fbd",
+    "dbba1d8ee513",
+    "60cf4588e909",
+    "166aded54274",
+    "941c8d62c4da",
+    "1f16c6bf0d26",
+    "da31b0fca8b2",
+    "d61874cec5e1",
+    "66be06192557",
+    "62d759537670"
   ],
   "security_article_ids": [
-    "be67aa7334c1"
+    "66be06192557",
+    "62d759537670",
+    "8742946574b0",
+    "ef8ee203cfed"
   ],
   "rumor_article_ids": [
-    "983b15f46bf5",
-    "c0d34ae798f3",
-    "a6a578fcee83",
-    "619cbabdc46e",
-    "2b1ad4d9b832",
-    "5aaa54a42959",
-    "501147d8d42f",
-    "0cf6caa31424",
-    "6cee2a287757",
-    "1488307f1b6f"
+    "e1262639f4d6",
+    "12ffd56a714b",
+    "7e162d052d88",
+    "5e8ecc689008",
+    "655d279598f9",
+    "ed9b3ac46771",
+    "ba64b563f950",
+    "3116c09a38c9",
+    "7ab7651292a0",
+    "f6577f89b36d"
   ],
   "user_issue_ids": [
-    "iss-ef68b39ab4",
-    "iss-3f793684de",
-    "iss-9b817cde09",
-    "iss-b9dded3de5",
-    "iss-fc353ea264",
-    "iss-bc7ad8efa4",
-    "iss-c0c6811c8e"
+    "iss-655d062f63",
+    "iss-2e0d65b02c"
   ],
   "warnings": [
-    {
-      "id": "iphone-16-pro-beta",
-      "name": "iPhone 16 Pro (Beta)",
-      "category": "firmware_beta",
-      "status": "stale",
-      "error_message": null
-    },
     {
       "id": "galaxy-s26-ultra-beta",
       "name": "Galaxy S26 Ultra (Beta)",
@@ -67,13 +60,6 @@
       "category": "firmware_beta",
       "status": "unavailable",
       "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
-    },
-    {
-      "id": "macbook-pro-m1-beta",
-      "name": "M1 MacBook Pro (Beta)",
-      "category": "firmware_beta",
-      "status": "stale",
-      "error_message": null
     },
     {
       "id": "sammobile",
