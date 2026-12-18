@@ -1,17 +1,138 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-17T02:54:26.922422+00:00",
-  "total_issues": 67,
+  "updated_at": "2026-12-18T01:50:39.244069+00:00",
+  "total_issues": 76,
   "issues": [
     {
-      "id": "iss-4e7fd59fa4",
-      "title": "Apple Fixes Over 200 Security Vulnerabilities on Older Macs",
-      "title_ko": null,
-      "summary": "Apple this week released\nmacOS Tahoe\n26.7.4 and macOS Sequoia 15.8.4, containing fixes for more than 200 security vulnerabilities.\nThe updates arrived on Monday alongside\nmacOS Golden Gate 27.3\n, bringing security fixes to users running older versions of macOS.\nAccording to the Common Vulnerabilities and Exposures (CVE) identifiers listed in Apple's security support documents,\nmacOS Tahoe 26.7.4\naddresses 205 vulnerabilities, while\nmacOS Sequoia 15.8.4\naddresses 211. Of these...",
-      "summary_ko": null,
+      "id": "iss-41681949bc",
+      "title": "First iOS 27.4 and macOS Golden Gate 27.4 Public Betas Now Available",
+      "title_ko": "첫 번째 iOS 27.4 및 macOS Golden Gate 27.4 공개 베타 출시",
+      "summary": "Apple today seeded the first betas of iOS 27.4, iPadOS 27.4,\nmacOS Golden Gate\n27.4, tvOS 27.4, and watchOS 27.4. The new software comes two days after Apple released the betas for developers.\niOS 27.4 is a smaller update with limited new features. It introduces a new Safari Image Search option for uploading files or photos directly from the search interface to Google or another search engine of choice.\nIt adds options for adjusting the pace and expressivity of Irish, South A...",
+      "summary_ko": "Apple은 오늘 iOS 27.4, iPadOS 27.4,\nmacOS 골든 게이트\n27.4, tvOS 27.4, watchOS 27.4. 새로운 소프트웨어는 Apple이 개발자를 위한 베타 버전을 출시한 지 이틀 만에 출시되었습니다.\niOS 27.4는 새로운 기능이 제한된 소규모 업데이트입니다. 검색 인터페이스에서 Google 또는 선택한 다른 검색 엔진으로 직접 파일이나 사진을 업로드할 수 있는 새로운 Safari 이미지 검색 옵션이 도입되었습니다.\n속도를 조정하는 옵션을 추가하고...",
       "product_ids": [
         "macbook-pro-m1"
       ],
+      "topic_ids": [],
+      "event_types": [
+        "firmware_beta",
+        "firmware_stable",
+        "product_announcement",
+        "product_release"
+      ],
+      "article_ids": [
+        "5c640914c7fe",
+        "b53c1475d8e3"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 2,
+      "identified_original_source_count": 2,
+      "independent_source_count": 2,
+      "first_seen_at": "2026-12-17T18:34:17+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "independently_corroborated",
+      "importance_score": 87,
+      "status": "corroborated",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-244af6d0c7",
+      "title": "First macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5 RCs rolling out [U: Public]",
+      "title_ko": "첫 번째 macOS Sequoia 15.8.5 및 macOS Tahoe 26.7.5 RC 출시 [U: 공개]",
+      "summary": "Update, December 17:\nThe public betas are now available as well.\nIn addition to\nmacOS 27.4 beta 1\n, Apple is also rolling out the first Release Candidates for macOS Sequoia 15.8.5 and macOS Tahoe 26.7.5. Here are the details.\nmore…",
+      "summary_ko": "업데이트, 12월 17일:\n이제 공개 베타도 사용할 수 있습니다.\n게다가\nmacOS 27.4 베타 1\n, Apple은 macOS Sequoia 15.8.5 및 macOS Tahoe 26.7.5에 대한 첫 번째 릴리스 후보도 출시합니다. 자세한 내용은 다음과 같습니다.\n더…",
+      "product_ids": [
+        "macbook-pro-m1"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "firmware_beta",
+        "firmware_stable",
+        "product_announcement",
+        "product_release"
+      ],
+      "article_ids": [
+        "baa3a6b53646"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T18:35:20+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 84,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-20151ee6fd",
+      "title": "Professor Layton And The New World Of Steam Update Incoming, Here Are The Patch Notes",
+      "title_ko": "레이튼 교수와 Steam 업데이트의 새로운 세계, 패치 노트는 다음과 같습니다.",
+      "summary": "Adjustments, bug fixes, and more.\nLevel-5 has released a new update for\nProfessor Layton and The New World of Steam\nfor PS5 and Steam, with Switch 1 and 2 expected to arrive at a later date thanks to differences in update schedules.\nIt's not a massive one: some puzzle text and illustrations have been adjusted, while several bugs have been squashed. Finally, some translations have also been adjusted and improved.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "조정, 버그 수정 등.\nLevel-5에서 새로운 업데이트를 출시했습니다.\n레이튼 교수와 스팀의 신세계\nPS5 및 Steam의 경우 업데이트 일정의 차이로 인해 스위치 1과 2가 나중에 출시될 것으로 예상됩니다.\n규모가 큰 것은 아닙니다. 일부 퍼즐 텍스트와 그림이 조정되었으며, 몇 가지 버그가 수정되었습니다. 마지막으로 일부 번역도 조정 및 개선되었습니다.\n읽기\nNintendodol에 관한 전체 기사 ...",
+      "product_ids": [
+        "nintendo-switch-1",
+        "playstation-5"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "product_release",
+        "user_issue"
+      ],
+      "article_ids": [
+        "9c973495d09a"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T18:30:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 81,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-0e8d98497b",
+      "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
+      "title_ko": "OpenAI Skydive의 Android 버전 출시: 0.1초 안에 지침을 이해하고 AI가 메뉴를 보고 가장 저렴한 라면을 찾아줍니다.",
+      "summary": "IT之家 12 月 18 日消息，开发者保罗 · 罗森（Paolo Rosson）昨日（12 月 17 日）在 X 平台发布推文，\n展示了在\n三星 Galaxy Z Fold8\n折叠手机上，成功复刻了 OpenAI 的 Skydive 核心交互功能，实现完全本地化的语音控制体验。\nSkydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。\n在体验方面，根据开发者分享的演示视频，该语音控制安卓智能体会优先读取安卓系统现有的界面结构信息，直接识别并激活控件。只有遇到无法通过这些数据解读的界面后，才会调用 AI 视觉分析。\n在开发方面，该安卓智能体应用借助 Claude Opus 5.5 开发，语音识别由 FluidVoice 在本地完成。\n遇到陌生界面后，应用会调用微软开源的 Sico-GUI-4B 多模态模型。该模型拥有 40 亿参数，采用 MIT 许可证，运行在手机 NPU 上。\n性能方面，IT之家援引博文介绍，附上相关测...",
+      "summary_ko": "IT House는 개발자 Paolo Rosson이 어제(12월 17일) X 플랫폼에 트윗을 올렸다고 12월 18일 보도했습니다.\n에 표시됨\n삼성 갤럭시 Z 폴드8\n폴더블 전화기에서는 OpenAI의 Skydive 핵심 대화형 기능이 성공적으로 복제되어 완전히 현지화된 음성 제어 경험을 달성했습니다.\nSkydive는 OpenAI가 출시한 컴퓨터 제어 AI 에이전트입니다. 지시에 따라 작업을 수행하기 위해 컴퓨터를 대신할 수 있습니다. 관계자에 따르면 기본 모드 속도는 최대 17배, 최고 속도 모드는 26배, 분당 300회 이상의 클릭이 가능하다고 한다.\n경험 측면에서 개발자가 공유한 데모 영상에 따르면 음성으로 제어되는 Android 지능형 몸체는 Android 시스템의 기존 인터페이스 구조 정보를 우선적으로 읽고 컨트롤을 직접 식별하고 활성화합니다. AI 시각적 분석은 이 데이터로 해독할 수 없는 인터페이스를 만난 후에만 호출됩니다.\n개발 측면에서는 Claude Opus 5.5의 도움으로 Android 스마트폰 앱이 개발되었으며, 음성 인식은 FluidVoice를 통해 기본적으로 수행되었습니다.\n익숙하지 않은 인터페이스를 만난 후 애플리케이션은 Microsoft의 오픈 소스 Sico-GUI-4B 다중 모드 모델을 호출합니다. 이 모델에는 40억 개의 매개변수가 있으며 MIT 라이센스에 따라 라이센스가 부여되고 다음에서 실행됩니다.",
+      "product_ids": [
+        "galaxy-z-fold-8"
+      ],
+      "topic_ids": [
+        "on-device-ai"
+      ],
+      "event_types": [
+        "product_release"
+      ],
+      "article_ids": [
+        "157bba5a0a80"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T00:35:17+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 80,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-ba270fd029",
+      "title": "iPhoneでカメラへのアクセスを許可していなくてもカメラの映像を取得されてしまう脆弱性が発見される",
+      "title_ko": null,
+      "summary": "iPhoneではあるアプリから「連絡先」や「写真」など別アプリの情報にアクセスする場合、ユーザーからの許可が必要となります。アプリによるカメラへのアクセスを「許可しない」とした選択した場合でも、アプリがライブカメラ映像を受信することを止めることができない脆弱性「CVE-2026-86990」を、セキュリティエンジニアのordinal0さんが報告しました。\n続きを読む...",
+      "summary_ko": null,
+      "product_ids": [],
       "topic_ids": [
         "smartphone-security"
       ],
@@ -19,116 +140,27 @@
         "security_vulnerability"
       ],
       "article_ids": [
-        "aa81b167c068"
+        "ba0750a57500"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T12:08:35+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "C",
-      "confidence_status": "unconfirmed",
-      "importance_score": 84,
+      "first_seen_at": "2026-12-17T12:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "A",
+      "confidence_status": "evidence_supported",
+      "importance_score": 80,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-c984afbac3",
-      "title": "Review: 8BitDo GC Bluetooth Gamepad For Switch 1 & 2 - A Faithful Recreation With Some Annoying Quirks",
-      "title_ko": "검토: 스위치 1 및 2용 8BitDo GC Bluetooth 게임패드 - 일부 성가신 단점을 갖춘 충실한 레크리에이션",
-      "summary": "Dual functionality.\nAfter Nintendo released its\nofficial wireless GameCube pad\nfor NSO, it seemed only a matter of time until third parties started to launch their own. 8BitDo, known for its work in recreating classic controllers with modern features, has just released the GC Bluetooth Gamepad, and I have to admit that I’ve never seen anything quite like it.\nPriced at $49.99, the GC pad is more affordable than Nintendo’s offering for NSO while\ntechnically\ndelivering more bang...",
-      "summary_ko": "이중 기능.\n닌텐도가 출시된 후\n공식 무선 GameCube 패드\nNSO의 경우 제3자가 자체적으로 제품을 출시하는 것은 시간 문제인 것처럼 보였습니다. 현대적인 기능을 갖춘 클래식 컨트롤러를 재현하는 작업으로 유명한 8BitDo는 최근 GC Bluetooth 게임패드를 출시했는데 이와 비슷한 제품을 본 적이 없다는 점을 인정해야 합니다.\n49.99달러의 가격으로 판매되는 GC 패드는 NSO용 Nintendo 제품보다 저렴합니다.\n테...",
+      "id": "iss-c8c833a1cc",
+      "title": "DualSenseが勢いよく落下！ PS5耐久試験の様子がPS Blogで紹介思わず目を背けたくなる内容も",
+      "title_ko": "DualSense가 기세 좋게 낙하! PS5 내구 시험의 모습이 PS Blog에서 소개 무심코 눈을 돌리고 싶어지는 내용도",
+      "summary": "ソニー・インタラクティブエンタテインメントは、PlayStation Blogにて「PS5の品質はどうつくられる？ 品質・信頼性試験の現場をレポート」を12月17日に公開した。",
+      "summary_ko": "소니 인터랙티브 엔터테인먼트는 PlayStation Blog에서 \"PS5의 품질은 어떻게 만들어질까? 품질·신뢰성 시험의 현장을 리포트\"를 12월 17일에 공개했다.",
       "product_ids": [
-        "nintendo-switch-1"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "product_release",
-        "review"
-      ],
-      "article_ids": [
-        "0b91cd7fe0af"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T18:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 83,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-af8147450b",
-      "title": "任天堂公式の「Nintendo Switch 2 はじめてガイド」が公開！ 内容物一覧から起動方法までわかりやすく解説注意事項なども写真付きで紹介",
-      "title_ko": "닌텐도 공식 「Nintendo Switch 2 처음 가이드」가 공개! 내용물 일람으로부터 기동 방법까지 알기 쉽게 해설 주의 사항등도 사진 첨부로 소개",
-      "summary": "任天堂は、公式ページにて「Nintendo Switch 2 はじめてガイド」を公開した。",
-      "summary_ko": "닌텐도는 공식 페이지에서 'Nintendo Switch 2 처음 가이드'를 공개했다.",
-      "product_ids": [
-        "nintendo-switch-1",
-        "nintendo-switch-2"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "0f3a6f749fbd"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T09:47:35+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 83,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-8f77ea1c15",
-      "title": "Switch2/Switch「ピクミン4」更新データVer.2.0.1配信開始。ジャイロ操作の不具合などを修正",
-      "title_ko": "Switch2/Switch 「피크민 4」갱신 데이터 Ver.2.0.1 전달 개시. 자이로 조작의 버그 등을 수정",
-      "summary": "任天堂は12月17日、Nintendo Switch 2 /Nintendo Switch用リアルタイムストラテジー・アクション「ピクミン4」の更新データVer.2.0.1を配信開始した。",
-      "summary_ko": "닌텐도는 12월 17일 Nintendo Switch 2/Nintendo Switch용 실시간 전략 액션 '피크민 4'의 업데이트 데이터 Ver.2.0.1을 전송 개시했다.",
-      "product_ids": [
-        "nintendo-switch-1",
-        "nintendo-switch-2"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "user_issue"
-      ],
-      "article_ids": [
-        "5028333ac505"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:30:38+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 82,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-1f52c912b2",
-      "title": "「スト6」ドライブインパクトがジャスパ反撃なしに！ アルジュンの白ダメ下方修正などバトル調整リスト公開",
-      "title_ko": "「스트 6」드라이브 임팩트가 재스퍼 반격없이! 아르준의 하얀 안쪽 하향 수정 등 배틀 조정 리스트 공개",
-      "summary": "カプコンは、プレイステーション 5/プレイステーション 4/Xbox Series X|S/Nintendo Switch 2/PC用対戦格闘ゲーム「ストリートファイター6」における、バトルバランス調整のアップデートリストを公開した。詳細については追って記載する。",
-      "summary_ko": "캡콤은 플레이 스테이션 5/플레이 스테이션 4/Xbox Series X|S/Nintendo Switch 2/PC용 대전 격투 게임 '스트리트 파이터 6'에서 배틀 밸런스 조정 업데이트 리스트를 공개했다. 자세한 내용은 추후 기재한다.",
-      "product_ids": [
-        "nintendo-switch-1",
-        "nintendo-switch-2",
         "playstation-5"
       ],
       "topic_ids": [],
@@ -136,191 +168,72 @@
         "product_announcement"
       ],
       "article_ids": [
-        "6eb6dabd6440"
+        "59081373f449"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:41:57+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T01:32:21+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
-      "importance_score": 81,
+      "importance_score": 79,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-a5e7085377",
-      "title": "Mega Man: Dual Override Sees The Return Of Eight Robot Masters",
-      "title_ko": "메가맨: 듀얼 오버라이드(Mega Man: Dual Override), 8명의 로봇 마스터의 귀환",
-      "summary": "Can you predict the remaining six?\nAlongside the\nnew\nRobot Masters in\nMega Man: Dual Override\n, eight Robot Masters from past entries in the series will also be making their return.\nRead the\nfull article on nintendolife.com",
-      "summary_ko": "나머지 6개를 예측할 수 있나요?\n옆에\n새로운\n로봇 마스터\n메가맨: 듀얼 오버라이드\n, 시리즈의 이전 항목에 포함된 8명의 로봇 마스터도 돌아올 예정입니다.\n읽기\nnintendolife.com의 전체 기사",
+      "id": "iss-bc7149dd1b",
+      "title": "ReVamp Lets You Rule As Dracula On Switch 2, Full Physical Release Confirmed",
+      "title_ko": null,
+      "summary": "A reverse Castlevania?\nIf you haven't heard of\nReVamp\nyet, listen up, because it looks\nawesome\n.\nLaunching on both Switch 1 and 2 in\nSpring 2027\n, it's a kind of reverse\nCastlevania\nin which you take on the role of Dracula with tower-defense gameplay. You must shape your castle to your needs, expanding it room by room and strengthening your forces with gauntlets and monsters, crushing any and all invading forces.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": null,
       "product_ids": [
-        "nintendo-switch-1"
+        "nintendo-switch-1",
+        "nintendo-switch-2"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "product_release"
+      ],
+      "article_ids": [
+        "fa03f59cb9b6"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T11:15:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 79,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-9c471fd6e1",
+      "title": "Caves Of Qud Gets A Surprise Free Upgrade For Switch 2",
+      "title_ko": "Caves Of Qud는 스위치 2를 위한 깜짝 무료 업그레이드를 제공합니다.",
+      "summary": "Improved performance and mouse mode added.\nKitfox Games has announced that a free update for\nCaves of Qud\nhas been released for those in the Americas region, fully optimising the game for Switch 2. The same update will be released in Europe \"early next year\", so hopefully just a few weeks from now.\nYou can expect improved performance from the update, plus the addition of mouse mode – it's definitely a game that needs it, that's for sure. Kitfox has also noted that this will b...",
+      "summary_ko": "성능이 향상되고 마우스 모드가 추가되었습니다.\nKitfox Games는 무료 업데이트를 발표했습니다.\n쿠드의 동굴\n미주 지역을 위해 출시되어 Switch 2용 게임을 완전히 최적화했습니다. 동일한 업데이트가 유럽에서도 \"내년 초\"에 출시될 예정이므로 지금부터 몇 주만 지나면 좋겠습니다.\n업데이트를 통해 향상된 성능과 마우스 모드 추가를 기대할 수 있습니다. 확실히 필요한 게임입니다. 킷폭스 ㅎ...",
+      "product_ids": [
+        "nintendo-switch-2"
       ],
       "topic_ids": [],
       "event_types": [
         "product_announcement",
-        "product_release",
-        "technology_trend"
-      ],
-      "article_ids": [
-        "643d7c6ebe42",
-        "e13a9750a59e",
-        "b009b720087f"
-      ],
-      "article_count": 3,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T22:30:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 81,
-      "status": "monitoring",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-c8c5307413",
-      "title": "「ロックマン: デュアル オーバーライド」が2027年4月23日に発売決定！12月17日よりダウンロード版のプレオーダー受付開始",
-      "title_ko": "「록맨: 듀얼 오버라이드」가 2027년 4월 23일에 발매 결정! 12월 17일부터 다운로드판의 프리오더 접수 개시",
-      "summary": "カプコンは、プレイステーション 5/プレイステーション 4/Xbox Series X|S/Xbox One/Nintendo Switch 2/Nintendo Switch/PC用アクション「ロックマン: デュアル オーバーライド」を2027年4月23日に発売する。価格は5,490円から。",
-      "summary_ko": "캡콤은 플레이 스테이션 5/플레이 스테이션 4/Xbox Series X|S/Xbox One/Nintendo Switch 2/Nintendo Switch/PC용 액션 '록맨: 듀얼 오버라이드'를 2027년 4월 23일에 발매한다. 가격은 5,490엔부터.",
-      "product_ids": [
-        "nintendo-switch-1",
-        "nintendo-switch-2",
-        "playstation-5"
-      ],
-      "topic_ids": [],
-      "event_types": [
         "product_release"
       ],
       "article_ids": [
-        "f7f0234e8401"
+        "1f9dd7aaaa58"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:14:30+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 80,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-25df1376b1",
-      "title": "「バトルフォーミュラ」などを収録。サンソフト、「レトロゲームセレクション3」を2027年3月25日に発売「超惑星戦記メタファイト」「ラフワールド」の計3作品",
-      "title_ko": "「배틀 포뮬러」등을 수록. 썬소프트, 「레트로 게임 셀렉션 3」을 2027년 3월 25일에 발매 「초행성 전기 메타파이트」 「러프 월드」의 총 3작품",
-      "summary": "サン電子は、同社のゲームブランド「SUNSOFT（サンソフト）」よりプレイステーション 5/Nintendo Switch/Steam用「SUNSOFT is Back! レトロゲームセレクション3」を2027年3月25日に発売する。価格はパッケージ版が5,478円、ダウンロード版が4,378円。Steam版は2,970円。また、パッケージ版のゲームソフトに、各種アイテムが付属する限定版「コレクターズBOX」も同時発売となる。価格は10,890円。",
-      "summary_ko": "선전자는 동사의 게임 브랜드 'SUNSOFT(산소프트)'에서 플레이스테이션 5/Nintendo Switch/Steam용 'SUNSOFT is Back! 레트로 게임 셀렉션 3'을 2027년 3월 25일에 발매한다. 가격은 패키지판이 5,478엔, 다운로드판이 4,378엔. Steam판은 2,970엔. 또, 패키지판의 게임 소프트에, 각종 아이템이 부속되는 한정판 「컬렉터즈 BOX」도 동시 발매가 된다. 가격은 10,890엔.",
-      "product_ids": [
-        "nintendo-switch-1",
-        "playstation-5"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "product_release"
-      ],
-      "article_ids": [
-        "fe85fea59c7e"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 80,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-8f23040e5b",
-      "title": "かくれんぼゲーム「めっちゃカメレオン」Switch2パッケージ版が本日12月17日に発売購入特典として「めっちゃカメレオンアクリルフィギュア」が付属",
-      "title_ko": "카렌노 게임 「엄청 카멜레온」Switch2 패키지판이 오늘 12월 17일에 발매 구입 특전으로서 「엄청 카멜레온 아크릴 피규어」가 부속",
-      "summary": "LEMORIONは、Nintendo Switch 2用かくれんぼゲーム「めっちゃカメレオン」のパッケージ版を12月17日に発売する。価格は3,300円。",
-      "summary_ko": "LEMORION은 Nintendo Switch 2용 카렌보 게임 「엄청 카멜레온」의 패키지판을 12월 17일에 발매한다. 가격은 3,300엔.",
-      "product_ids": [
-        "nintendo-switch-1",
-        "nintendo-switch-2"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "product_release"
-      ],
-      "article_ids": [
-        "b640dc73f0f2"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T15:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 79,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-05a0661d84",
-      "title": "Arcade Archives Adds A Namco Classic With Ridge Racer 2",
-      "title_ko": "Arcade Archives, Ridge Racer 2로 Namco 클래식 추가",
-      "summary": "Vroom!\nHamster's Arcade Archives has added another title to its growing line-up, and this one's a doozy. Available from 17th December 2026,\nRidge Racer 2\nwill be playable on both Switch 1 and 2.\nOriginally released in June 1994, Ridge Racer 2 was basically more of the same after the first entry, adding in a few quality-of-life enhancements to make for a better experience. You'll be able to play solo on Switch 1, but if you opt for the Arcade Archives 2 version on Switch 2, yo...",
-      "summary_ko": "부릉!\nHamster's Arcade Archives가 점점 늘어나는 라인업에 또 다른 타이틀을 추가했는데, 이건 정말 대단합니다. 2026년 12월 17일부터 Ridge Racer 2는 스위치 1과 2 모두에서 플레이할 수 있습니다.\n1994년 6월에 처음 출시되었으며,\n리지 레이서 2\n기본적으로 첫 번째 항목 이후에는 거의 동일했으며 더 나은 경험을 위해 몇 가지 삶의 질 향상을 추가했습니다. 스위치 1에서는 솔로 플레이가 가능하지만 Arcade Arch를 선택하면...",
-      "product_ids": [
-        "nintendo-switch-1",
-        "nintendo-switch-2"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "product_release"
-      ],
-      "article_ids": [
-        "166aded54274"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T09:45:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 79,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-f55813e105",
-      "title": "RollerCoaster Tycoon 3: Complete Edition Gets Surprise Switch 2 Upgrade",
-      "title_ko": "RollerCoaster Tycoon 3: Complete Edition, 서프라이즈 스위치 2 업그레이드 제공",
-      "summary": "Mouse Mode and 4K.\nSurprise! Atari has dropped a Switch 2 upgrade for\nRollerCoaster Tycoon 3: Complete Edition\n.\nThe popular theme park builder and sim, brought to Switch in 2020 by Frontier Developments, now supports 4K visuals and Mouse Mode on the newest console.\nRead the\nfull article on nintendolife.com",
-      "summary_ko": "마우스 모드 및 4K.\n놀라다! Atari는 스위치 2 업그레이드를 중단했습니다.\nRollerCoaster Tycoon 3: 컴플리트 에디션\n.\nFrontier Developments가 2020년에 Switch로 출시한 인기 테마파크 빌더 및 시뮬레이션이 이제 최신 콘솔에서 4K 비주얼과 마우스 모드를 지원합니다.\n읽기\nnintendolife.com의 전체 기사",
-      "product_ids": [
-        "nintendo-switch-2"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "product_release"
-      ],
-      "article_ids": [
-        "59823461661e"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T17:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T17:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 77,
@@ -328,27 +241,59 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-8134b6f2a4",
-      "title": "Guardians Of The Galaxy Update Improves Switch 2 Performance, Here Are The Patch Notes",
+      "id": "iss-766439d5df",
+      "title": "Samsung firmware updates, December 17, 2026: Galaxy S23, Galaxy A17 5G, and more",
+      "title_ko": "삼성 펌웨어 업데이트, 2026년 12월 17일: Galaxy S23, Galaxy A17 5G 등",
+      "summary": "The last 24 hours brought 117 firmware rollouts from Samsung, covering 24 firmware versions for 18 devices in about 22 countries and regions. Every device on the list below is a Galaxy A phone except the Galaxy S23, Galaxy S23 FE, and Galaxy S23 Ultra, all KDDI models in Japan. The biggest series on the […]",
+      "summary_ko": "지난 24시간 동안 삼성은 약 22개 국가 및 지역의 18개 장치에 대한 24개 펌웨어 버전을 포함하여 117개의 펌웨어를 출시했습니다. 아래 목록에 있는 모든 장치는 일본의 모든 KDDI 모델인 Galaxy S23, Galaxy S23 FE 및 Galaxy S23 Ultra를 제외한 Galaxy A 휴대폰입니다. 가장 큰 시리즈 [...]",
+      "product_ids": [],
+      "topic_ids": [
+        "smartphone-security"
+      ],
+      "event_types": [
+        "firmware_stable",
+        "product_release",
+        "security_patch",
+        "security_vulnerability"
+      ],
+      "article_ids": [
+        "605fece5f964",
+        "3c713448c2e8"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T15:28:15+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 77,
+      "status": "monitoring",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-1998d23055",
+      "title": "The Next New Entry In The Trails Series Launches On Switch 2 In 2027",
       "title_ko": null,
-      "summary": "Encore!\nEidos Montreal has released a fresh update for\nMarvel's Guardians of the Galaxy: Encore Edition\n, and it's all about improving the Switch 2 performance.\nAs shared on the game's\nsocial media\naccounts yesterday, the Encore Edition has been bumped up to ver. 1.3. The good news is that the word \"Improved\" crops up quite regularly in the (admittedly rather brief) patch notes, with the dev announcing that it has worked on the Switch 2 frame rate, load times, mirrors and mor...",
+      "summary": "Worldwide release unconfirmed yet.\nFalcom's annual shareholder meeting brought about a bounty of announcements for Trails fans, with the headliner being the reveal of the 14th game in the series.\nThe Legend of Heroes: Trails Beyond the Horizon II\nwill come to Switch 2 in Japan in 2027 (thanks,\nGematsu\n) and will be the conclusion of the Calvard arc.\nRead the\nfull article on nintendolife.com",
       "summary_ko": null,
       "product_ids": [
         "nintendo-switch-2"
       ],
       "topic_ids": [],
       "event_types": [
-        "product_announcement"
+        "product_release"
       ],
       "article_ids": [
-        "85edf0424dd4"
+        "db05c7ba94cd"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T10:45:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T12:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 77,
@@ -356,28 +301,59 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-aa12fdf2ed",
-      "title": "Pikmin 4 Has Been Updated To Version 2.0.1, Here Are The Full Patch Notes",
-      "title_ko": "Pikmin 4가 버전 2.0.1로 업데이트되었습니다. 전체 패치 노트는 다음과 같습니다.",
-      "summary": "Includes some handy fixes.\nFollowing the release of the Switch 2 Edition of\nPikmin 4\nlast month, Nintendo has now released a new game update for the title.\nThis bumps it up to\nVersion 2.0.1\n. While it's not a big update, it does include a handful of fixes. This includes resolving one issue on Switch 2 when travelling to areas on the surface. The Switch version of the game has also received some small updates.\nRead the\nfull article on nintendolife.com",
-      "summary_ko": "몇 가지 편리한 수정 사항이 포함되어 있습니다.\n스위치 2 에디션 출시 이후\n피크민 4\n지난달 Nintendo는 타이틀에 대한 새로운 게임 업데이트를 출시했습니다.\n이것은 그것을 부딪친다\n버전 2.0.1\n. 대규모 업데이트는 아니지만 몇 가지 수정 사항이 포함되어 있습니다. 여기에는 표면의 영역으로 이동할 때 스위치 2에서 발생하는 한 가지 문제를 해결하는 것이 포함됩니다. 게임의 스위치 버전에도 몇 가지 작은 업데이트가 이루어졌습니다.\n읽기\nNintendolife에 대한 전체 기사...",
+      "id": "iss-3375dda5b7",
+      "title": "终结刘海设计：苹果 iPhone 18e 机模曝光，配灵动岛、相机控制按钮",
+      "title_ko": "엔딩 앞머리 디자인 : 애플 아이폰 18e 모델 노출, 스마트 아일랜드 및 카메라 제어 버튼 탑재",
+      "summary": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组渲染图，\n展示了苹果 iPhone 18e 和 iPhone 18 两款手机机模。\n消息源透露相比较前代 iPhone 17e（6.1 英寸），苹果 iPhone 18e 屏幕尺寸扩大到 6.3 英寸，并以灵动岛取代刘海设计，以及配有相机控制按钮。IT之家附上相关图片如下：\n这意味着苹果将会终结刘海设计，全系 iPhone 迈入灵动岛设计，这是苹果围绕前置摄像头区域推出的交互设计，可显示音乐播放、计时器、充电状态、来电提醒等信息，并支持多种实时活动。\n消息源还透露 iPhone 18 和 iPhone 18e 两款手机的差别，两款机型共用机身、显示屏、后盖玻璃、逻辑板、A20 芯片、电池和 Face ID 系统，但 iPhone 18 多出一颗摄像头，并调整了麦克风和闪光灯的位置。",
+      "summary_ko": "12월 18일 IT House News에서 @VadimYuryev 소스가 오늘(12월 18일) X 플랫폼에 트윗을 올리고 렌더링 세트를 공유했습니다.\nApple iPhone 18e와 iPhone 18의 두 가지 휴대폰 모델을 전시했습니다.\n소식통에 따르면 애플 아이폰18e는 전세대 아이폰17e(6.1인치)보다 화면 크기가 6.3인치로 확대됐고, 노치 디자인은 스마트 아일랜드로 바뀌고 카메라 제어 버튼도 탑재됐다. IT Home에서는 다음과 같이 관련 사진을 첨부합니다.\n이는 애플이 노치 디자인을 종료하고, 모든 아이폰 시리즈가 스마트 아일랜드 디자인에 돌입한다는 의미다. 이는 Apple이 전면 카메라 영역에 출시한 대화형 디자인으로, 음악 재생, 타이머, 충전 상태, 전화 수신 알림 및 기타 정보를 표시할 수 있으며 다양한 실시간 활동을 지원합니다.\n소식통은 아이폰 18과 아이폰 18e의 차이점도 공개했다. 두 모델은 본체, 디스플레이, 후면 커버 유리, 로직 보드, A20 칩, 배터리, 페이스ID 시스템을 공유하지만, 아이폰18은 추가 카메라를 탑재하고 마이크와 플래시의 위치를 ​​조정했다.",
       "product_ids": [
-        "nintendo-switch-2"
+        "iphone-18-pro"
       ],
-      "topic_ids": [],
+      "topic_ids": [
+        "apple-silicon"
+      ],
       "event_types": [
-        "product_release",
-        "user_issue"
+        "leak",
+        "product_announcement",
+        "product_release"
       ],
       "article_ids": [
-        "c995cf77ddd3"
+        "21c4fc261561"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:15:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T01:27:54+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "C",
+      "confidence_status": "unconfirmed",
+      "importance_score": 76,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-ce70031a68",
+      "title": "無料でOpenAIのSkydiveと同じことがmacOS・Windows・Linuxでできるオープンソースツール「Opensky」、ChatGPTやGemini Liveを使って音声やテキストでデスクトップPCを操作しOllamaやWhisperを使えばオフラインでも動作",
+      "title_ko": "무료로 OpenAI의 Skydive와 같은 것이 macOS · Windows · Linux에서 할 수있는 오픈 소스 도구 \"Opensky\", ChatGPT 및 Gemini Live를 사용하여 음성이나 텍스트로 데스크탑 PC를 조작하고 Olama와 Whisper를 사용하면 오프라인에서도 동작",
+      "summary": "OpenskyはmacOS・Windows・Linuxで動作する無料のオープンソースAIデスクトップエージェントです。音声またはテキストで指示を与えることで「アプリケーションの起動」「ボタンの指定」「クリック」「スクロール」「ウィンドウをまたいだ文字入力」といったデスクトップ操作を実行できます。\n続きを読む...",
+      "summary_ko": "Opensky는 macOS, Windows, Linux에서 실행되는 무료 오픈 소스 AI 데스크톱 에이전트입니다. 음성이나 텍스트로 지시를 주는 것으로 「어플리케이션의 기동」 「버튼의 지정」 「클릭」 「스크롤」 「창을 넘은 문자 입력」이라고 하는 데스크탑 조작을 실행할 수 있습니다.\n더 읽기 ...",
+      "product_ids": [
+        "macbook-pro-m1"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "technology_trend"
+      ],
+      "article_ids": [
+        "e2a164b8e613"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T22:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 76,
@@ -385,69 +361,101 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-4c2218fdc9",
-      "title": "【期間限定最大77％オフ】動画の高画質化や背景透過に役立つDigiartyのAIツールを格安ゲット＆ハズレなしスロットを毎日回せるクリスマスキャンペーン開催中【Nintendo Switch 2当選チャンス有り】",
-      "title_ko": "【기간 한정 최대 77% 할인】동영상의 고화질화나 배경 투과에 도움이 되는 Digiarty의 AI 툴을 저렴한 겟트&하즐레 없음 슬롯을 매일 돌릴 수 있는 크리스마스 캠페인 개최중 【Nintendo Switch 2 당선 찬스 있음】",
-      "summary": "高機能で動画・画像編集などのクリエイティブ作業に役立つ多機能AIツールが格安でゲットできる上に、ハズレなしで「Nintendo Switch 2」がもらえるチャンス付きのスロットを毎日回せる「Digiarty×Gigazine クリスマスキャンペーン」が、2026年12月28日(月)までの期間限定で開催されています。動画や画像を高画質化する「Aiarty Video Enhancer」「Aiarty Image Enhancer」、簡単に背景透過画像を作成できる「Aiarty Image Matting」、動画のダウンロードや編集ができる「VideoProc Converter AI」などのAIツールを最大77％オフで購入できるほか、買い切りソフトを購入すると別ソフトの年間無料ライセンスが付いてくるなど、お得感満点の見逃せないキャンペーンとなっています。\n続きを読む...",
-      "summary_ko": "고기능으로 동영상·이미지 편집 등의 크리에이티브 작업에 도움이 되는 다기능 AI 툴이 저렴하고 겟트할 수 있는 데다, 헛소리 없이 「Nintendo Switch 2」를 받을 수 있는 찬스 첨부의 슬롯을 매일 돌릴 수 있는 「Digiarty×Gigazine 크리스마스 캠페인」이, 2026년 12월 28일(월)까지 동영상이나 화상을 고화질화하는 「Aiarty Video Enhancer」 「Aiarty Image Enhancer」, 간단하게 배경 투과 화상을 작성할 수 있는 「Aiarty Image Matting」, 동영상의 다운로드나 편집을 할 수 있는 AI」등의 AI 툴을 최대 77%오프로 구입할 수 있는 것 외에, 매수 소프트를 구입하면 다른 소프트의 연간 무료 라이센스가 붙어 오는 등, 유익감 만점의 놓칠 수 없는 캠페인이 되고 있습니다.\n더 읽기 ...",
+      "id": "iss-569298a627",
+      "title": "Samsung updates Galaxy Tab S10, Tab S11 with December 2026 security patch",
+      "title_ko": "삼성, 갤럭시 탭 S10, 탭 S11에 2026년 12월 보안 패치 업데이트",
+      "summary": "Samsung has released new software updates for the Galaxy Tab S10 and Galaxy Tab S11 lineups in its home country, South Korea. The updates bring the December 2026 security patch, which fixes 49 security vulnerabilities found in previous software versions, making the tablets more secure. The update for the Galaxy Tab S10+ carries firmware version […]",
+      "summary_ko": "삼성전자가 갤럭시 탭 S10과 갤럭시 탭 S11 라인업에 대한 새로운 소프트웨어 업데이트를 자국인 한국에서 출시했습니다. 이 업데이트는 이전 소프트웨어 버전에서 발견된 49개의 보안 취약점을 수정하여 태블릿을 더욱 안전하게 만드는 2026년 12월 보안 패치를 제공합니다. 갤럭시 탭 S10+ 업데이트에는 펌웨어 버전이 포함되어 있습니다 [...]",
+      "product_ids": [],
+      "topic_ids": [
+        "smartphone-security"
+      ],
+      "event_types": [
+        "product_release",
+        "security_patch",
+        "security_vulnerability",
+        "user_issue"
+      ],
+      "article_ids": [
+        "d501d558ec14",
+        "a09aeca8a261"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T13:39:43+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 75,
+      "status": "monitoring",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-104e8cf414",
+      "title": "Galaxy A57, A56, A54 get December 2026 security update",
+      "title_ko": null,
+      "summary": "The Galaxy A57, Galaxy A56, and Galaxy A54 units in Samsung’s home country, South Korea, are receiving new software updates. The updates carry firmware versions A576SKSS5BZL1, A566SKSSCDZL1, and A546SKSSMGZL1, respectively. The updates bring the December 2026 security patch, which fixes 49 security vulnerabilities found in previous software versions, making the three smartphones more secure. Interestingly, […]",
+      "summary_ko": null,
+      "product_ids": [],
+      "topic_ids": [
+        "smartphone-security"
+      ],
+      "event_types": [
+        "security_patch",
+        "security_vulnerability"
+      ],
+      "article_ids": [
+        "ba1f042e266b"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T09:18:03+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 75,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-1b803807dd",
+      "title": "I’ve tested many Switch 2 controllers, and these are the best",
+      "title_ko": "나는 많은 Switch 2 컨트롤러를 테스트했는데 이것이 최고입니다.",
+      "summary": "If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only wireless controller with a 3.5mm headphone jack for private listening, not to mention great-feeling […]",
+      "summary_ko": "Nintendo Switch 2용 추가 컨트롤러를 구입하기로 선택하면 많은 비용을 지출하고 그 대가로 많은 것을 얻을 수 있습니다. 예를 들어, Nintendo의 89달러짜리 Switch 2 Pro 컨트롤러를 구입하면 개인 청취를 위한 3.5mm 헤드폰 잭이 있는 콘솔의 유일한 무선 컨트롤러를 얻을 수 있을 뿐만 아니라 좋은 느낌은 말할 것도 없습니다. [...]",
       "product_ids": [
         "nintendo-switch-1",
         "nintendo-switch-2"
       ],
       "topic_ids": [],
       "event_types": [
-        "technology_trend"
+        "review"
       ],
       "article_ids": [
-        "e75e0e56a9fd"
+        "017a755f6e72"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T00:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T21:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
-      "importance_score": 76,
+      "importance_score": 74,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-bf4cd10af8",
-      "title": "9to5Mac Daily: December 16, 2026 – iOS 27.4 beta 1 changes, more",
-      "title_ko": "9to5Mac Daily: 2026년 12월 16일 – iOS 27.4 베타 1 변경 사항 등",
-      "summary": "Listen to a recap of the top stories of the day from\n9to5Mac\n. 9to5Mac Daily is available\non iTunes and Apple’s Podcasts app\n,\nStitcher\n,\nTuneIn\n,\nGoogle Play\n, or through our\ndedicated RSS feed\nfor Overcast and other podcast players.\nSponsored by Lexar\n:\nMeet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone cr...",
-      "summary_ko": "오늘의 주요 뉴스 요약을 들어보세요.\n나인투파이브맥\n. 9to5Mac 데일리 이용 가능\niTunes 및 Apple의 Podcast 앱에서\n,\n스티처\n,\n튠인\n,\n구글 플레이\n또는 당사를 통해\n전용 RSS 피드\nOvercast 및 기타 팟캐스트 플레이어용.\n렉사 후원\n:\n세련된 MagSafe 호환 디자인, 엄청나게 빠른 전송 속도, 120fps의 Apple ProRes 4K 지원을 갖춘 세계에서 가장 얇은 휴대용 SSD인 Lexar Muse를 만나보세요.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "firmware_beta",
-        "firmware_stable",
-        "technology_trend"
-      ],
-      "article_ids": [
-        "86af010f66af",
-        "ee9c90c8e633"
-      ],
-      "article_count": 2,
-      "unique_publisher_count": 2,
-      "identified_original_source_count": 2,
-      "independent_source_count": 2,
-      "first_seen_at": "2026-12-16T09:48:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "independently_corroborated",
-      "importance_score": 75,
-      "status": "corroborated",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-17431d7234",
-      "title": "最大70%オフ！ Switchタイトルを対象とした「qureateオータムセール」開催中最新作「東京ワルキューレ」などがラインナップ",
-      "title_ko": "최대 70% 할인! Switch 타이틀을 대상으로 한 「qureate 오텀 세일」개최 중 최신작 「도쿄 월큐레」등이 라인업",
-      "summary": "qureateは、Nintendo Switchタイトルを対象とした「qureateウィンターセール」を12月17日から2027年1月12日まで開催する。",
-      "summary_ko": "qureate는, Nintendo Switch 타이틀을 대상으로 한 「qureate 윈터 세일」을 12월 17일부터 2027년 1월 12일까지 개최한다.",
+      "id": "iss-136403197b",
+      "title": "Reminder: There's Still Time To Rate Your Favourite Switch 1 & 2 Games This Year",
+      "title_ko": "알림: 올해 가장 좋아하는 Switch 1 및 2 게임을 평가할 시간이 아직 남아 있습니다.",
+      "summary": "G-O-T-Why? 'Cos I gotta.\nJust a reminder that you've still got time to rate any 2026 Switch game and influence our reader-ranked GOTY list coming next week. It's already looking very tasty, but be sure to get in there and rate any smaller games you've enjoyed this year as well as the big hitters.\nThanks to everyone who has already rated their favourites. Carry on!\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "G-O-T-왜요? 왜냐면 난 그래야 하거든.\n아직 2026년 Switch 게임을 평가하고 다음 주에 나올 독자 순위 GOTY 목록에 영향을 미칠 시간이 있다는 점을 다시 한번 알려드립니다. 이미 매우 맛있어 보이지만, 들어가서 올해 즐겼던 작은 게임과 대작 게임을 평가해 보세요.\n이미 자신이 좋아하는 항목을 평가해 주신 모든 분들께 감사드립니다. 계속하세요!\n읽기\nnintendolife.com의 전체 기사",
       "product_ids": [
         "nintendo-switch-1"
       ],
@@ -456,14 +464,100 @@
         "technology_trend"
       ],
       "article_ids": [
-        "332dea662ee5"
+        "f54935373800"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:50:49+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T16:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 74,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-bc5be9256e",
+      "title": "Apple's Self Service Repair program expands to India",
+      "title_ko": "Apple의 셀프 서비스 수리 프로그램이 인도로 확대됩니다.",
+      "summary": "Apple announced the Self Service Repair program in 2021, launching it first in the US in 2022 and later expanding it to other countries. It’s now available in India as well.\nThe Self Service Repair program lets individuals repair Apple products themselves using the same genuine Apple spare parts and tools used at Apple Authorised Service Providers and Apple Stores, provided they have the knowledge and experience to repair electronic devices. They can repair supported iPhone,...",
+      "summary_ko": "Apple은 2021년에 셀프 서비스 수리 프로그램을 발표하여 2022년 미국에서 처음 출시하고 이후 다른 국가로 확대했습니다. 이제 인도에서도 사용할 수 있습니다.\n셀프 서비스 수리 프로그램을 통해 개인은 전자 기기 수리에 대한 지식과 경험이 있는 경우 Apple 공인 서비스 제공업체 및 Apple Store에서 사용하는 것과 동일한 Apple 정품 예비 부품 및 도구를 사용하여 Apple 제품을 직접 수리할 수 있습니다. 그들...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement",
+        "product_release"
+      ],
+      "article_ids": [
+        "e9bfffa510f5",
+        "8bbad8302236"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 2,
+      "identified_original_source_count": 2,
+      "independent_source_count": 2,
+      "first_seen_at": "2026-12-17T12:30:05+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "independently_corroborated",
+      "importance_score": 73,
+      "status": "corroborated",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-483ca65d14",
+      "title": "These 20+ Games Arrive On The Nintendo eShop This Week (17th December)",
+      "title_ko": "20개 이상의 게임이 이번 주(12월 17일) Nintendo eShop에 출시됩니다.",
+      "summary": "Dome Keeper! Dice Gambit! Demon Turf!\nIt's time for North America's Nintendo Download update and our Switch eShop round-up for\nDecember 17th\n.\nThings are beginning to quieten down on the eShop before the deluge returns in January 2027, but that doesn't mean there's nothing to snag here.\nDemon Turf\ngets a lovely Switch 2 upgrade,\nFire Emblem: Fortune's Weave\ncontinues to get even bigger as Wave 2 of the DLC arrives, and tower defense roguelike\nDome Keeper\nsurprises with a Swit...",
+      "summary_ko": "돔 키퍼! 주사위 갬빗! 악마 잔디!\n이제 북미 Nintendo 다운로드 업데이트와 Switch eShop을 정리할 시간입니다.\n12월 17일\n.\n2027년 1월에 대홍수가 다시 발생하기 전에 eShop에서 상황이 조용해지기 시작했지만 이것이 여기에 문제가 될 것이 없다는 의미는 아닙니다.\n악마의 잔디\n멋진 Switch 2 업그레이드를 얻었습니다.\n파이어 엠블렘: 포춘스 위브\nDLC의 Wave 2가 출시되고 타워 디펜스 로그라이크가 출시되면서 점점 더 커지고 있습니다.\n돔...",
+      "product_ids": [
+        "nintendo-switch-2"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "product_release"
+      ],
+      "article_ids": [
+        "77b789184993"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T16:30:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 73,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-31866dfd98",
+      "title": "iFixit tears down the new iPad mini, finds welcome repairability improvements",
+      "title_ko": "iFixit은 새로운 iPad mini를 분해하고 수리 용이성 개선을 발견했습니다.",
+      "summary": "Following its teardowns of the\niPhone Duo\n, the\ntouchscreen MacBook Pro\n, and the\nApple HomeView\n, today it was the new\niPad mini (A20 Pro)\n’s turn to go under iFixit’s knife. Here are the details.\nmore…",
+      "summary_ko": "해체 후\n아이폰 듀오\n,\n터치스크린 MacBook Pro\n, 그리고\n애플 홈뷰\n, 오늘은 새로운 것이었습니다\n아이패드 미니(A20 Pro)\n가 iFixit의 칼 아래로 갈 차례입니다. 자세한 내용은 다음과 같습니다.\n더…",
+      "product_ids": [
+        "macbook-pro-m1"
+      ],
+      "topic_ids": [
+        "apple-silicon"
+      ],
+      "event_types": [
+        "technology_trend"
+      ],
+      "article_ids": [
+        "93db3e9bc2be"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T21:51:33+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 72,
@@ -471,14 +565,330 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-de7c447bc9",
-      "title": "Check out the iQOO 16s' camera samples",
-      "title_ko": "iQOO 16s의 카메라 샘플을 확인해보세요",
-      "summary": "The iQOO 16s, unveiled last week, will debut in India on January 7 alongside the iQOO 16.\nThe iQOO 16s is powered by the Snapdragon 8s Gen 4 SoC and features four cameras - a 32MP selfie camera on the front and a triple-camera setup on the rear, comprising a 50MP primary (OIS), a 50MP 3x periscope telephoto (OIS), and an 8MP ultrawide.\nThe iQOO 16s also features a 6.59\" 144Hz 1,260p AMOLED display and packs a 7,650 mAh battery with 90W charging support.\nWe'd also like to info...",
-      "summary_ko": "지난주에 공개된 iQOO 16s는 iQOO 16과 함께 1월 7일 인도에서 데뷔할 예정입니다.\niQOO 16s는 Snapdragon 8s Gen 4 SoC로 구동되며 전면에 32MP 셀카 카메라, 후면에 50MP 기본(OIS), 50MP 3배 잠망경 망원(OIS), 8MP 초광각으로 구성된 트리플 카메라 등 4개의 카메라가 탑재되어 있습니다.\niQOO 16s는 또한 6.59인치 144Hz 1,260p AMOLED 디스플레이를 갖추고 있으며 90W 충전 기능을 갖춘 7,650mAh 배터리를 갖추고 있습니다.",
+      "id": "iss-b2ebb82761",
+      "title": "Your Switch 'Year In Review' For 2026 Will Arrive Next Month",
+      "title_ko": null,
+      "summary": "\"Ready to relive your gaming year?\".\nIf you're eager to see the amount of time you've played your Switch 1 & 2 this year, Nintendo has now shared an update.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": null,
+      "product_ids": [
+        "nintendo-switch-1"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "review"
+      ],
+      "article_ids": [
+        "7be6424d9823"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T05:45:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 72,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-f23e0891cb",
+      "title": "iPhone 18e Could Get 6.3-Inch Display and Dynamic Island",
+      "title_ko": "iPhone 18e는 6.3인치 디스플레이와 다이내믹 아일랜드를 탑재할 수 있습니다",
+      "summary": "The iPhone 18e will have a larger display and a\nDynamic Island\nthat replaces the notch, according to dummy model images shared by Max Tech's Vadim Yuryev. There may be few design differences between the\niPhone 18\nand the iPhone 18e, based on the leaked dummies.\nIt looks like the iPhone 18e will adopt the same 6.3-inch display expected for the ‌iPhone 18‌ rather than the 6.1-inch panel Apple used for the\niPhone 17e\n. A ‌Dynamic Island‌ instead of a notch will narrow the differ...",
+      "summary_ko": "iPhone 18e는 더 큰 디스플레이와\n다이나믹 아일랜드\nMax Tech의 Vadim Yuryev가 공유한 더미 모델 이미지에 따르면 이는 노치를 대체합니다. 디자인 차이가 거의 없을 수 있습니다.\n아이폰 18\n그리고 유출된 모형을 기반으로 한 iPhone 18e.\n아이폰 18e는 애플이 사용한 6.1인치 패널이 아닌 아이폰 18에 예상되는 것과 동일한 6.3인치 디스플레이를 채택할 것으로 보입니다.\n아이폰 17e\n. 대신에 ‌다이내믹 아일랜드‌를...",
+      "product_ids": [
+        "iphone-18-pro"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "leak"
+      ],
+      "article_ids": [
+        "c57186e53ddc"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T00:46:09+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "C",
+      "confidence_status": "unconfirmed",
+      "importance_score": 71,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-2cebc55d3c",
+      "title": "iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award",
+      "title_ko": "iPhone Duo가 MKBHD의 '올해의 휴대폰' 상을 수상했습니다.",
+      "summary": "MKBHD’s annual Smartphone Awards video is up, and while Apple’s first foldable didn’t win the Best Foldable award, it did take home the biggest award of the year. Here are the details.\nmore…",
+      "summary_ko": "MKBHD의 연례 스마트폰 어워드 영상이 공개되었습니다. Apple의 첫 번째 폴더블 제품은 최우수 폴더블 상을 수상하지는 못했지만 올해 가장 큰 상을 수상했습니다. 자세한 내용은 다음과 같습니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "087e95f58c04"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T20:46:05+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 71,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-7c923c4cbb",
+      "title": "Leak reveals clock speed of Galaxy S27 series' custom Snapdragon chipset",
+      "title_ko": "누출로 인해 Galaxy S27 시리즈의 맞춤형 Snapdragon 칩셋의 클럭 속도가 공개되었습니다.",
+      "summary": "Samsung's Galaxy S27 lineup, particularly the Galaxy S27 Pro and S27 Ultra, is rumored to feature a custom version of the Snapdragon 8 Elite Extreme Gen 6 in most regions. A new leak has now revealed how its clock speeds will differ from those of the standard chipset.\nAccording to tipster Ice Universe, who claims to have received official confirmation, the Snapdragon 8 Elite Extreme Gen 6 for Galaxy will feature a slightly higher peak clock speed of 5.1GHz on its Prime CPU co...",
+      "summary_ko": "삼성의 Galaxy S27 라인업, 특히 Galaxy S27 Pro 및 S27 Ultra는 대부분의 지역에서 Snapdragon 8 Elite Extreme Gen 6의 맞춤형 버전을 특징으로 한다는 소문이 있습니다. 새로운 유출을 통해 클럭 속도가 표준 칩셋의 클럭 속도와 어떻게 다른지 밝혀졌습니다.\n공식 확인을 받았다고 주장하는 정보 제공자 Ice Universe에 따르면 Galaxy용 Snapdragon 8 Elite Extreme Gen 6는 약간 더 높은 피크 클럭 속도를 특징으로 합니다.",
       "product_ids": [],
       "topic_ids": [
-        "camera-sensor",
+        "qualcomm-snapdragon"
+      ],
+      "event_types": [
+        "hardware_specification",
+        "leak",
+        "official_response",
+        "product_announcement",
+        "rumor",
+        "technology_trend"
+      ],
+      "article_ids": [
+        "28228dcc3523"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T20:31:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "C",
+      "confidence_status": "unconfirmed",
+      "importance_score": 71,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-683abfdbe9",
+      "title": "iOS 27.4: New features, release date, more",
+      "title_ko": "iOS 27.4: 새로운 기능, 출시일 등",
+      "summary": "iOS 27.4 is\nnow available\nfor developers and\npublic beta users\n. The update includes several notable new features for iPhone users, including a new search capability in Safari. Here’s everything you need to know.\nmore…",
+      "summary_ko": "iOS 27.4는\n지금 이용 가능\n개발자와\n공개 베타 사용자\n. 이 업데이트에는 Safari의 새로운 검색 기능을 포함하여 iPhone 사용자를 위한 몇 가지 주목할만한 새로운 기능이 포함되어 있습니다. 여기에 당신이 알아야 할 모든 것이 있습니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [
+        "smartphone-security"
+      ],
+      "event_types": [
+        "firmware_beta",
+        "firmware_stable",
+        "product_announcement",
+        "product_release",
+        "rumor",
+        "security_patch",
+        "user_issue"
+      ],
+      "article_ids": [
+        "bdb83b9ee929",
+        "29e2299d5192"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 2,
+      "identified_original_source_count": 2,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T16:56:06+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 71,
+      "status": "monitoring",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-75e70bf7c5",
+      "title": "iOS 27.3.1 could launch soon as next iPhone update",
+      "title_ko": "iOS 27.3.1은 다음 iPhone 업데이트와 동시에 출시될 수 있습니다.",
+      "summary": "Apple shipped iOS 27.3 to all users\nearlier this week\n, but a bug fix iOS 27.3.1 update could be on the way soon too.\nmore…",
+      "summary_ko": "Apple은 모든 사용자에게 iOS 27.3을 출시했습니다.\n이번 주 초\n하지만 버그 수정 iOS 27.3.1 업데이트도 곧 출시될 수 있습니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "firmware_stable",
+        "product_release",
+        "user_issue"
+      ],
+      "article_ids": [
+        "79b4da5d3e77"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T17:19:06+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 71,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-ce144ebec6",
+      "title": "Alleged iPhone 18 Dummy Ditches the Camera Bump",
+      "title_ko": "iPhone 18 더미가 카메라 범프를 버렸다는 주장",
+      "summary": "Apple's upcoming\niPhone 18\ncould feature a redesigned rear camera without a pill-shaped bump, based on images of an alleged ‌iPhone 18‌ dummy model shared by Max Tech's Vadim Yuryev.\nThe dummy model has the same two vertical camera lenses as the\niPhone 17\n, but with no raised area below them for an overall thinner profile. The flash also has a slightly different design.\nBREAKING: Apple is redesigning the camera bump on the base iPhone 18, completely removing the pill-shaped 3...",
+      "summary_ko": "애플의 다가오는\n아이폰 18\nMax Tech의 Vadim Yuryev가 공유한 iPhone 18 더미 모델의 이미지를 기반으로 알약 모양의 범프 없이 재설계된 후면 카메라를 특징으로 할 수 있습니다.\n더미 모델에는 더미 모델과 동일한 두 개의 수직 카메라 렌즈가 있습니다.\n아이폰 17\n, 그러나 전체적으로 더 얇은 프로필을 위해 그 아래에 융기된 영역이 없습니다. 플래시도 디자인이 약간 다릅니다.\n속보: Apple은 기본 iPhone 18의 카메라 범프를 완전히 재설계하고 있습니다.",
+      "product_ids": [
+        "iphone-18-pro"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "technology_trend"
+      ],
+      "article_ids": [
+        "acb2965e45f9"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T00:09:50+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 70,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-6dd0352215",
+      "title": "Apple releases public beta for iPadOS 27.4 and more, here’s what’s new",
+      "title_ko": "Apple, iPadOS 27.4 이상의 공개 베타 출시, 새로운 기능은 다음과 같습니다.",
+      "summary": "Apple released its\nfirst developer betas\nthis week for iPadOS 27.4, watchOS 27.4, tvOS 27.4, and more. And now today, public beta versions of iPadOS 27.4 and Apple’s other 27.4 releases are available too.\nmore…",
+      "summary_ko": "애플이 출시한\n첫 번째 개발자 베타\n이번 주에는 iPadOS 27.4, watchOS 27.4, tvOS 27.4 등이 지원됩니다. 그리고 이제 오늘 iPadOS 27.4의 공개 베타 버전과 Apple의 다른 27.4 릴리스도 사용할 수 있습니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "firmware_beta",
+        "firmware_stable",
+        "product_announcement",
+        "product_release"
+      ],
+      "article_ids": [
+        "430f16db30a5",
+        "84a8ba45f564"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T18:32:39+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 70,
+      "status": "monitoring",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-54508ef3c8",
+      "title": "Claude can now clean up your dictation in almost any Mac app",
+      "title_ko": "Claude는 이제 거의 모든 Mac 앱에서 받아쓰기를 정리할 수 있습니다.",
+      "summary": "Anthropic just\nannounced\nthat Claude can now take dictation in almost any Mac app, even on the free plan. Claude for iPhone is also gaining live translation for face-to-face conversations.\nmore…",
+      "summary_ko": "인류는 단지\n발표\nClaude는 이제 무료 요금제를 포함해 거의 모든 Mac 앱에서 받아쓰기를 할 수 있습니다. iPhone용 Claude는 대면 대화를 위한 실시간 번역도 제공하고 있습니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "f40fd45dd857"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T18:13:58+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 70,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-ea8888022d",
+      "title": "「バニーガーデン」スピンオフ新作は麻雀！「てつまん ばにーがーでん」2027年発売決定",
+      "title_ko": null,
+      "summary": "qureateは、Nintendo Switch（ダウンロード専売）/Steam用お紳士様のためのスーパーアンリアル麻雀「てつまん ばにーがーでん」を2027年に発売する。価格は未定。",
+      "summary_ko": null,
+      "product_ids": [
+        "nintendo-switch-1"
+      ],
+      "topic_ids": [],
+      "event_types": [
+        "technology_trend"
+      ],
+      "article_ids": [
+        "3b33655c2fec",
+        "74522941c58a"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T12:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 70,
+      "status": "monitoring",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-f52b942bb3",
+      "title": "YouTube Premium adds custom app icons, TV queues, and more new features",
+      "title_ko": null,
+      "summary": "YouTube raised the price of Premium in the US back in April, and now the subscription is getting a batch of new features. The Google-owned service has announced several additions and expansions for Premium members, all aimed at giving you more control over how and where you watch.\nOn Android and iOS you can now pick from a selection of exclusive app icons to change how YouTube looks on your home screen. The option is available through the Premium Benefits section in the You t...",
+      "summary_ko": null,
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "4e609816f55f"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T08:04:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 70,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-0d5adc5a94",
+      "title": "OnePlus Turbo 7 is official with a 10,000mAh battery",
+      "title_ko": "OnePlus Turbo 7은 10,000mAh 배터리를 탑재한 공식 제품입니다.",
+      "summary": "As promised, OnePlus has unveiled the Turbo 7 series in China. The lineup comprises the Turbo 7 and Turbo 7 Pro, with the latter featuring a Snapdragon 8 Gen 5 chipset and a 200MP rear camera.\nThe standard Turbo 7, meanwhile, is OnePlus' first smartphone to pack a 10,000mAh battery. It shares a similar design with the Pro model, but comes with a less powerful chipset and a few other downgrades.\nOnePlus offers 80W wired charging support and bypass charging on the Turbo 7. Acco...",
+      "summary_ko": "약속대로 OnePlus는 중국에서 Turbo 7 시리즈를 공개했습니다. 라인업은 Turbo 7과 Turbo 7 Pro로 구성되며 후자는 Snapdragon 8 Gen 5 칩셋과 200MP 후면 카메라를 갖추고 있습니다.\n한편, 표준 Turbo 7은 10,000mAh 배터리를 탑재한 OnePlus 최초의 스마트폰입니다. Pro 모델과 비슷한 디자인을 공유하지만 덜 강력한 칩셋과 몇 가지 다른 다운그레이드가 함께 제공됩니다.\nOnePlus는 80W 유선 충전 지원 및 바이패스 기능을 제공합니다.",
+      "product_ids": [],
+      "topic_ids": [
         "qualcomm-snapdragon"
       ],
       "event_types": [
@@ -487,158 +897,182 @@
         "technology_trend"
       ],
       "article_ids": [
-        "92d078fdaf2d"
+        "4bbd0d20a52b"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:09:02+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T17:47:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 70,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-85c38b6120",
-      "title": "Switch2/Switchソフトがお買い得！ニンテンドーeショップのセール情報が更新「ディアブロ IV」や「サンリオ パーティランド」などがラインナップ",
-      "title_ko": "Switch2/Switch 소프트가 이득! 닌텐도 e숍의 세일 정보가 갱신 「디아블로 IV」나 「산리오 파티랜드」등이 라인업",
-      "summary": "ニンテンドーeショップ/Nintendo Storeにて、ダウンロードソフトを対象としたセールが開催されている。",
-      "summary_ko": "닌텐도 e숍/Nintendo Store에서 다운로드 소프트웨어를 대상으로 한 세일이 개최되고 있다.",
-      "product_ids": [
-        "nintendo-switch-2"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "technology_trend"
-      ],
-      "article_ids": [
-        "6081e0664340"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:00:40+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 70,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-ee4b2d62d6",
-      "title": "I tested several cases for the Switch 2 and these are the best",
-      "title_ko": "Switch 2에 대해 여러 케이스를 테스트했는데 이것이 가장 좋습니다.",
-      "summary": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will accumulate tons of little scratches — or worse. I’ve tested several types of […]",
-      "summary_ko": "힘들게 얻은 Switch 2를 보호 케이스에 넣는 것이 다소 슬프다고 생각할 수도 있습니다. 나에게 그것은 자유로움이다. 물론, 매끄러운 디자인에서 벗어날 수 있습니다. 하지만 케이스를 사용하면 콘솔에 작은 흠집이 많이 쌓이거나 더 심해질까 봐 걱정할 필요가 없습니다. 저는 여러 유형의 […]를 테스트했습니다.",
-      "product_ids": [
-        "nintendo-switch-2"
-      ],
-      "topic_ids": [],
-      "event_types": [
-        "review"
-      ],
-      "article_ids": [
-        "42ecb011e39e"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T18:31:40+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 70,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-9d3beab43b",
-      "title": "YouTube Brings Back Classic iPhone App Icon After 14 Years",
-      "title_ko": null,
-      "summary": "YouTube Premium subscribers can now replace the app's icon with a recreation of the one that appeared on the original iPhone in 2007.\nYouTube CEO Neal Mohan\nlast week unveiled\nseven alternative app icons for iOS and Android, including a skeuomorphic television set reminiscent of Apple's early iPhone software.\nApple developed the original YouTube app itself and preinstalled it on the iPhone for more than five years. In 2012, Apple\nremoved the app with iOS 6\nfollowing the expir...",
-      "summary_ko": null,
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "a6677580ad54"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T13:59:05+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 70,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-d01b998c83",
-      "title": "iPhone Duo vs. iPhone 18 Pro and iPad mini: Which Setup Wins?",
-      "title_ko": "iPhone Duo 대 iPhone 18 Pro 및 iPad mini: 어느 설정이 승리할까요?",
-      "summary": "Which is better, the\niPhone Duo\nor the\niPhone 18 Pro\npaired with an\niPad mini\n? That's the question\nMacRumors\nvideographer Dan Barbera aims to answer in our latest YouTube video.\nThe ‌iPhone Duo‌ starts at $1,999 for 256GB of storage. The 256GB ‌iPhone 18 Pro‌ is $1,199, and the Wi-Fi\nOLED\n‌iPad mini‌ is $699 with 128GB of storage. The ‌iPhone 18 Pro‌ and Wi-Fi ‌iPad mini‌ combo is actually $101 less than the ‌iPhone Duo‌.\nPairing the ‌iPhone 18 Pro‌ with the ‌iPad mini‌ give...",
-      "summary_ko": "어느 것이 더 나은가,\n아이폰 듀오\n또는\n아이폰 18 프로\n와 짝을 이루다\n아이패드 미니\n? 그게 문제야\n맥루머스\n비디오 그래퍼 Dan Barbera는 최신 YouTube 비디오에서 이에 대한 답변을 목표로 하고 있습니다.\n‌iPhone Duo‌는 256GB 스토리지의 경우 1,999달러부터 시작됩니다. 256GB ‌iPhone 18 Pro‌는 1,199달러이며, Wi-Fi\nOLED\n‌iPad mini‌는 128GB 스토리지를 갖춘 699달러입니다. iPhone 18 Pro 및 Wi-Fi iPad mini 콤보는 실제로 iPhone Duo보다 101달러 저렴합니다.\niPhone 18 페어링 중...",
-      "product_ids": [
-        "iphone-18-pro"
-      ],
-      "topic_ids": [
-        "oled"
-      ],
-      "event_types": [
-        "rumor",
-        "technology_trend"
-      ],
-      "article_ids": [
-        "8a86860126ea"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T19:29:32+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "C",
       "confidence_status": "unconfirmed",
       "importance_score": 68,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-ebd06ed436",
-      "title": "Random: Did You Know This Hyrule Castle Gate Secret In Ocarina Of Time?",
+      "id": "iss-efb2581ae2",
+      "title": "OnePlus Turbo 7 Pro announced with Snapdragon 8 Gen 5 and a case with a cooling fan",
       "title_ko": null,
-      "summary": "Open Sesame.\nWe'd wager that most of you have a pretty good knowledge of\nOcarina of Time\nat this point. We've all played through it in its various forms more times than we care to admit, but we have been surprised at just how many revelations everyone seems to be having when returning to it again on Switch 2.\nFirst it was the\nReDeads mourning their fallen companions\n, and now it's the gate leading to Hyrule Castle... did you know it can be\nopened\n?\nRead the\nfull article on ni...",
+      "summary": "OnePlus dabbled with built-in active cooling fans with the Ace 7 models, but the company has a different game plan for the OnePlus Turbo 7 Pro – moving the fan to the bundled case.\nThe new phone has a Snapdragon 8 Gen 5 chipset and a trio of in-house gaming chips – the brand new P4 display chip, the upgraded G3 network chip and the T3 touchscreen chip. The fan blows cool air above those chips and the case also has ducts that go over the battery to help keep it cool as well.\nT...",
+      "summary_ko": null,
+      "product_ids": [],
+      "topic_ids": [
+        "qualcomm-snapdragon"
+      ],
+      "event_types": [
+        "hardware_specification",
+        "product_announcement",
+        "technology_trend"
+      ],
+      "article_ids": [
+        "ea5da9624ff5"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T14:24:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 68,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-6500d000e7",
+      "title": "Japanese Charts: Professor Layton Steams Its Way To The Gold Medal",
+      "title_ko": null,
+      "summary": "See you Layton, Alligaton.\nWe are back with another look at the Japanese physical charts from\nFamitsu\n, and a couple of new releases have shaken up the standings this time.\nProfessor Layton and The New World of Steam\nhas outsmarted the competition this week, with its Switch 2 and 1 releases combining for over 128,000 sales in its debut. These take the top two spots, but Koei Tecmo's\nAttack on Titan 3\nalso appears on Switch 2 and PS5, debuting at eighth and tenth, respectively...",
       "summary_ko": null,
       "product_ids": [
-        "nintendo-switch-2"
+        "nintendo-switch-2",
+        "playstation-5"
       ],
       "topic_ids": [],
       "event_types": [
         "technology_trend"
       ],
       "article_ids": [
-        "1a47882b43f3"
+        "1635d5c028af"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T13:45:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T14:45:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 65,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-d6a1225abb",
+      "title": "Samsung Brings Grand Theft Auto VI to Smart TVs via Xbox Cloud Gaming",
+      "title_ko": "삼성, Xbox 클라우드 게이밍을 통해 Grand Theft Auto VI를 스마트 TV에 도입",
+      "summary": "Samsung Electronics today announced that Grand Theft Auto VI is now playable on Samsung Smart TVs through XBOX Cloud Gaming on Samsung Gaming Hub, making Samsung the first Smart TV brand to offer the game through cloud streaming. With this integration, players can now stream the game directly on their TV without a console. “We […]",
+      "summary_ko": "삼성전자는 오늘 삼성 게이밍 허브(Samsung Gaming Hub)의 XBOX Cloud Gaming을 통해 삼성 스마트 TV에서 Grand Theft Auto VI를 플레이할 수 있다고 발표했습니다. 이로써 삼성은 클라우드 스트리밍을 통해 게임을 제공하는 최초의 스마트 TV 브랜드가 되었습니다. 이 통합을 통해 플레이어는 이제 콘솔 없이도 TV에서 직접 게임을 스트리밍할 수 있습니다. \"우리 […]",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "dde47eee8f00"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "last_seen_at": "2026-12-18T08:00:00+00:00",
+      "reliability_grade": "S",
+      "confidence_status": "official",
+      "importance_score": 63,
+      "status": "officially_confirmed",
+      "official_confirmation_url": "https://news.samsung.com/global/samsung-brings-grand-theft-auto-vito-smart-tvs-via-xbox-cloud-gaming"
+    },
+    {
+      "id": "iss-afb565189c",
+      "title": "Samsung and NVIDIA Collaborate To Bring HDR10+ GAMING to NVIDIA GeForce NOW",
+      "title_ko": "Samsung과 NVIDIA가 협력하여 NVIDIA GeForce NOW에 HDR10+ 게이밍 기능을 제공합니다.",
+      "summary": "Samsung Electronics today announced a collaboration with NVIDIA to bring HDR10+ GAMING and HDR10+ ADAPTIVE to NVIDIA GeForce NOW, with plans to launch in the first half of 2027. GeForce NOW is NVIDIA’s cloud gaming service and runs games on remote servers, streaming them over the internet. Through it, users can play games on a […]",
+      "summary_ko": "삼성전자는 오늘 NVIDIA와의 협력을 통해 NVIDIA GeForce NOW에 HDR10+ GAMING 및 HDR10+ ADAPTIVE를 도입하고 2027년 상반기에 출시할 계획이라고 발표했습니다. GeForce NOW는 NVIDIA의 클라우드 게임 서비스이며 원격 서버에서 게임을 실행하고 인터넷을 통해 스트리밍합니다. 이를 통해 사용자는 […]에서 게임을 즐길 수 있습니다.",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement",
+        "product_release"
+      ],
+      "article_ids": [
+        "7a1a90fad8eb",
+        "069d2a449295"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 2,
+      "identified_original_source_count": 2,
+      "independent_source_count": 2,
+      "first_seen_at": "2026-12-17T23:00:00+00:00",
+      "last_seen_at": "2026-12-18T08:00:00+00:00",
+      "reliability_grade": "S",
+      "confidence_status": "official",
+      "importance_score": 63,
+      "status": "officially_confirmed",
+      "official_confirmation_url": "https://news.samsung.com/global/samsung-and-nvidia-collaborate-to-bring-hdr10-gaming-to-nvidia-geforce-now"
+    },
+    {
+      "id": "iss-e005706640",
+      "title": "New Study Finds Samsung Galaxy Watch Helped Detect Signs of Moderate-to-Severe Sleep Apnea",
+      "title_ko": "새로운 연구에 따르면 삼성 갤럭시 워치가 중등도에서 중증 수면 무호흡증의 징후를 감지하는 데 도움이 된 것으로 나타났습니다.",
+      "summary": "Samsung Electronics today announced that a clinical study, led by the Stanford University School of Medicine and supported by Samsung, demonstrated that the Galaxy Watch’s Sleep Apnea feature helped detect signs of moderate-to-severe sleep apnea in 94% of affected participants. The clinical study was designed to validate how a smartwatch worn in daily life can […]",
+      "summary_ko": "삼성전자는 오늘 스탠포드 대학교 의과대학이 주도하고 삼성이 지원하는 임상 연구에서 갤럭시 워치의 수면 무호흡증 기능이 영향을 받은 참가자의 94%에서 중등도에서 중증의 수면 무호흡증 징후를 감지하는 데 도움이 되었다는 사실을 입증했다고 발표했습니다. 임상 연구는 일상생활에서 착용하는 스마트워치가 어떻게 […]",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "9297c7320147"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T21:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "S",
+      "confidence_status": "official",
+      "importance_score": 63,
+      "status": "officially_confirmed",
+      "official_confirmation_url": "https://news.samsung.com/global/new-study-finds-samsung-galaxy-watch-helped-detect-signs-of-moderate-to-severe-sleep-apnea"
+    },
+    {
+      "id": "iss-1009e35267",
+      "title": "KISA-현대해상보험, 부산권 중기 사이버보안 가입 지원",
+      "title_ko": "KISA-현대해상보험, 부산권 중기 사이버보안 가입 지원",
+      "summary": "[지디넷코리아]한국인터넷진흥원(KISA, 원장 이상중)은 현대해상화재보험과 함께 부산권 중소기업의 사이버보안 역량 강화와 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 17일 밝혔다.최근 인공지능(AI)•디지털 전환이 가속화하면서 사이버 위협이 증가하고 있지만, 중소기업은 정보보호 전문인력과 예산 부족으로 침해사고 예방과 피해 복구에 어려움을 겪고 있다.이에 양 기관은 중소기업의 사이버 침해사고 발생 위험을 낮추고, 사고 발생에 따른 경제적 부담을 줄이기위해 이번 협약을 마련했다.협약에 따라 양 기관은 해양•조선•제조•정보통신기술(ICT)•에너지 등 주요 산업이 밀집한 부산•울산•경남 지역의 중소기업 10개사를 대상으로 정보보호 기술 지원과 사이버보안 보험을 연계한 시범 사업을 추진한다.주요 협약 내용은 ▲중소기업 맞춤형 사이버보안 보험 지원모델 발굴 ▲중소기업 대상 사이버보안 보험 가입 지원 ▲정보보호 수준 진단 및 취약점 개선 ▲사이버...",
+      "summary_ko": "[지디넷코리아]한국인터넷진흥원(KISA, 원장 이상중)은 현대해상화재보험과 함께 부산권 중소기업의 사이버보안 역량 강화와 사이버보안 보험 가입 지원을 위한 업무협약을 체결했다고 17일 밝혔다.최근 인공지능(AI)•디지털 전환이 가속화하면서 사이버 위협이 증가하고 있지만, 중소기업은 정보보호 전문인력과 예산 부족으로 침해사고 예방과 피해 복구에 어려움을 겪고 있다.이에 양 기관은 중소기업의 사이버 침해사고 발생 위험을 낮추고, 사고 발생에 따른 경제적 부담을 줄이기위해 이번 협약을 마련했다.협약에 따라 양 기관은 해양•조선•제조•정보통신기술(ICT)•에너지 등 주요 산업이 밀집한 부산•울산•경남 지역의 중소기업 10개사를 대상으로 정보보호 기술 지원과 사이버보안 보험을 연계한 시범 사업을 추진한다.주요 협약 내용은 ▲중소기업 맞춤형 사이버보안 보험 지원모델 발굴 ▲중소기업 대상 사이버보안 보험 가입 지원 ▲정보보호 수준 진단 및 취약점 개선 ▲사이버...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "security_vulnerability"
+      ],
+      "article_ids": [
+        "6fab0ef73f9a"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T13:58:20+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 62,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
@@ -661,550 +1095,87 @@
       "unique_publisher_count": 2,
       "identified_original_source_count": 2,
       "independent_source_count": 2,
-      "first_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "last_seen_at": "2026-12-17T08:00:00+00:00",
-      "reliability_grade": "S",
-      "confidence_status": "official",
-      "importance_score": 63,
-      "status": "officially_confirmed",
-      "official_confirmation_url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%eb%b6%81%eb%af%b8-%ed%8a%b9%ed%99%94-%ec%a3%bc%eb%b0%a9%ea%b0%80%ec%a0%84-%ec%84%a0%eb%b3%b4%ec%97%ac"
-    },
-    {
-      "id": "iss-c4ea4e83f4",
-      "title": "Samsung and KDDI Deepen Strategic Partnership To Advance AI-Driven Network Evolution",
-      "title_ko": "삼성전자와 KDDI, AI 기반 네트워크 진화를 위해 전략적 파트너십 강화",
-      "summary": "Samsung Electronics today announced a strategic partnership agreement with KDDI to continue modernizing its network across Japan, accelerating KDDI’s adoption of AI-native RAN capabilities through a software-driven platform designed to support evolving AI workloads while also laying a 6G-ready foundation. Under the agreement, Samsung will support the widespread deployment of KDDI’s AI-native Open RAN. This […]",
-      "summary_ko": "삼성전자는 오늘 일본 전역의 네트워크 현대화를 지속하기 위해 KDDI와 전략적 파트너십 계약을 발표했으며, 진화하는 AI 워크로드를 지원하는 동시에 6G 지원 기반을 구축하도록 설계된 소프트웨어 기반 플랫폼을 통해 KDDI의 AI 기반 RAN 기능 채택을 가속화했습니다. 이번 합의에 따라 삼성은 KDDI의 AI 기반 오픈 RAN의 광범위한 구축을 지원할 예정이다. 이것 […]",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "b72a55d102e2"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T14:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T08:00:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "S",
       "confidence_status": "official",
       "importance_score": 61,
       "status": "officially_confirmed",
-      "official_confirmation_url": "https://news.samsung.com/global/samsung-and-kddi-deepen-strategic-partnership-to-advance-ai-driven-network-evolution"
+      "official_confirmation_url": "https://news.samsung.com/kr/%ec%82%bc%ec%84%b1%ec%a0%84%ec%9e%90-ces-2027%ec%84%9c-%eb%b6%81%eb%af%b8-%ed%8a%b9%ed%99%94-%ec%a3%bc%eb%b0%a9%ea%b0%80%ec%a0%84-%ec%84%a0%eb%b3%b4%ec%97%ac"
     },
     {
-      "id": "iss-ed3f380ea9",
-      "title": "앵커노드·업스테이지, 'AI 게임 에셋 벤치마크' 오픈소스 공개",
-      "title_ko": "앵커노드·업스테이지, 'AI 게임 에셋 벤치마크' 오픈소스 공개",
-      "summary": "게임 특화 인공지능(AI) 기업 앵커노드는 업스테이지와 공동 개발한 'AI 게임 에셋 벤치마크'를 오픈소스로 공개했다고 17일 밝혔다. 지난 10월 공동 개발 계획을 발표한 지 약 두 달 만이다. 이번 벤치마크는 AI가 게임 그래픽 에셋(제작 리소스)의 제작 규격을 이해하고 결과물이 규격에 부합하는지 판정하는 능력을 평가한다. 게임 에셋은 캔버스 크기와 투명 처리, 기준점, 엔진 설정값 등 프로젝트마다 정해진 규격을 충족해야 실제 게임에 적용할",
-      "summary_ko": "게임 특화 인공지능(AI) 기업 앵커노드는 업스테이지와 공동 개발한 'AI 게임 에셋 벤치마크'를 오픈소스로 공개했다고 17일 밝혔다. 지난 10월 공동 개발 계획을 발표한 지 약 두 달 만이다. 이번 벤치마크는 AI가 게임 그래픽 에셋(제작 리소스)의 제작 규격을 이해하고 결과물이 규격에 부합하는지 판정하는 능력을 평가한다. 게임 에셋은 캔버스 크기와 투명 처리, 기준점, 엔진 설정값 등 프로젝트마다 정해진 규격을 충족해야 실제 게임에 적용할",
+      "id": "iss-a7d4c3d5be",
+      "title": "曝英伟达提出新商业模式：每块 GPU 每小时租金先拿走约 5 美元",
+      "title_ko": "Nvidia는 새로운 비즈니스 모델을 제안한 것으로 밝혀졌습니다. 각 GPU는 시간당 약 5달러에 임대됩니다.",
+      "summary": "IT之家 12 月 18 日消息，据彭博社今天（18 日）凌晨报道，英伟达开始向云服务商\n提出新商业模式的定价方案及其他具体条款\n。按照新方案，英伟达将\n保留美国境外数据中心服务器的所有权\n，与云服务商按收入分成。\n据知情人士透露，英伟达希望云服务商承诺，未来数年按新模式使用英伟达最新的 Vera Rubin 200 芯片。双方如何分成，取决于云服务商向客户收多少钱，通常以 GPU 的每小时租金为准。\n按照英伟达的提议，每小时的租金收入由英伟达先拿走约 5 美元\n（IT之家注：现汇率约合 33.6 元人民币）\n，约 5 美元至 8 美元\n（现汇率约合 33.6 元至 53.7 元人民币）\n之间的部分归云服务商。若每小时租金高于约 8 美元\n（现汇率约合 53.7 元人民币）\n，超出部分再由双方分成。\n部分了解方案的知情人士透露，英伟达尚未敲定新商业模式的具体条款，后续仍有调整的可能。\n据知情人士透露，新模式将适用于销往美国境外的 Vera Rubin 芯片，英伟达也在考虑\n对美国境内的部分部署项目采用同样的模式\n。\n另据其中一名知情人士透露，在某...",
+      "summary_ko": "IT하우스는 오늘(18일) 새벽 블룸버그 보도에 따르면 엔비디아가 클라우드 서비스 제공업체에 서비스 제공을 시작했다고 12월 18일 보도했다.\n새로운 비즈니스 모델에 대한 가격 계획 및 기타 구체적인 조건 제안\n. 새로운 계획에 따르면 NVIDIA는\n미국 이외의 데이터 센터에 있는 서버의 소유권을 유지합니다.\n, 클라우드 서비스 제공업체와 수익을 공유합니다.\n이 문제에 정통한 사람들에 따르면, Nvidia는 클라우드 서비스 제공업체가 향후 몇 년 내에 새로운 모델에 Nvidia의 최신 Vera Rubin 200 칩을 사용하기로 약속하기를 원합니다. 두 당사자가 구분되는 방식은 클라우드 서비스 제공업체가 고객에게 청구하는 금액에 따라 달라지며, 이는 일반적으로 GPU의 시간당 임대료를 기준으로 합니다.\nNvidia의 제안에 따르면 Nvidia는 시간당 약 5달러의 임대 수입을 가져갈 것입니다.\n(IT하우스 참고: 현재 환율은 약 33.6위안)\n, 약 5~8달러\n(현재 환율은 약 33.6위안~53.7위안)\n그 사이의 부분은 클라우드 서비스 제공업체에 속합니다. 시간당 임대료가 약 $8 이상인 경우\n(현재 환율은 약 53.7위안)\n, 초과분은 두 당사자간에 나누어집니다.\n이 계획에 정통한 일부 사람들은 Nvidia가 아직 새로운 비즈니스 모델의 구체적인 조건을 확정하지 않았으며 후속 조정 가능성이 여전히 남아 있다고 밝혔습니다.\n이 문제에 정통한 소식통에 따르면 새 모델은 미국 외 지역에서 판매되는 베라 루빈 칩에 적용될 예정이며, 엔비디아도 이를 고려하고 있다고 합니다.\n미국 내 부서의 경우...",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
-        "benchmark",
-        "product_announcement"
+        "user_issue"
       ],
       "article_ids": [
-        "8f3b1e0c5859"
+        "cb91d76db183"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:08:42+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "A",
-      "confidence_status": "evidence_supported",
-      "importance_score": 59,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-cde32cb378",
-      "title": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」をリリース",
-      "title_ko": "Meta가 동영상 생성 AI 'Muse Video 2'와 이미지 생성 AI 'Muse Image 2' 출시",
-      "summary": "Metaが動画生成AI「Muse Video 2」と画像生成AI「Muse Image 2」を現地時間の2026年12月16日にリリースしました。どちらもAIエージェントのMuseに指示して使用可能なほか、API経由でも実行できます。\n続きを読む...",
-      "summary_ko": "Meta가 동영상 생성 AI 'Muse Video 2'와 이미지 생성 AI 'Muse Image 2'를 현지 시간인 2026년 12월 16일에 발표했습니다. 둘 다 AI 에이전트의 Muse에 지시하여 사용할 수 있으며 API를 통해 실행할 수 있습니다.\n더 읽기 ...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "firmware_beta",
-        "product_release"
-      ],
-      "article_ids": [
-        "c6f3639548c6",
-        "0ef2a0b0c18a"
-      ],
-      "article_count": 2,
-      "unique_publisher_count": 2,
-      "identified_original_source_count": 2,
-      "independent_source_count": 2,
-      "first_seen_at": "2026-12-16T18:30:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T01:07:55+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
-      "confidence_status": "independently_corroborated",
-      "importance_score": 58,
-      "status": "corroborated",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-65e2098fc8",
-      "title": "Savvy Entertainment: Saudi-Arabien bringt EA und Savvy Games unter ein Dach",
-      "title_ko": "Savvy Entertainment: 사우디아라비아, EA와 Savvy Games를 한 지붕 아래 통합",
-      "summary": "Der saudische Staatsfonds PIF will EA (Electronic Arts) und Savvy Games unter dem Namen Savvy Entertainment bündeln. Chef wird EA-CEO Andrew Wilson.",
-      "summary_ko": "사우디 국부펀드 PIF는 EA(Electronic Arts)와 Savvy Games를 Savvy Entertainment라는 이름으로 묶기를 원합니다. EA CEO 앤드류 윌슨(Andrew Wilson)이 책임을 맡게 됩니다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release",
-        "technology_trend"
-      ],
-      "article_ids": [
-        "0ab5be958e39",
-        "4becf758dfd8"
-      ],
-      "article_count": 2,
-      "unique_publisher_count": 2,
-      "identified_original_source_count": 2,
-      "independent_source_count": 2,
-      "first_seen_at": "2026-12-16T14:30:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "independently_corroborated",
-      "importance_score": 58,
-      "status": "corroborated",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-93dd6d1d92",
-      "title": "Best Apple deals still shipping in time for Christmas (up to 40% off)",
-      "title_ko": "최고의 Apple 거래는 여전히 크리스마스에 맞춰 배송됩니다(최대 40% 할인)",
-      "summary": "The Christmas delivery window is closing quickly, but there is still time to land\nAirPods Pro 3 back down at the crazy $100 off\n, as well as\nAirPods 5 down at the\n$89\nall-time low, and, for some folks, the\nSilver (RED) AirPods Max 2 at $120 off\n. On the stocking stuffer side of things, Amazon is shipping the latest\nAirTag 2 from $19 each\non time as well.\nWhile delivery has slipped on several Mac models, you can still land\nMacBook Neo\nunder the tree starting down at\n$629\n, and...",
-      "summary_ko": "크리스마스 배송 기간이 빠르게 마감되고 있지만 아직 착륙할 시간이 남아 있습니다.\nAirPods Pro 3가 100달러 할인된 가격으로 다시 출시됩니다\n, 뿐만 아니라\nAirPods 5가 아래에 있습니다.\n$89\n사상 최저치이며 일부 사람들에게는\n실버(RED) AirPods Max 2 $120 할인\n. 스타킹 스터퍼 측면에서 Amazon은 최신 제품을 배송하고 있습니다.\nAirTag 2 개당 19달러부터\n그것도 시간에 맞춰.\n여러 Mac 모델에서 배송이 늦어졌지만 여전히 착륙할 수 있습니다.\n맥북 네오\nTR 아래...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_release",
-        "technology_trend"
-      ],
-      "article_ids": [
-        "6db892aa1c15",
-        "2cb95e599139"
-      ],
-      "article_count": 2,
-      "unique_publisher_count": 2,
-      "identified_original_source_count": 2,
-      "independent_source_count": 2,
-      "first_seen_at": "2026-12-16T15:35:42+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "independently_corroborated",
+      "confidence_status": "unconfirmed",
       "importance_score": 57,
-      "status": "corroborated",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-c4d54b45d1",
-      "title": "PHP、深刻度「緊急」含む脆弱性修正を今夜23時に公開へ",
-      "title_ko": "PHP, 심각도 '긴급'을 포함한 취약성 수정을 오늘 밤 23시 공개",
-      "summary": "Webサイトで広く使われている「PHP」で、再び深刻度「Critical(緊急)」の脆弱性が修正される。PHPのセキュリティチームは、サポート対象のすべてのバージョンに影響する脆弱性を修正するセキュリティリリースを、日本時間12月17日23時から23時30分にかけて公開すると予告した。",
-      "summary_ko": "웹사이트에서 널리 사용되는 'PHP'로 다시 심각도 'Critical(긴급)' 취약성이 수정된다. PHP의 보안팀은 지원 대상의 모든 버전에 영향을 주는 취약성을 수정하는 보안 릴리스를 일본 시간 12월 17일 23시부터 23시 30분에 걸쳐 공개한다고 예고했다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "c71ff66d531d"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:47:43+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-a3efcb8fa0",
-      "title": "技嘉预热 AORUS MASTER 游戏本：超薄机身，搭载第 4 代英特尔酷睿 Ultra 处理器",
-      "title_ko": "GIGABYTE, AORUS MASTER 게이밍 노트북을 따뜻하게 해준다: 4세대 Intel Core Ultra 프로세서를 탑재한 초박형 본체",
-      "summary": "IT之家 12 月 17 日消息，技嘉 (GIABYTE) AORUS 官方北京时间昨日释出预热，宣布将在 CES 2027 发布\n搭载第 4 代英特尔酷睿 Ultra 处理器的 AORUS MASTER 游戏笔记本电脑\n。\n这一产品拥有超薄 (Ultra-thin) 机身，同时\n仍然具备真正的 MASTER 级性能\n。\n技嘉已在本月 16 日宣布将以 \"AGENTIC IN ACTION\" 为主题参展 CES 2027，并于拉斯维加斯当地时间 1 月 5 日 16:00 举行 GIGABYTE EVENT 线上发布会。\n技嘉将透过本地 AI 计算、智慧软件、电竞产品与次世代硬件的 AI 计算生态系统，展示支持生成式与代理式 AI 应用开发及部署的多元技术，为工作、创作与游戏带来更个人化的使用体验。",
-      "summary_ko": "IT하우스는 12월 17일 GIABYTE AORUS가 어제(베이징 시간) 프리뷰를 공식 공개했으며, CES 2027에서 출시할 예정이라고 밝혔다.\n4세대 Intel Core Ultra 프로세서로 구동되는 AORUS MASTER 게이밍 노트북\n.\n이 제품은 초박형 본체와\n여전히 진정한 MASTER 수준의 성능을 제공합니다.\n.\n기가바이트는 'AGENTIC IN ACTION'이라는 주제로 CES 2027에 참가해 1월 5일 현지시간 16시 라스베이거스에서 기가바이트 이벤트(GIGABYTE EVENT) 온라인 컨퍼런스를 개최한다고 이달 16일 밝혔다.\nGIGABYTE는 로컬 AI 컴퓨팅, 스마트 소프트웨어, e-스포츠 제품 및 차세대 하드웨어로 구성된 AI 컴퓨팅 생태계를 통해 생성 및 에이전트 기반 AI 애플리케이션의 개발 및 배포를 지원하는 다양한 기술을 선보일 예정이며 업무, 창작 및 게임에 더욱 개인화된 경험을 제공할 것입니다.",
+      "id": "iss-665e86b3a5",
+      "title": "Apple Releases Safari Technology Preview 259 With Bug Fixes and Performance Improvements",
+      "title_ko": "Apple, 버그 수정 및 성능 개선이 포함된 Safari Technology Preview 259 출시",
+      "summary": "Apple today\nreleased a new update\nfor\nSafari Technology Preview\n, the experimental browser that was\nfirst introduced\nin March 2016. Apple designed ‌Safari Technology Preview‌ to allow users to test features that are planned for future release versions of the Safari browser.\n‌Safari Technology Preview‌ 259 includes fixes and updates for Accessibility, Animations, CSS, Canvas, Editing, Forms, HTML, JavaScript, MathML, Media, Networking, Performance, Rendering, SVG, Security, We...",
+      "summary_ko": "오늘의 애플\n새로운 업데이트를 출시했습니다\n에 대한\nSafari 기술 미리보기\n, 실험적인 브라우저\n처음 소개된\nApple은 사용자가 Safari 브라우저의 향후 릴리스 버전에 계획된 기능을 테스트할 수 있도록 ‌Safari Technology Preview‌를 설계했습니다.\n‌Safari Technology Preview‌ 259에는 접근성, 애니메이션, CSS, Canvas, 편집, 양식, HTML, JavaScript, MathML, 미디어, 네트워킹, 성능...에 대한 수정 및 업데이트가 포함되어 있습니다.",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
-        "product_announcement",
         "product_release",
-        "review",
-        "technology_trend"
-      ],
-      "article_ids": [
-        "439fe0224f55"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:41:50+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-904e6c0b1d",
-      "title": "\"지금 내 기분에 맞는 노래 틀어줘\"…카카오엔터, '멜론 AI' 선보인다",
-      "title_ko": "\"지금 내 기분에 맞는 노래 틀어줘\"…카카오엔터, '멜론 AI' 선보인다",
-      "summary": "[지디넷코리아]카카오엔터테인먼트가 인공지능(AI)을 활용해 음악을 찾고 감상하는 방식을 바꾼다. 이용자가 가수나 노래 제목을 직접 검색하지 않아도 대화를 통해 자신의 기분이나 상황에 어울리는 음악을 추천받을 수 있도록 했다.카카오엔터테인먼트는 음악 플랫폼 멜론의 대화형 AI 서비스 '멜론 AI' 비공개 베타 테스트(CBT)를 내년 1월 5일부터 진행한다고 17일 밝혔다.멜론 AI에는 카카오엔터테인먼트가 자체 구축한 음악 파운데이션 모델이 적용됐다. 멜론이 축적해 온 음악 데이터를 토대로 개별 음원의 분위기와 리듬, 악기 구성, 가수의 음색 등을 분석해 이용자에게 적합한 곡을 제안하는 방식이다.기존 음악 검색이 곡명이나 가사, 장르 등 특정 키워드를 중심으로 이뤄졌다면 멜론 AI는 이용자의 일상적인 표현에서도 음악 감상 의도를 파악한다. 계절과 날씨 등 음악을 듣는 상황도 추천에 반영한다.카카오엔터테인먼트는 22년 이상 축적한 음악 데이터와 K팝 트...",
-      "summary_ko": "[지디넷코리아]카카오엔터테인먼트가 인공지능(AI)을 활용해 음악을 찾고 감상하는 방식을 바꾼다. 이용자가 가수나 노래 제목을 직접 검색하지 않아도 대화를 통해 자신의 기분이나 상황에 어울리는 음악을 추천받을 수 있도록 했다.카카오엔터테인먼트는 음악 플랫폼 멜론의 대화형 AI 서비스 '멜론 AI' 비공개 베타 테스트(CBT)를 내년 1월 5일부터 진행한다고 17일 밝혔다.멜론 AI에는 카카오엔터테인먼트가 자체 구축한 음악 파운데이션 모델이 적용됐다. 멜론이 축적해 온 음악 데이터를 토대로 개별 음원의 분위기와 리듬, 악기 구성, 가수의 음색 등을 분석해 이용자에게 적합한 곡을 제안하는 방식이다.기존 음악 검색이 곡명이나 가사, 장르 등 특정 키워드를 중심으로 이뤄졌다면 멜론 AI는 이용자의 일상적인 표현에서도 음악 감상 의도를 파악한다. 계절과 날씨 등 음악을 듣는 상황도 추천에 반영한다.카카오엔터테인먼트는 22년 이상 축적한 음악 데이터와 K팝 트...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "firmware_beta",
-        "product_announcement"
-      ],
-      "article_ids": [
-        "051ea193fc55"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:30:01+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-0389b9ffa1",
-      "title": "発表から7年、オープンワールドアクションAVD「DokeV」の最新ゲーム映像が公開2028年の発売に向け開発中",
-      "title_ko": "발표로부터 7년, 오픈 월드 액션 AVD 「DokeV」의 최신 게임 영상이 공개 2028년의 발매를 위해 개발중",
-      "summary": "Pearl Abyssは、オープンワールドアクションアドベンチャー「DokeV」（ドケビ）の新トレーラーを公開した。",
-      "summary_ko": "Pearl Abyss는 오픈 월드 액션 어드벤처 'DokeV'(도케비)의 새로운 트레일러를 공개했다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "26fab73152a8"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:11:35+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-f9bb7c8618",
-      "title": "总台羊年春晚官宣，《2027 年春节联欢晚会》发布主题和主标识",
-      "title_ko": "대만, 양의 해 봄 축제 갈라 '2027 봄 축제 갈라' 공식 발표 주제 및 메인 로고 발표",
-      "summary": "IT之家 12 月 17 日消息，中央广播电视总台\n《2027 年春节联欢晚会》今日发布主题和主标识\n。\n总台羊年春晚以“\n绵绵吉祥 喜气洋洋\n”为主题，在绵绵岁月中传承中华文脉，在洋洋喜气中礼赞锦绣山河。\n“绵绵”二字，意韵悠长。《诗经 · 大雅 · 绵》中的“绵绵瓜瓞（IT之家注读音：dié），民之初生”，以瓜瓞起兴，寄托生命相续、家国兴盛的愿景。今天，“绵绵用力、久久为功”为“绵绵”注入新的时代内涵。从经典传承到当代实践，持之以恒、笃行不怠，中华文脉在守正创新中薪火相传、辉光日新。\n“绵绵吉祥”承载着人们在辞旧迎新之际，对顺遂如意、吉祥安泰的美好期盼；\n“喜气洋洋”则描绘出万众同乐、欢歌笑语的节日景象，展现和谐融洽、生机勃发的新春图景。\n《庄子 · 逍遥游》有言，“抟扶摇羊角而上者九万里”。2027 年总台春晚主标识“\n绵绵吉祥纹\n”，取羊角扶摇之姿，纹样舒展回旋，寓意乘势而上、奋发向前；三只羊角纹样环环相接，呼应“三阳开泰”，亦有祥云相连、福泽绵绵之意，铺展出绵延不息的中华神韵。",
-      "summary_ko": "IT House 12월 17일 뉴스, 중국 중앙 라디오 및 텔레비전\n'2027 설날 갈라' 테마와 메인로고 오늘 공개\n.\n대만 양의 해 봄 축제 갈라의 제목은 \"\n끝없는 상서로움과 기쁨\n\"\"를 주제로 오랜 세월에 걸쳐 중국의 문화 유산을 계승하고 즐거운 분위기 속에서 아름다운 산과 강을 찬양합니다.\n\"Mianmian\"이라는 단어는 긴 의미를 가지고 있습니다. 『시경·다야·면』에서는 “미엔미안 과푸이(IT 하우스의 발음: 디에), 백성의 탄생”에서 과푸이의 등장은 생명의 지속과 가문과 국가의 번영에 대한 비전을 맡긴다. 오늘날 \"Mianmian은 열심히 일하고 오랫동안 열심히 일합니다\"는 \"Mianmian\"에 새로운 시대의 의미를 주입합니다. 고전의 계승에서 현대 실천에 이르기까지, 인내와 헌신으로 중국 문화유산은 세대에서 세대로 전해지며, 올곧고 혁신적으로 유지하면서 날이 갈수록 더욱 밝게 빛납니다.\n\"지속적인 길조\"는 사람들이 옛 것을 이별하고 새 것을 환영하면서 성공, 행운, 평화에 대한 좋은 기대를 담고 있습니다.\n'Joyful'은 모두가 기뻐하고 노래하고 웃는 축제의 현장을 그려내며 조화롭고 화목하며 생동감 넘치는 새해 모습을 보여준다.\n『장자·소요유』에는 “양뿔로 구만 리를 오를 수 있다”고 했습니다. 2027년 봄 축제 갈라의 메인 로고 \"\n계속되는 길조 패턴\n\"양의 뿔 모양을 본떠 문양이 뻗어 소용돌이치며 기세를 타고 힘차게 전진하는 것을 의미하며, 세 개의 양각 문양이 원형으로 연결되어 \"삼양개태\"를 표현하며 상서로운 구름과 끊임없는 축복이 연결되어 무한한 중국의 매력을 발산한다는 의미를 담고 있습니다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "eca28bf6bd66"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:09:06+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-098716ccd4",
-      "title": "[ET특징주] 펄어비스, 차기작 '도깨비' 플레이 영상 공개에도… 주가 14% 급락",
-      "title_ko": "[ET특징주] 펄어비스, 차기작 '도깨비' 플레이 영상 공개에도… 주가 14% 급락",
-      "summary": "게임사 펄어비스가 차기작 '도깨비(DokeV)'의 게임플레이 영상을 공개했으나, 출시까지 상당한 시간이 남았다는 점으로 인해 주가가 하락했다. 17일 오전 10시 57분 기준 펄어비스(263750) 주가는 전 거래일 대비 14.86% 하락한 2만 8350원에 거래되고 있다. 앞서 펄어비스는 전날 유튜브와 소셜미디어(SNS) 등을 통해 차기작 도깨비의 개발 현황 업데이트 영상을 공개했다. 펄어비스의 차기작 도깨비는 한국풍 배경으로 펼쳐지는 수집",
-      "summary_ko": "게임사 펄어비스가 차기작 '도깨비(DokeV)'의 게임플레이 영상을 공개했으나, 출시까지 상당한 시간이 남았다는 점으로 인해 주가가 하락했다. 17일 오전 10시 57분 기준 펄어비스(263750) 주가는 전 거래일 대비 14.86% 하락한 2만 8350원에 거래되고 있다. 앞서 펄어비스는 전날 유튜브와 소셜미디어(SNS) 등을 통해 차기작 도깨비의 개발 현황 업데이트 영상을 공개했다. 펄어비스의 차기작 도깨비는 한국풍 배경으로 펼쳐지는 수집",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "d0aea221e9e3"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:06:02+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-5d784e2087",
-      "title": "Castlevania: Belmont's Curse Update (Version 1.1.5) Out Now For Switch",
-      "title_ko": "Castlevania: Belmont's Curse 업데이트(버전 1.1.5)가 이제 Switch용으로 출시되었습니다.",
-      "summary": "Here's what's included.\nKonami has announced a new update for\nCastlevania: Belmont's Curse\non the Switch and other platforms. It will be available\nsoon\nfor Switch users.\nRead the\nfull article on nintendolife.com",
-      "summary_ko": "포함된 내용은 다음과 같습니다.\n코나미가 새로운 업데이트를 발표했습니다.\nCastlevania: 벨몬트의 저주\n스위치 및 기타 플랫폼에서. 이용 가능합니다\n곧\n스위치 사용자를 위한 것입니다.\n읽기\nnintendolife.com의 전체 기사",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "f762e6620416"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:05:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-8ca174f67e",
-      "title": "롯데이노베이트, 산업 특화 AI 통번역 플랫폼 출시…SaaS 사업 확대",
-      "title_ko": "롯데이노베이트, 산업 특화 AI 통번역 플랫폼 출시…SaaS 사업 확대",
-      "summary": "[지디넷코리아]롯데이노베이트가 건설 현장에서 축적한 인공지능(AI) 통번역 기술을 앞세워 산업 특화 AI 시장 공략에 나섰다.롯데이노베이트는 통합 AI 플랫폼 '아이멤버'의 기술력을 기반으로 산업 특화 AI 통번역 플랫폼을 서비스형 소프트웨어(SaaS) 형태로 출시했다고 17일 밝혔다.이번 플랫폼은 지난 6월 공개한 건설 현장용 AI 음성번역 에이전트를 고도화한 서비스다. 기업은 별도 시스템 구축 없이 구독 방식으로 서비스를 도입할 수 있다.롯데이노베이트는 롯데건설과 대우건설 현장에 AI 음성번역 기술을 적용하며 산업별 전문 용어에 대한 번역 역량을 축적해 왔다. AI 에이전트가 음성인식(STT) 결과를 산업별 용어에 맞춰 보정하고 번역 결과를 언어별로 다시 보정하는 방식으로 정확도를 높였다.산업별 전문 용어사전 구축에도 AI를 적용했다. 관리자가 한국어로 전문 용어를 입력하면 AI가 언어별 번역 초안을 자동으로 생성한다. 용어사전은 기업 전체 또...",
-      "summary_ko": "[지디넷코리아]롯데이노베이트가 건설 현장에서 축적한 인공지능(AI) 통번역 기술을 앞세워 산업 특화 AI 시장 공략에 나섰다.롯데이노베이트는 통합 AI 플랫폼 '아이멤버'의 기술력을 기반으로 산업 특화 AI 통번역 플랫폼을 서비스형 소프트웨어(SaaS) 형태로 출시했다고 17일 밝혔다.이번 플랫폼은 지난 6월 공개한 건설 현장용 AI 음성번역 에이전트를 고도화한 서비스다. 기업은 별도 시스템 구축 없이 구독 방식으로 서비스를 도입할 수 있다.롯데이노베이트는 롯데건설과 대우건설 현장에 AI 음성번역 기술을 적용하며 산업별 전문 용어에 대한 번역 역량을 축적해 왔다. AI 에이전트가 음성인식(STT) 결과를 산업별 용어에 맞춰 보정하고 번역 결과를 언어별로 다시 보정하는 방식으로 정확도를 높였다.산업별 전문 용어사전 구축에도 AI를 적용했다. 관리자가 한국어로 전문 용어를 입력하면 AI가 언어별 번역 초안을 자동으로 생성한다. 용어사전은 기업 전체 또...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "34fbc05fdb63"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T02:00:41+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-5ff45fed3a",
-      "title": "键盘 / 鼠标恐终结：OpenAI 发布 Skydive AI 后，罗技周二股价跌 3.75% 创 9 个月以来新低",
-      "title_ko": "키보드/마우스는 끝났을 수 있습니다: OpenAI가 Skydive AI를 출시한 후 Logitech 주가는 화요일에 3.75% 하락하여 9개월 만에 최저 수준으로 떨어졌습니다.",
-      "summary": "IT之家 12 月 17 日消息，科技媒体 TechCrunch 昨日（12 月 16 日）发布博文，指出 OpenAI 发布全新电脑交互功能 Skydive 之后，\n已冲击键盘、鼠标等传统外设产品，导致罗技公司股价于 12 月 15 日创下 9 个月（自 3 月 20 日）以来的收盘新低。\nSkydive 是 OpenAI 推出的电脑操控型 AI 智能体，可按指令接管电脑执行操作，官方称其默认模式速度最高提升 17 倍，最快模式提升 26 倍，每分钟点击超过 300 次。\n在官方定位中，Skydive 的负责人 Ari Weinstein 表示，团队把它看作键盘和鼠标的替代方案。在接受路透社采访时，\nOpenAI 首席执行官萨姆 · 奥尔特曼则把这次转变比作从键鼠走向多点触控。\n在交互逻辑方面，Skydive 如果大面积铺开，意味着用户不再需要逐字听写或逐步指定点击，只需描述目标，例如写邮件、网购或搭建网站，AI 就能代劳操作。\n在商业冲击方面，美国银行分析师迪迪埃 · 斯切马认为，\n这对罗技构成潜在的重大结构性挑战。\n罗技的业务长期依赖用户定...",
-      "summary_ko": "IT하우스는 12월 17일 기술 매체 테크크런치가 어제(12월 16일) 블로그 게시물을 게재하면서 OpenAI가 새로운 컴퓨터 상호작용 기능인 스카이다이브(Skydive)를 출시한 이후,\n이는 키보드 및 마우스와 같은 기존 주변 장치 제품에 영향을 미쳐 로지텍 주가가 12월 15일(3월 20일 이후) 9개월 만에 최저치를 기록했습니다.\nSkydive는 OpenAI가 출시한 컴퓨터 제어 AI 에이전트입니다. 지시에 따라 작업을 수행하기 위해 컴퓨터를 대신할 수 있습니다. 관계자에 따르면 기본 모드 속도는 최대 17배, 최고 속도 모드는 26배, 분당 300회 이상의 클릭이 가능하다고 한다.\n공식 발표에서 Skydive의 Ari Weinstein 대표는 팀이 이를 키보드와 마우스의 대안으로 보고 있다고 말했습니다. 로이터통신과의 인터뷰에서,\nOpenAI CEO인 Sam Altman은 키보드와 마우스에서 멀티터치로의 전환을 비교했습니다.\n상호 작용 논리 측면에서 Skydive가 대규모로 출시되면 사용자는 더 이상 단어 하나하나를 지시하거나 클릭을 단계별로 지정할 필요가 없음을 의미합니다. 이메일 쓰기, 온라인 쇼핑, 웹사이트 구축 등 목표를 설명하기만 하면 AI가 대신 해줄 수 있습니다.\n비즈니스 충격 측면에서 Bank of America 분석가 Didier Schema는 다음과 같이 믿습니다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release",
-        "review"
-      ],
-      "article_ids": [
-        "1e68cd386c7e"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:54:40+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-20ca15911d",
-      "title": "내년 공공SW 어디서 사나…'코나비'로 4447억원 수요 한눈에",
-      "title_ko": "내년 공공SW 어디서 사나…'코나비'로 4447억원 수요 한눈에",
-      "summary": "[지디넷코리아]내년 공공부문에서 구매할 상용 소프트웨어(SW)와 서비스형소프트웨어(SaaS) 예산이 4447억원 규모로 잠정 집계된 가운데, 어떤 기관이 어떤 제품을 언제 구매할지 한눈에 확인할 수 있는 포털이 주목받고 있다.17일 한국상용인공지능소프트웨어협회에 따르면 협회가 운영하는 대한민국 상용 AI·SW 정보 포털 '코나비(KONAVI)'에 2027년 공공SW 수요예보 예정 자료가 공개됐다.이번 자료는 오는 21일 열리는 '2027년 공공부문 SW·ICT장비·정보보호 수요예보 설명회'에 앞서 제공하는 임시 자료다. 코나비는 설명회 이후 보강된 자료가 공개되면 최종 내용을 추가 반영할 예정이다.현재 코나비에 공개된 2027년 상용SW·SaaS 구매계획 예산은 총 4447억원이다. 이 가운데 상용SW 구매가 4080억원으로 전체의 91.8%를 차지했고 SaaS 구매는 366억원으로 8.2%로 집계됐다.기관 유형별로는 지방자치단체가 1805억원으로...",
-      "summary_ko": "[지디넷코리아]내년 공공부문에서 구매할 상용 소프트웨어(SW)와 서비스형소프트웨어(SaaS) 예산이 4447억원 규모로 잠정 집계된 가운데, 어떤 기관이 어떤 제품을 언제 구매할지 한눈에 확인할 수 있는 포털이 주목받고 있다.17일 한국상용인공지능소프트웨어협회에 따르면 협회가 운영하는 대한민국 상용 AI·SW 정보 포털 '코나비(KONAVI)'에 2027년 공공SW 수요예보 예정 자료가 공개됐다.이번 자료는 오는 21일 열리는 '2027년 공공부문 SW·ICT장비·정보보호 수요예보 설명회'에 앞서 제공하는 임시 자료다. 코나비는 설명회 이후 보강된 자료가 공개되면 최종 내용을 추가 반영할 예정이다.현재 코나비에 공개된 2027년 상용SW·SaaS 구매계획 예산은 총 4447억원이다. 이 가운데 상용SW 구매가 4080억원으로 전체의 91.8%를 차지했고 SaaS 구매는 366억원으로 8.2%로 집계됐다.기관 유형별로는 지방자치단체가 1805억원으로...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "c67bf1b94da0"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:54:07+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-4f6be1e263",
-      "title": "[인터뷰] 같은 AI 써도 결과물 다른 이유…캔바 CPO가 꼽은 핵심 역량",
-      "title_ko": "[인터뷰] 같은 AI 써도 결과물 다른 이유…캔바 CPO가 꼽은 핵심 역량",
-      "summary": "[지디넷코리아]\"누구나 AI의 빠른 작업 속도를 원하지만 자신의 결과물이 AI로 만든 것처럼 보이기를 원하는 사람은 없습니다.\"캐머런 애덤스 캔바 공동창업자 겸 최고제품책임자(CPO)는 지디넷코리아와 인터뷰에서 인공지능(AI) 시대 창작 경쟁력을 좌우할 역량으로 미적 감각과 판단력, 스토리텔링 능력을 꼽았다.같은 AI로 프레젠테이션을 제작하더라도 어떤 자료를 참고하고 어떤 메시지를 앞세우느냐에 따라 결과물은 달라진다. AI가 제안한 여러 시안 가운데 청중에게 가장 효과적으로 메시지를 전달할 디자인을 고르고 부족한 부분을 다듬는 일도 사람 몫이다.생성형 AI 확산으로 콘텐츠 제작 문턱은 낮아졌다. 미국 여론조사기관 퓨리서치센터가 지난 14일 공개한 조사 결과에 따르면 챗GPT 출시 이후 게시된 영어 웹페이지 가운데 약 35%에서 AI가 글을 작성하거나 수정한 흔적이 발견됐다.반면 AI 콘텐츠에 피로감을 느끼는 소비자도 늘고 있다. 시장조사업체 가트너...",
-      "summary_ko": "[지디넷코리아]\"누구나 AI의 빠른 작업 속도를 원하지만 자신의 결과물이 AI로 만든 것처럼 보이기를 원하는 사람은 없습니다.\"캐머런 애덤스 캔바 공동창업자 겸 최고제품책임자(CPO)는 지디넷코리아와 인터뷰에서 인공지능(AI) 시대 창작 경쟁력을 좌우할 역량으로 미적 감각과 판단력, 스토리텔링 능력을 꼽았다.같은 AI로 프레젠테이션을 제작하더라도 어떤 자료를 참고하고 어떤 메시지를 앞세우느냐에 따라 결과물은 달라진다. AI가 제안한 여러 시안 가운데 청중에게 가장 효과적으로 메시지를 전달할 디자인을 고르고 부족한 부분을 다듬는 일도 사람 몫이다.생성형 AI 확산으로 콘텐츠 제작 문턱은 낮아졌다. 미국 여론조사기관 퓨리서치센터가 지난 14일 공개한 조사 결과에 따르면 챗GPT 출시 이후 게시된 영어 웹페이지 가운데 약 35%에서 AI가 글을 작성하거나 수정한 흔적이 발견됐다.반면 AI 콘텐츠에 피로감을 느끼는 소비자도 늘고 있다. 시장조사업체 가트너...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "619d69075fee"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:53:51+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-789380c84e",
-      "title": "OpenAI Skydive 刚发就被逆向：自己破解自己，30 分钟搓出“开源平替”",
-      "title_ko": "OpenAI Skydive는 출시되자마자 리버스 엔지니어링되었습니다. 직접 해킹하여 30분 안에 \"오픈소스 대체품\"을 만들어보세요.",
-      "summary": "Skydive：计算机操控被我解决了！\n一个新时代 —— 能实时听你说话、看你屏幕、替你操作电脑的 AI 智能体 —— 钢铁侠里贾维斯正在到来。\n社区：我将开源！\n就在昨儿，\nOpenAI 发布全新电脑操作 Agent Skydive\n刚爆火不到 24 小之际，复制忍者们就火速到达现场了：\n有老哥直接用 Skydive 自己逆向了 Skydive，\n花了 30 分钟就搓出一个完全开源的平替 —— Freefall\n！\n你说话还没说完，它看着屏幕就已经开始动手了。\n背后用\nAstra 6.3 和 Fable 5.2\n驱动，不仅全开源，还支持随便换任意模型。\n而且还不光这一款，更多的开源版\nSkydive\n还在不断涌现。\n比如，就有直接在名字上就给 OpenAI 原地「Open（打开）」的\nOpensky\n。\n它不仅逻辑跟 Skydive 一模一样，而且完全开放，能直接在\nMac、Windows 和 Linux\n三端跑起来。\n什么动动嘴帮你在网页上买东西、逛购物网站了；替你翻浏览器、接管整个桌面操作了，全都能搞定。\n乖乖，人 OpenAI 为了明年上...",
-      "summary_ko": "스카이다이브: 컴퓨터 제어는 제가 해결했습니다!\n새로운 시대 - 실시간으로 당신의 말을 듣고, 화면을 보고, 컴퓨터를 조작할 수 있는 AI 에이전트, 아이언맨의 자비스(Jarvis)가 온다.\n커뮤니티: 소스를 공개하겠습니다!\n바로 어제,\nOpenAI, 새로운 컴퓨터 작업 Agent Skydive 출시\n인기를 얻은 지 24시간도 채 지나지 않아 복제 닌자가 현장에 빠르게 도착했습니다.\n스카이다이브를 직접 활용하여 스카이다이브 자신을 리버스엔지니어링한 형제가 있습니다.\n완전한 오픈소스 대체품을 만드는 데 30분이 걸렸습니다. - Freefall\n!\n말이 끝나기도 전에 화면을 보며 행동을 하기 시작했습니다.\n뒤에서 사용\n아스트라 6.3 및 페이블 5.2\n드라이버는 완전한 오픈 소스일 뿐만 아니라 원하는 대로 모든 모델 변경을 지원합니다.\n그리고 이것뿐만 아니라 더 많은 오픈 소스 버전이 있습니다\n스카이다이빙\n아직도 떠오르고 있습니다.\n예를 들어 OpenAI 이름에 \"Open\"을 직접 붙이는 방법이 있습니다.\n오픈스카이\n.\n그 논리는 Skydive와 정확히 동일할 뿐만 아니라 완전히 개방적이며 다음에서 직접 사용할 수 있습니다.\n맥, 윈도우, 리눅스\n세 개의 끝이 실행됩니다.\nDongzui는 웹에서 물건을 구매하고 쇼핑 웹사이트를 방문하는 데 어떻게 도움을 줄 수 있나요? 당신을 위해 브라우저를 켜고 전체를 장악하십시오 ...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "5c0b9dedfffd"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:28:39+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-f20ba5132e",
-      "title": "わずか20秒でパンが焼ける出力1万2000Wの超強力トースターを自作してみた結果",
-      "title_ko": "불과 20초만에 빵이 굽는 출력 1만2000W의 초강력 토스터를 자작해 본 결과",
-      "summary": "一般的な家庭用トースターの10倍以上という、とんでもない出力を備えた「1万2000Wの超強力トースター」を自作した猛者が現れました。パンをわずか数十秒で焼き上げることを目指して製作されたこのトースターで、実際に食パンを焼く実験の一部始終が公開されています。\n続きを読む...",
-      "summary_ko": "일반적인 가정용 토스터의 10배 이상이라고 하는, 터무니없는 출력을 갖춘 「1만 2000W의 초강력 토스터」를 자작한 맹자가 나타났습니다. 빵을 불과 수십초만에 구워내는 것을 목표로 제작된 이 토스터로, 실제로 식빵을 구워내는 실험의 일부 시종이 공개되고 있습니다.\n더 읽기 ...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "0227c4e627ab"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T23:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-b810c5cca8",
-      "title": "Four States Sue OpenAI, Anthropic and More Over 'Catastrophic' AI Risks",
-      "title_ko": "4개 주, '치명적인' AI 위험에 대해 OpenAI, Anthropic 등을 고소",
-      "summary": "Attorneys general in Rhode Island, New Mexico, Kentucky, and New Hampshire\ntoday sued\nAnthropic, OpenAI, Meta, Google, and other AI companies over frontier AI models. Apple is not named in the lawsuit.\nThe states want to stop the training and release of high-risk AI models until companies can show that they're \"reasonably safe.\" They're also asking for independent oversight requirements, disclosure of safety incidents, whistleblower protections, and limits on using AI to lead...",
-      "summary_ko": "로드아일랜드, 뉴멕시코, 켄터키, 뉴햄프셔의 법무장관\n오늘 고소했다\nAnthropic, OpenAI, Meta, Google 및 기타 AI 회사가 최첨단 AI 모델을 운영하고 있습니다. 소송에서 애플의 이름은 언급되지 않았다.\n주정부는 기업이 \"합리적으로 안전하다\"는 것을 보여줄 때까지 고위험 AI 모델의 교육 및 출시를 중단하기를 원합니다. 그들은 또한 독립적인 감독 요구 사항, 안전 사고 공개, 내부 고발자 보호 등을 요구하고 있습니다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "348a85602040"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T22:01:38+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 56,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-714b5b1974",
-      "title": "Even Apple can’t make ‘health age’ a good idea",
-      "title_ko": "애플도 '건강나이'를 좋은 생각으로 만들 수는 없다",
-      "summary": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for 2026. We'll be back with a special CES issue on January 8th. Opt in for Optimizer here. Last week, […]",
-      "summary_ko": "이것은 당신의 인생을 바꿀 것이라고 맹세하는 최신 기즈모와 묘약을 분석하고 논의하는 Verge 수석 리뷰어 Victoria Song이 보내는 주간 뉴스레터인 Optimizer입니다. 2026년 마지막 옵티마이저입니다. 1월 8일 CES 특집호로 찾아뵙겠습니다. 여기에서 Optimizer를 선택하세요. 지난주, […]",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "review",
         "user_issue"
       ],
       "article_ids": [
-        "1f0fcb43f1e4"
+        "f48cb765c588"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T18:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T22:44:08+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 57,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-0c883438b6",
+      "title": "明天考研首日：教育部呼吁广大考生诚信考试，强调严防利用 AI 大模型实施作弊",
+      "title_ko": "내일은 대학원 입시 첫날이다. 교육부는 수험생들에게 정직하게 시험을 치를 것을 당부하고 대형 AI 모델을 활용해 부정행위를 엄격히 예방할 것을 강조하고 있다.",
+      "summary": "IT之家 12 月 18 日消息，2027 年全国硕士研究生招生考试将于 2026 年 12 月 19 日至 20 日举行。教育部会同国家教育统一考试工作部际联席会议各成员单位，召开研考安全工作视频会议、印发专项工作文件，全面动员部署考试安全工作，指导各地全面落实安全责任、落细工作举措，建强考试安防体系，\n加强对智能作弊设备检测，严防利用 AI 大模型实施作弊\n，加强宣传报道、政策解读、信息公开，做好考生服务，强化突发事件应急处置，提前防范化解安全风险，坚决守好考试安全、公平底线。目前，全国研考各项工作准备就绪。\nIT之家从教育部公告获悉，教育部提醒，全国硕士研究生招生考试是法律规定的国家考试。广大考生要严格遵守考规考纪，主动接受身份验证核查、安全检查和随身物品检查，\n不携带智能手机、智能手表、智能眼镜等违禁物品进入考场\n，不得代替他人或者让他人代替自己参加考试，不参与涉考违法犯罪活动。\n图源：Pexels\n对考试中违反考试管理规定和考场纪律，影响考试公平、公正的考生，一律按《中华人民共和国刑法》《中华人民共和国教育法》《最高人民法院、最高人民检...",
+      "summary_ko": "아이티하우스는 12월 18일 2027년 국가석사학위 입시시험이 2026년 12월 19일부터 20일까지 개최된다고 밝혔다. 교육부는 전국교육통합시험 부처간 합동회의의 모든 구성원 단위와 함께 시험 안전 업무에 관한 화상회의를 개최하고 특별 업무 문서를 발행하며 시험 안전 업무를 전면 동원 및 전개하고 모든 지자체가 안전 책임을 완수하도록 지도하고 세부적인 업무 조치를 시행하며 강력한 시험 보안을 구축했다. 시스템.\n지능형 부정 행위 장치 탐지를 강화하고 대규모 AI 모델을 사용하여 부정 행위를 저지르는 것을 엄격히 방지합니다.\n, 홍보보고, 정책 해석, 정보 공개 강화, 응시자에게 좋은 서비스 제공, 비상 대응 강화, 안전 위험 사전 예방 및 해결, 시험 안전 및 공정성의 최종선을 단호하게 유지합니다. 현재 국가 연구 및 심사를 위한 모든 작업이 준비되었습니다.\n아이티홈은 교육부가 석사학위 입학시험이 법률로 규정된 국가시험임을 상기시켰다는 교육부의 발표를 통해 알게 됐다. 응시자는 시험 규정 및 규율을 엄격히 준수해야 하며, 신원 확인, 보안 검색, 개인 소지품 검사에 적극적으로 응해야 합니다.\n스마트폰, 스마트워치, 스마트 안경 등 금지 물품을 시험장에 반입하지 마세요.\n, 다른 사람을 대신하여 시험에 응시하거나 다른 사람이 대신하여 시험에 응시하도록 허용해서는 안 되며, 시험과 관련된 불법 또는 범죄 행위에 참여해서는 안 됩니다.\n이미지 출처: Pexels\n시험 중 시험 관리 규정 및 시험장 규율을 위반하고 시험의 공정성에 영향을 미치는 응시자는 \"중화인민공화국...\"에 따라 처벌됩니다.",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "7f16a757e5cb"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T01:33:55+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 56,
@@ -1212,38 +1183,11 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-b247325b01",
-      "title": "Epic says court-ordered sampling revealed Apple withheld key financial documents",
-      "title_ko": "Epic은 법원 명령에 따라 샘플링을 통해 Apple이 주요 재무 문서를 공개하지 않은 것으로 밝혀졌습니다.",
-      "summary": "Following a court order that required Apple to turn over a sample of documents it had deemed irrelevant to the case, Epic Games says its review uncovered hundreds of records that Apple had deliberately withheld. Here are the details.\nmore…",
-      "summary_ko": "Apple이 사건과 관련이 없다고 판단한 샘플 문서를 넘겨야 한다는 법원 명령에 따라 Epic Games는 검토 결과 Apple이 의도적으로 공개하지 않은 수백 건의 기록을 발견했다고 밝혔습니다. 자세한 내용은 다음과 같습니다.\n더…",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "review"
-      ],
-      "article_ids": [
-        "e001b52de9d6"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T20:41:20+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 55,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-beaf22618e",
-      "title": "X Money expands to free accounts in the US with Apple Pay support",
-      "title_ko": "X Money, Apple Pay 지원으로 미국 내 무료 계정으로 확장",
-      "summary": "X announced today that X Money is now available to all US users. That includes folks who don’t pay for X.\nmore…",
-      "summary_ko": "X는 오늘 모든 미국 사용자가 X Money를 사용할 수 있다고 발표했습니다. 여기에는 X 비용을 지불하지 않는 사람들도 포함됩니다.\n더…",
+      "id": "iss-3114405a77",
+      "title": "蔚来预告全新 ET5T 座舱细节：冰箱彩电大沙发齐上阵，还加上了手套箱",
+      "title_ko": "Weilai는 냉장고, 컬러 TV, 대형 소파, 글로브박스 등 새로운 ET5T 조종석의 세부 사항을 미리 보여줍니다.",
+      "summary": "IT之家 12 月 18 日消息，今天上午，蔚来公布了一组全新 ET5T 的座舱预告图，详细地展示了整体布局和部分配置。\n从图片来看，新车前排座椅支持完全放倒，可与后排座椅组成一张“大床”；车顶配有可旋转吸顶屏，中央扶手后方则是车载冷暖箱，上方的控制屏显示，其温域可达-10℃ 至 55℃。\n其他配置方面，此次新增的还包括后排独立化妆镜、手套箱等。\n先前的预告显示，新车将采用全新样式的扁形方向盘和橙色缝线座椅，主驾座椅还将支持零重力功能。车内多处配备氛围灯带，还搭载一块横贯整个中控台的细长形“天际屏”。\n车门饰板上，还可看到座椅调节按钮、门板氛围灯和镂空面板音响，集成发光件更显豪华质感。不仅如此，后排座椅还有望支持靠背、坐垫调节。\n据IT之家了解，全新 ET5T 将于 12 月 19 日举办的 2026 NIO Day 发布并开启预定，2027 年 3 月开启试驾，4 月正式交付。\n相关阅读：\n《\n后天见：蔚来马麟称全新 ET5T 轴距比前代长 162 毫米，转弯半径却更小\n》\n《\n蔚来公布全新 ET5T 座舱预告：主驾零重力座椅、天际屏、氛围灯上...",
+      "summary_ko": "IT House는 12월 18일 오늘 아침 NIO가 전체 레이아웃과 일부 구성을 자세히 보여주는 새로운 ET5T 조종석의 미리보기 이미지 세트를 공개했다고 보도했습니다.\n사진을 보면 새 차의 앞좌석은 완전히 접혀 뒷좌석과 함께 '큰 침대'를 형성할 수 있다. 지붕에는 회전 가능한 천장 스크린이 장착되어 있으며 중앙 팔걸이 뒤에는 차량에 장착된 냉난방 박스가 있습니다. 위의 제어 화면에서는 온도 범위가 -10℃ ~ 55℃에 도달할 수 있음을 보여줍니다.\n다른 구성 측면에서는 후면 독립 화장 거울, 글로브 박스 등이 새로 추가되었습니다.\n이전 미리보기에서는 새 차가 새로운 스타일의 플랫 스티어링 휠과 주황색 스티치 시트를 사용하고 운전석도 무중력 기능을 지원할 것으로 나타났습니다. 자동차에는 여러 곳에 주변 조명 스트립이 장착되어 있으며, 센터 콘솔 전체에 걸쳐 있는 가느다란 \"스카이 스크린\"도 장착되어 있습니다.\n도어 트림에서도 시트 조절 버튼을 볼 수 있으며, 도어 패널 앰비언트 라이트와 할로우 패널 스피커, 일체형 발광 부품이 고급스러운 느낌을 더해줍니다. 뿐만 아니라 뒷좌석도 등받이와 시트 쿠션 조절을 지원할 것으로 예상된다.\nIT하우스에 따르면 신형 ET5T는 12월 19일 개최되는 2026 NIO 데이에서 출시 및 사전예약이 이뤄질 예정이다. 테스트 드라이브는 2027년 3월 시작되며 정식 배송은 4월부터 시작될 예정이다.\n관련 자료:\n《\n내일 모레 뵙겠습니다: NIO Malin은 신형 ET5T의 휠베이스가 이전 모델보다 162mm 더 길지만 회전 반경은 더 작다고 말합니다.\n》\n《\n니오 씨...",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
@@ -1251,105 +1195,26 @@
         "product_release"
       ],
       "article_ids": [
-        "4fd0a5c94470"
+        "b322c29565a2"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T20:19:34+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T00:57:48+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
-      "importance_score": 55,
+      "importance_score": 56,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-449a76a063",
-      "title": "Honor Magic9 Pro Max Lucky Red launches in China with a photography kit",
-      "title_ko": "Honor Magic9 Pro Max Lucky Red가 사진 키트와 함께 중국에서 출시됩니다.",
-      "summary": "Earlier this month, we reported that the Honor Magic9 Pro Max was getting a new color called Lucky Red. Today, Honor officially launched this New Year limited edition at its Global Creator Festival in Shenzhen, and it also revealed the price and sale date.\nThe Lucky Red version has a red body with what Honor describes as a velvet-like texture, and the color covers the back panel, the frame, and the camera module, including the lens ring. It joins the existing Shadow Black, Gl...",
-      "summary_ko": "이달 초 우리는 Honor Magic9 Pro Max에 Lucky Red라는 새로운 색상이 출시된다고 보고했습니다. 오늘 Honor는 심천에서 열린 Global Creator Festival에서 이 새해 한정판을 공식 출시했으며 가격과 판매 날짜도 공개했습니다.\nLucky Red 버전은 Honor가 벨벳 같은 질감이라고 표현한 빨간색 본체를 가지고 있으며 색상은 렌즈 링을 포함하여 후면 패널, 프레임, 카메라 모듈을 덮습니다. 합류한다...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement",
-        "product_release"
-      ],
-      "article_ids": [
-        "7bd740f76932"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T17:51:03+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 55,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-984e8b11bb",
-      "title": "Claude has a new way to give you fewer logins to remember",
-      "title_ko": "Claude는 기억해야 할 로그인 횟수를 줄이는 새로운 방법을 제공합니다.",
-      "summary": "Anthropic just announced Sign in with Claude, a new login option for third-party plugins, apps, and websites.\nmore…",
-      "summary_ko": "Anthropic은 방금 타사 플러그인, 앱 및 웹사이트를 위한 새로운 로그인 옵션인 Sign in with Claude를 발표했습니다.\n더…",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "288f81cae512"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T16:59:25+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 55,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-af3bab7799",
-      "title": "Apple Shutting Down Its Last Remaining Customer Support Forums",
-      "title_ko": "Apple, 마지막 남은 고객 지원 포럼 종료",
-      "summary": "Apple has announced that the\nFrench\nand\nGerman\nversions of its Support Community discussion forums for customer-to-customer tech support will be removed on December 18. The final posts were on December 10. Apple already\nremoved the forums in English\nand other languages last month. If you visit\ndiscussions.apple.com\n, you will be redirected to the main Apple Support page.\nTag:\nApple Support Communities\nThis article, \"\nApple Shutting Down Its Last Remaining Customer Support For...",
-      "summary_ko": "애플은 다음과 같이 발표했다.\n프랑스어\n그리고\n독일어\n고객 간 기술 지원을 위한 지원 커뮤니티 토론 포럼 버전은 12월 18일에 제거될 예정입니다. 최종 게시물은 12월 10일에 게시되었습니다. Apple은 이미\n영어 포럼을 제거했습니다\n지난달에는 다른 언어도 포함되었습니다. 방문하시면\nDiscussions.apple.com\n을 클릭하면 기본 Apple 지원 페이지로 리디렉션됩니다.\n태그:\nApple 지원 커뮤니티\n이 기사는 \"\n애플, 마지막 서비스 종료…",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "product_announcement"
-      ],
-      "article_ids": [
-        "f8908e4138f6"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T16:33:49+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 55,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-220ba52e18",
-      "title": "Where is CarPlay Ultra?",
-      "title_ko": "CarPlay Ultra는 어디에 있나요?",
-      "summary": "In May 2025, Apple\nlaunched CarPlay Ultra\n, the long-awaited next-generation version of CarPlay that it\nfirst previewed in 2022\n. Heading into 2027, though, CarPlay Ultra is still\nlimited to select Aston Martin vehicles\nwith six-figure price tags.\nIn a\npress release\nlast year, Apple said \"many\" other vehicle brands around the world planned to offer CarPlay Ultra, including Hyundai, Kia, and Genesis. Yet, more than a year and a half has gone by since that announcement, and the...",
-      "summary_ko": "2025년 5월, 애플은\nCarPlay Ultra 출시\n, 오랫동안 기다려온 CarPlay의 차세대 버전입니다.\n2022년에 처음으로 미리 공개됨\n. 2027년에도 CarPlay Ultra는 여전히\n일부 Aston Martin 차량으로 제한됨\n여섯 자리 가격표가 붙어 있습니다.\n에서\n보도 자료\n지난해 애플은 현대, 기아, 제네시스 등 전 세계의 \"많은\" 자동차 브랜드가 CarPlay Ultra를 제공할 계획이라고 밝혔습니다. 그런데 벌써 1년 반이 넘게 지났네요...",
+      "id": "iss-f3222ecf09",
+      "title": "特斯拉上架 Roadster 主题卫衣，袖子印有“会飞的跑车”腾空图案",
+      "title_ko": "Tesla는 소매에 \"하늘을 나는 스포츠카\" 패턴이 인쇄된 로드스터 테마의 스웨트셔츠를 출시했습니다.",
+      "summary": "IT之家 12 月 18 日消息，特斯拉官方商店昨日（12 月 17 日）上架名为 Roadster Launch Hoodie 的全新连帽卫衣，以特斯拉新一代 Roadster 跑车的发布为主题，售价 95 美元\n（IT之家注：现汇率约合 637.7 元人民币）\n。\n该连帽卫衣正面印有 Roadster 字样，\n袖子上印有 Roadster 腾空飞跃的图案。\n官方商品页称其采用 68% 棉与 32% 聚酯纤维的绒面面料，并建议搭配 Roadster 帽子。特斯拉官方商店的服饰类目还有 Roadster 帽子，售价 40 美元\n（现汇率约合 268.5 元人民币）\n。\nIT之家查询特斯拉中国官方商店，暂未发现这款主题的连帽卫衣。\n特斯拉第二代 Roadster 于 2026 年 10 月 15 日在 SpaceX 位于得州麦格雷戈的测试基地亮相。车辆借助与 SpaceX 联合开发的冷气推进器和多模式吸力系统，在现场完成了短暂腾空、翻转和飞越其他车辆等动作。",
+      "summary_ko": "IT House는 Tesla의 공식 매장이 어제(12월 17일) Tesla의 차세대 로드스터 스포츠카 출시를 테마로 한 Roadster Launch Hoody라는 새로운 후드 티셔츠를 출시했으며 가격은 95달러라고 보도했습니다.\n(IT하우스 참고: 현재 환율은 약 637.7위안)\n.\n이 후드 스웨트셔츠는 앞면에 Roadster 프린트가 있습니다.\n소매에는 공중으로 도약하는 로드스터가 그려져 있습니다.\n공식 상품 페이지에는 면 68%, 폴리에스터 스웨이드 32% 원단으로 제작됐다고 적혀 있으며, 로드스터 모자와 함께 매치하는 것을 추천한다. 공식 Tesla 매장 의류 카테고리에는 40달러에 판매되는 Roadster 모자도 포함되어 있습니다.\n(현재 환율은 약 268.5위안)\n.\nIT House는 공식 Tesla China 매장을 조사한 결과 이 ​​주제의 후드 스웨트셔츠를 찾지 못했습니다.\nTesla의 2세대 로드스터는 2026년 10월 15일 텍사스주 맥그리거에 있는 SpaceX 테스트 시설에서 공개되었습니다. SpaceX와 공동으로 개발한 냉기 추진기와 다중 모드 흡입 시스템을 사용하여 차량은 잠깐 동안 솟아 오르고 뒤집어 현장의 다른 차량 위로 날아갔습니다.",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
@@ -1358,14 +1223,198 @@
         "technology_trend"
       ],
       "article_ids": [
-        "407117612e0b"
+        "3f866f01970c"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T15:28:30+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T00:49:14+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 56,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-707bd16929",
+      "title": "SSDは1年後に半額になる？筆者は「そこまでは落ちない」に賭ける。メモリは高止まり",
+      "title_ko": "SSD는 1년 후에 반액이 되는가? 필자는 「거기까지는 떨어지지 않는다」에 베팅한다. 메모리는 고정지",
+      "summary": "11月頭にこんな記事を書かせていただいたわけだが、早くも最新版を、という依頼を編集部からいただいた。というのも、まずAI需要を牽引してきたNVIDIAというか、そのNVIDIAを導いてきたジェンスン・フアン氏の騒ぎが発生した。しかもこのタイミングで同社による中国への迂回輸出なども報じられるようになり、果てには四半期報告書の提出遅延やら、過去の年次報告書に載せた監査法人PwCの内部統制監査報告書や経営陣による開示統制の評価を、NVIDIA自身が「もはや依拠すべきではない」と判断するなど、社内の混乱はまだ収まったとはいいがたい。",
+      "summary_ko": "11월머리에 이런 기사를 써 주신 셈이지만, 빨리 최신판을, 라고 하는 의뢰를 편집부로부터 받았다. 라고 하는 것도, 우선 AI 수요를 견인해 온 NVIDIA라고 할까, 그 NVIDIA를 이끌어 온 젠슨 후안씨의 소란이 발생했다. 게다가 이 타이밍에 동사에 의한 중국에의 우회 수출등도 보도되게 되어, 결국에는 분기 보고서의 제출 지연이나, 과거의 연차 보고서에 실린 감사 법인 PwC의 내부 통제 감사 보고서나 경영진에 의한 공개 통제의 평가를, NVIDIA 자신이 「이제 의거하지 않는다」라고 판단한다.",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "493cfbba70b8"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T00:35:39+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 56,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-43c5d166d7",
+      "title": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
+      "title_ko": "마이크론, 美에 첫 HBM 패키징 팹 구축…33.5조 투자",
+      "summary": "[지디넷코리아]마이크론이 미국 뉴욕주 마시 지역에 현지 첫 최첨단 패키징 시설을 건설한다. 투자 규모는 250억 달러(약 33조 5000억원)로, 고대역폭메모리(HBM) 패키징에 주력할 예정이다. 마이크론은 17일(현지시간) 공식 뉴스룸에서 이 같은 내용의 투자 계획을 공개했다.마이크론은 \"해당 부지에 최첨단 패키징 연구개발(R&D) 및 대량 생산을 위한 클린룸을 마련할 것\"이라며 \"미래 HBM 제품을 위한 투자\"라고 설명했다.또한 마이크론은 부지 인근 울프스피드의 기존 팹에 오는 2028년까지 패키징 R&D 및 시생산 라인을 설립할 계획이다. 마이크론과 울프스피드 차세대 HBM 소재 및 패키징 공정 적용을 위한 공동 개발 프로그램을 진행한다. 이번 투자로 마이크론은 미국에 총 2500억 달러(약 335조원) 이상을 투자하게 됐다. 앞서 마이크론은 뉴욕주 클레이 지역에 최대 4개의 최첨단 D램 팹, 아이다호주 보이시에 팹 2곳, 버지니아주 매너서스...",
+      "summary_ko": "[지디넷코리아]마이크론이 미국 뉴욕주 마시 지역에 현지 첫 최첨단 패키징 시설을 건설한다. 투자 규모는 250억 달러(약 33조 5000억원)로, 고대역폭메모리(HBM) 패키징에 주력할 예정이다. 마이크론은 17일(현지시간) 공식 뉴스룸에서 이 같은 내용의 투자 계획을 공개했다.마이크론은 \"해당 부지에 최첨단 패키징 연구개발(R&D) 및 대량 생산을 위한 클린룸을 마련할 것\"이라며 \"미래 HBM 제품을 위한 투자\"라고 설명했다.또한 마이크론은 부지 인근 울프스피드의 기존 팹에 오는 2028년까지 패키징 R&D 및 시생산 라인을 설립할 계획이다. 마이크론과 울프스피드 차세대 HBM 소재 및 패키징 공정 적용을 위한 공동 개발 프로그램을 진행한다. 이번 투자로 마이크론은 미국에 총 2500억 달러(약 335조원) 이상을 투자하게 됐다. 앞서 마이크론은 뉴욕주 클레이 지역에 최대 4개의 최첨단 D램 팹, 아이다호주 보이시에 팹 2곳, 버지니아주 매너서스...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement",
+        "technology_trend"
+      ],
+      "article_ids": [
+        "5333f5a256e0"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T23:17:40+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 56,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-e7d48d4107",
+      "title": "Dreame drops out of CES 2027 amid signs of financial trouble",
+      "title_ko": "Dreame은 재정 문제로 인해 CES 2027에서 탈락합니다",
+      "summary": "At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which has much grander aspirations, confirmed it has pulled out of the show, despite publicizing its attendance […]",
+      "summary_ko": "올해 CES에서 Dreame 홍보 담당자는 회사가 CES 2027 계약을 막 체결했으며 CES 역사상 가장 큰 부스를 갖게 될 것이라고 말했습니다. 11개월이 빨리 지나고, 훨씬 더 큰 포부를 갖고 있는 로봇 청소기 회사는 참석 사실을 공개했음에도 불구하고 쇼에서 철수했음을 확인했습니다. [...]",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "6aab6fefa3c6"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T23:05:35+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 56,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-828dcb44e7",
+      "title": "Netflix will stream the World Cup in 2030 and 2034",
+      "title_ko": "넷플릭스는 2030년과 2034년에 월드컵을 스트리밍할 예정이다.",
+      "summary": "Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part of the deal, all 104 matches of both World Cups will stream on Netflix on […]",
+      "summary_ko": "Netflix는 다음 두 월드컵의 공식 개최지입니다. 회사는 오늘 2030년과 2034년 남자 월드컵 경기에 대해 미국 내 영어 및 스페인어 독점 방송권을 획득했다고 발표했습니다. 이번 계약의 일환으로 두 월드컵의 104경기 전체가 넷플릭스를 통해 스트리밍됩니다. […]",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "9a378f6de5a3"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T23:04:20+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 56,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-3c7fbcaef1",
+      "title": "Apple TV just had its biggest year yet: Here’s what you might have missed",
+      "title_ko": "Apple TV는 역대 최고의 한 해를 보냈습니다. 여러분이 놓쳤을 수도 있는 내용은 다음과 같습니다.",
+      "summary": "With 57 premieres across new movies, new shows, and new seasons of returning favorites, Apple TV had one of its busiest years since its launch in 2019. Here’s everything that premiered on the service this year.\nmore…",
+      "summary_ko": "새로운 영화, 새로운 프로그램, 다시 돌아온 인기작의 새로운 시즌 등 57회 프리미어를 통해 Apple TV는 2019년 출시 이후 가장 바쁜 한 해를 보냈습니다. 올해 서비스에 처음으로 공개된 모든 내용은 다음과 같습니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement",
+        "product_release"
+      ],
+      "article_ids": [
+        "5f07b81884c2"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T22:38:11+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 56,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-b7c3425bfc",
+      "title": "Congress found a guy they’re madder at than Jensen Huang",
+      "title_ko": "의회는 Jensen Huang보다 더 화가 난 남자를 찾았습니다",
+      "summary": "Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with \"LFG\" energy. But over three hours, his attempt to redirect blame for the suspected smuggling of advanced Nvidia chips into China mostly fell flat. Senators on both sides of the aisle questioned his fitness for the job, […]",
+      "summary_ko": "Howard Lutnick 상무장관은 \"LFG\" 에너지를 가지고 회의적이고 종종 공개적으로 경멸하는 초당파 상원의원 패널과 대결했습니다. 그러나 3시간이 넘도록 고급 Nvidia 칩을 중국으로 밀수한 혐의에 대한 책임을 전가하려는 그의 시도는 대부분 실패했습니다. 양측의 상원 의원들은 그의 직업 적합성에 의문을 제기했습니다. [...]",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "cc695370a2ed"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T21:56:23+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 56,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-fd5d93e613",
+      "title": "Meta opens up the voice behind Muse to other apps",
+      "title_ko": "Meta는 Muse의 목소리를 다른 앱에 공개합니다.",
+      "summary": "Meta announced today that developers can now use the same speech-to-speech model in their own apps.\nmore…",
+      "summary_ko": "Meta는 오늘 개발자가 이제 자신의 앱에서 동일한 음성-음성 모델을 사용할 수 있다고 발표했습니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "20281abfe890"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T18:24:51+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 55,
@@ -1373,10 +1422,168 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-43abb12cfd",
-      "title": "Apple Home Collection: All LG Accessories Now Available",
+      "id": "iss-7742b2fcd1",
+      "title": "2026's Best Farm Sim Will Get New Scares & Characters In DLC Next Spring",
+      "title_ko": "2026년 최고의 농장 심이 내년 봄 DLC에서 새로운 공포와 캐릭터를 얻을 예정입니다",
+      "summary": "Tilled to the bone.\nNippon Ichi's\nVillage in the Shade\nhas been a hit for the Japanese developers, and the success will continue next year as the spooky farm sim will be getting some DLC.\nAnnounced during a\nlivestream\n, 'Invasive Species' will be launching in Spring 2027 worldwide (thanks\nGematsu\n!) and adds a brand new character to Kagatsu Village — Haruchika, a tourist from the city.\nRead the\nfull article on nintendolife.com",
+      "summary_ko": "뼈까지 경작했습니다.\n일본 이치의\n그늘의 마을\n일본 개발자들에게 큰 인기를 얻었으며, 으스스한 농장 시뮬레이션에 DLC가 추가될 예정이므로 내년에도 성공은 계속될 것입니다.\n동안 발표됨\n실시간 스트리밍\n, '침입종'은 2027년 봄 전세계 출시 예정입니다.\n게마츠\n!) 그리고 카가츠 마을에 도시에서 온 관광객인 하루치카라는 새로운 캐릭터를 추가합니다.\n읽기\nnintendolife.com의 전체 기사",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement",
+        "product_release"
+      ],
+      "article_ids": [
+        "d33b675572b9"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T17:45:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 55,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-426b246fd3",
+      "title": "Galaxy Watch sleep apnea detection put to the test in year-long Stanford study",
+      "title_ko": "갤럭시 워치 수면 무호흡증 감지 기능은 1년 동안 진행된 스탠포드 연구에서 테스트되었습니다.",
+      "summary": "Samsung today announced the results of a clinical study led by Stanford Medicine and supported by the company. The study found that the Galaxy Watch's Sleep Apnea feature detected signs of moderate-to-severe sleep apnea in about 94% of affected participants. Samsung says the 94% figure represents clinical sensitivity compared to standard in-lab polysomnography (PSG), not overall diagnostic accuracy.\nThe study ran for 12 months starting in December 2024 and included 152 partic...",
+      "summary_ko": "삼성전자는 오늘 스탠포드 의과대학이 주도하고 회사가 지원하는 임상 연구 결과를 발표했습니다. 연구에 따르면 갤럭시 워치의 수면 무호흡증 기능은 영향을 받은 참가자의 약 94%에서 중등도에서 심각한 수면 무호흡증의 징후를 감지한 것으로 나타났습니다. 삼성은 94% 수치가 전반적인 진단 정확도가 아니라 표준 실험실 내 수면다원검사(PSG)와 비교한 임상 민감도를 나타낸다고 말합니다.\n이 연구는 12월부터 12개월 동안 진행되었습니다.",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement",
+        "review"
+      ],
+      "article_ids": [
+        "b75bfcb7fb02"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T16:31:01+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 55,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-d8e08f4ee5",
+      "title": "\"We Can't Thank You Enough\" - Queen's Domain Speeds Past Yet Another Sales Milestone",
+      "title_ko": "\"충분히 감사할 수가 없습니다\" - Queen's Domain이 또 다른 판매 이정표를 빠르게 돌파했습니다.",
+      "summary": "The Queen's Gambit.\nQueen's Domain\nhas to be one of the biggest surprises of the year. This first-person\nKing's Field\n-like from developer Freshly Baked burst onto the scene in late October, and the chatter surrounding it hasn't died down since.\nSo, it seems only right that its sales are on the up and up. The dev proudly announced a whopping 300,000 sales in its first few weeks, but with a month and a half under its belt, the game has now shifted over\n500,000\n.\nRead the\nfull...",
+      "summary_ko": "여왕의 계략.\n여왕의 도메인\n올해의 가장 큰 놀라움 중 하나 여야합니다. 이 일인칭\n킹스 필드\n-개발자 Freshly Baked가 10월 말에 갑자기 등장했고, 그 이후로 주변의 떠들썩한 이야기가 줄어들지 않았습니다.\n따라서 매출이 계속해서 증가하고 있는 것은 당연한 일인 것 같습니다. 개발자는 처음 몇 주 동안 무려 300,000개의 판매량을 자랑스럽게 발표했지만, 한 달 반이 지나자 게임은 이제 바뀌었습니다...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "7c9a58ed966d"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T15:30:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 55,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-485d6907c6",
+      "title": "개보위 기술포럼, 올해 어떤 성과를...3개 분과 보고회 개최",
+      "title_ko": "개보위 기술포럼, 올해 어떤 성과를...3개 분과 보고회 개최",
+      "summary": "[지디넷코리아]개인정보보호위원회(개인정보위)는 17일 서울 서초구 엘타워에서 제4기 '개인정보 기술포럼(의장 장항배 중앙대 교수)' 총회와 성과보고회를 개최했다.기술포럼은 급격히 변화하는 기술환경 속에서 개인정보 보호와 안전한 활용을 위해 개인정보 보호 강화기술(PET) 발굴 및 활용방안, 기술 표준화 등을 산·학·연 전문가들이 모여 논의하는 협력체다. 2022년 9월 제1기가 출범했다. 이후 개인정보 보호‧활용 기술 생태계 조성에 중추적인 역할을 수행하고 있다.PET(Privacy Enhancing Technology, 개인정보 보호 강화기술)는 가명·익명처리 기술, 합성데이터 등 다양한 개인정보 보호 기술을 통칭한다.이번 제4기 기술포럼(’26.4.~’27.12)의 ’2026년 성과보고회에서는 올해 주요 활동을 돌아보며 성과를 점검 및 공유하고 2027년 운영방향을 논의했다.올해 제4기 기술포럼은 급격히 변화하는 기술 환경에 대응하기 위해 공개...",
+      "summary_ko": "[지디넷코리아]개인정보보호위원회(개인정보위)는 17일 서울 서초구 엘타워에서 제4기 '개인정보 기술포럼(의장 장항배 중앙대 교수)' 총회와 성과보고회를 개최했다.기술포럼은 급격히 변화하는 기술환경 속에서 개인정보 보호와 안전한 활용을 위해 개인정보 보호 강화기술(PET) 발굴 및 활용방안, 기술 표준화 등을 산·학·연 전문가들이 모여 논의하는 협력체다. 2022년 9월 제1기가 출범했다. 이후 개인정보 보호‧활용 기술 생태계 조성에 중추적인 역할을 수행하고 있다.PET(Privacy Enhancing Technology, 개인정보 보호 강화기술)는 가명·익명처리 기술, 합성데이터 등 다양한 개인정보 보호 기술을 통칭한다.이번 제4기 기술포럼(’26.4.~’27.12)의 ’2026년 성과보고회에서는 올해 주요 활동을 돌아보며 성과를 점검 및 공유하고 2027년 운영방향을 논의했다.올해 제4기 기술포럼은 급격히 변화하는 기술 환경에 대응하기 위해 공개...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "8d7fdb880967"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T14:25:14+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 55,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-0a8adb0839",
+      "title": "네이버시리즈, 연말 인기작 무료 공개…'전독시' 외전부터 '약한영웅'까지",
+      "title_ko": "네이버시리즈, 연말 인기작 무료 공개…'전독시' 외전부터 '약한영웅'까지",
+      "summary": "[지디넷코리아]네이버시리즈가 연말을 맞아 인기 웹소설과 웹툰을 무료로 감상할 수 있는 기회를 마련했다. 웹소설 '전지적 독자 시점' 외전 100화를 무료로 공개하고 웹툰 '약한영웅'과 '고수'는 전 회차 무료 감상 혜택을 제공한다.네이버시리즈는 오는 25일부터 31일까지 '전지적 독자 시점' 웹소설 외전 최종장 연재 재개를 기념해 외전 100화를 무료로 선보인다. 30일부터 내년 1월5일까지는 '화산귀환' 특별 외전을 읽은 독자에게 쿠키를 지급한다.인기 웹툰을 무료로 감상할 수 있는 '시리즈 슈퍼위크'도 이어진다. 드라마로 제작된 '약한영웅'은 오는 21일부터 25일까지, 무협 웹툰 '고수'는 28일부터 내년 1월1일까지 전 회차 무료 대여 혜택을 제공한다. 대여 이용권은 발급 후 24시간 동안 사용할 수 있다.일본 인기 만화 단행본도 행사 대상에 포함됐다. 오는 18일부터 31일까지 진행되는 연말 결산 이벤트에서는 '원피스', '슬램덩크', '나...",
+      "summary_ko": "[지디넷코리아]네이버시리즈가 연말을 맞아 인기 웹소설과 웹툰을 무료로 감상할 수 있는 기회를 마련했다. 웹소설 '전지적 독자 시점' 외전 100화를 무료로 공개하고 웹툰 '약한영웅'과 '고수'는 전 회차 무료 감상 혜택을 제공한다.네이버시리즈는 오는 25일부터 31일까지 '전지적 독자 시점' 웹소설 외전 최종장 연재 재개를 기념해 외전 100화를 무료로 선보인다. 30일부터 내년 1월5일까지는 '화산귀환' 특별 외전을 읽은 독자에게 쿠키를 지급한다.인기 웹툰을 무료로 감상할 수 있는 '시리즈 슈퍼위크'도 이어진다. 드라마로 제작된 '약한영웅'은 오는 21일부터 25일까지, 무협 웹툰 '고수'는 28일부터 내년 1월1일까지 전 회차 무료 대여 혜택을 제공한다. 대여 이용권은 발급 후 24시간 동안 사용할 수 있다.일본 인기 만화 단행본도 행사 대상에 포함됐다. 오는 18일부터 31일까지 진행되는 연말 결산 이벤트에서는 '원피스', '슬램덩크', '나...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "967668e0f5ec"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T13:05:01+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 55,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-289bf8e603",
+      "title": "한화, 자체 개발중인 발사체 HLV-1 2031년까지 29기 쏘나",
+      "title_ko": "한화, 자체 개발중인 발사체 HLV-1 2031년까지 29기 쏘나",
+      "summary": "[지디넷코리아]한화에어로스페이스가 오는 2031년까지 자체 개발 중인 발사체 HLV-1을 총 31기(비행모델 2기 포함) 발사할 계획인 것으로 파악돼 비상한 관심을 끌었다.오승호 한화에어로스페이스 발사체연구센터장은 17일 대전 유성구 대전컨벤션센터에서 열린 '제1회 대한민국 우주수송 콘퍼런스'에서 UHR SAR(초고해상도 합성개구레이더) 우주수송 계획과 함께 이 같은 내용을 공개했다.발사체 개발 목표는 그룹사 캡티브 위성 수요 대응 및 글로벌 소형위성 발사 서비스가 가능한 1톤급 2단형 소모성 발사체로 2028년 4분기 초도비행에 들어갈 계획이다.한화는 이미 25톤급 엔진 개발에 성공했다.오 센터장이 밝힌 HLV-1 연도별 상용 발사 서비스 계획에 따르면 우선 국내 발사장에서는 2028년 2기의 비행시험모델(FM)을 발사한다. 이후 2029년 2기, 2030과 2031년 각각 4기를 발사할 계획이다.해외 발사장을 이용한 발사 계획도 있다. 2029...",
+      "summary_ko": "[지디넷코리아]한화에어로스페이스가 오는 2031년까지 자체 개발 중인 발사체 HLV-1을 총 31기(비행모델 2기 포함) 발사할 계획인 것으로 파악돼 비상한 관심을 끌었다.오승호 한화에어로스페이스 발사체연구센터장은 17일 대전 유성구 대전컨벤션센터에서 열린 '제1회 대한민국 우주수송 콘퍼런스'에서 UHR SAR(초고해상도 합성개구레이더) 우주수송 계획과 함께 이 같은 내용을 공개했다.발사체 개발 목표는 그룹사 캡티브 위성 수요 대응 및 글로벌 소형위성 발사 서비스가 가능한 1톤급 2단형 소모성 발사체로 2028년 4분기 초도비행에 들어갈 계획이다.한화는 이미 25톤급 엔진 개발에 성공했다.오 센터장이 밝힌 HLV-1 연도별 상용 발사 서비스 계획에 따르면 우선 국내 발사장에서는 2028년 2기의 비행시험모델(FM)을 발사한다. 이후 2029년 2기, 2030과 2031년 각각 4기를 발사할 계획이다.해외 발사장을 이용한 발사 계획도 있다. 2029...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "product_announcement"
+      ],
+      "article_ids": [
+        "9681b878f1ca"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T12:24:56+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 55,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-dedbe11546",
+      "title": "vivo V80 FE launched in India",
       "title_ko": null,
-      "summary": "Following a\ngradual rollout\nover the past month, Apple today\nannounced\nthat all of LG's smart home accessories in the\nApple Home Collection\nare now available for purchase on Apple.com, in the Apple Store app, and at Apple Stores in the U.S. and Canada.\nNotably, this means LG's Smart Deadbolt Lock is now available with Essence Graphite and Essence Silver color options. U.S. pricing is set at $349.95.\nThree of LG's accessories in the Apple Home Collection are also available in...",
+      "summary": "The vivo V80 FE, unveiled earlier this month, debuted in India today. It comes in Canyon Red, Mist Green, and Space Black, with two memory configurations - 8GB/128GB and 8GB/256GB - priced at INR52,999 and INR59,999, respectively.\nvivo V80 FE's color options\nThe vivo V80 FE will go on sale in India starting December 23 through vivo's Indian website, Flipkart, Amazon.in, and partner retail stores. It is also available for pre-booking.\nThe vivo V80 FE is powered by the Dimensit...",
       "summary_ko": null,
       "product_ids": [],
       "topic_ids": [],
@@ -1385,14 +1592,14 @@
         "product_release"
       ],
       "article_ids": [
-        "a4f6b6226da1"
+        "31d02d088c43"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T14:57:30+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T11:19:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 55,
@@ -1400,25 +1607,25 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-9c7b5f296e",
-      "title": "Apple Strikes $8.5 Billion US-Made Memory Deal for Future Modems",
-      "title_ko": null,
-      "summary": "Apple's future 5G modems will feature memory manufactured in the United States under a new $8.5 billion deal with Micron, the two companies\ntoday announced\n.\nMicron will begin manufacturing LPDDR5X memory for Apple at its plant in Manassas, Virginia, in 2028. Production is expected to continue into the next decade. Apple CEO John Ternus said:\nApple is committed to building an end-to-end silicon supply chain in America, as part of our $600 billion U.S. commitment. While memory...",
-      "summary_ko": null,
+      "id": "iss-b53746aa70",
+      "title": "AIDC 생산유발효과 87%가 지역에...연간 6.8조원",
+      "title_ko": "AIDC 생산유발효과 87%가 지역에...연간 6.8조원",
+      "summary": "[지디넷코리아]1기가와트(GW) 규모의 AI 데이터센터가 가동되면 생산유발효과의 87% 가량이 유치 지역에 남는다는 분석이 나왔다.한순구 연세대 경제학과 교수는 17일 국회서 열린 토론회에서 윤영진 한양대 교수와 공동 연구한 결과를 공개하며 “AIDC 운영 단계에서는 건설 단계보다 지역에 미치는 효과가 더 컸다”며 “발생하는 경제적 효과의 86~87%가 해당 지역에 남는 것으로 분석됐다”고 밝혔다.이를테면 건설비 22조 8000억원이 들어가는 1GW급 AIDC 한 곳을 지을 때 생산유발효과는 35조 7000억원, 부가가치 유발효과는 14조 2000억원, 세수 유발효과는 2조 5100억원이다.완공 뒤에는 매년 생산 6조 8000억원, 부가가치 3조 8000억원, 세수 4200억원, 고용 5673명의 유발효과가 이어진다.울산에 지으면 동남권에 돌아가는 생산유발효과 비중이 건설 단계 54.34%에서 운영 단계 87.2%로 뛴다. 강원 동해 역시 강원권...",
+      "summary_ko": "[지디넷코리아]1기가와트(GW) 규모의 AI 데이터센터가 가동되면 생산유발효과의 87% 가량이 유치 지역에 남는다는 분석이 나왔다.한순구 연세대 경제학과 교수는 17일 국회서 열린 토론회에서 윤영진 한양대 교수와 공동 연구한 결과를 공개하며 “AIDC 운영 단계에서는 건설 단계보다 지역에 미치는 효과가 더 컸다”며 “발생하는 경제적 효과의 86~87%가 해당 지역에 남는 것으로 분석됐다”고 밝혔다.이를테면 건설비 22조 8000억원이 들어가는 1GW급 AIDC 한 곳을 지을 때 생산유발효과는 35조 7000억원, 부가가치 유발효과는 14조 2000억원, 세수 유발효과는 2조 5100억원이다.완공 뒤에는 매년 생산 6조 8000억원, 부가가치 3조 8000억원, 세수 4200억원, 고용 5673명의 유발효과가 이어진다.울산에 지으면 동남권에 돌아가는 생산유발효과 비중이 건설 단계 54.34%에서 운영 단계 87.2%로 뛴다. 강원 동해 역시 강원권...",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
         "product_announcement"
       ],
       "article_ids": [
-        "02552003447f"
+        "b8071d2e023c"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T14:43:44+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T10:45:18+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 55,
@@ -1426,10 +1633,10 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-78bba65147",
-      "title": "The Motorola Signature 27 is now available in India",
+      "id": "iss-aa2bbddf72",
+      "title": "The Next Two 'Trails' Remakes Have Been Announced",
       "title_ko": null,
-      "summary": "The Motorola Signature 27 announced its entry into the Indian market a week ago and now it has arrived. Unlike the model sold in Germany, this version has the full 7,000mAh battery capacity.\nMotorola Signature 27 in Coal Smoke\nMotorola Signature 27 in Capulet Olive\nThe phone is available from Motorola.in and Flipkart. It should also be sold by Reliance Digital and leading retail stores in the country soon. There are two memory tiers to choose from, 12/256GB and 16/512GB, and...",
+      "summary": "Falcom punch.\nAt its recent shareholder meeting, Falcom president Toshihiro Kondo\nconfirmed\nthat the studio's 'Trails' remake series is being treated to another two entries (thanks,\nGematsu\n).\nThe Legend of Heroes: Trails in the Sky the 3rd\nand\nThe Legend of Heroes: Trails from Zero\nare the next two titles getting the remake treatment. We still don't have any idea of a release date, platforms, or official remake titles at the moment, but hey, they're coming!\nRead the\nfull art...",
       "summary_ko": null,
       "product_ids": [],
       "topic_ids": [],
@@ -1438,14 +1645,14 @@
         "product_release"
       ],
       "article_ids": [
-        "74e9f7d4df55"
+        "944b126a3ede"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T10:11:02+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T10:15:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 55,
@@ -1453,25 +1660,25 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-f681bfac2b",
-      "title": "1bit量子化版DeepSeek-V4.1-Flash-1214は64GBメモリで動作",
-      "title_ko": "1bit 양자화판 DeepSeek-V4.1-Flash-1214는 64GB 메모리로 동작",
-      "summary": "64GBメモリのマシンでも実行できる「DeepSeek-V4.1-Flash-1214」の量子化モデルが登場した。Unslothが12月15日に公開したオープンウェイト(モデルの重み)のモデルで、メモリとストレージの併用によりメモリ使用量を抑えている。GGUF版モデルはHugging Faceから入手できる。ライセンスはMITライセンスで、無償で利用でき、商用利用も可能となっている。",
-      "summary_ko": "64GB 메모리의 머신에서도 실행할 수 있는 「DeepSeek-V4.1-Flash-1214」의 양자화 모델이 등장했다. Unsloth가 12월 15일 공개한 오픈 웨이트(모델의 가중치) 모델로 메모리와 스토리지의 병용으로 메모리 사용량을 억제하고 있다. GGUF 버전 모델은 Hugging Face에서 구할 수 있습니다. 라이센스는 MIT 라이센스로, 무상으로 이용할 수 있어 상용 이용도 가능해지고 있다.",
+      "id": "iss-f81f14488a",
+      "title": "Samsung will invest up to $96 billion more to set up chip factories in the US",
+      "title_ko": null,
+      "summary": "Samsung has announced that it will drastically expand its US semiconductor manufacturing capacity by building three additional chip fabrication plants in Texas. The company is raising its investment in the state from an earlier pledge of $37 billion to up to $133 billion. Plans to set up three additional advanced chip factories in the US […]",
+      "summary_ko": null,
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
         "product_announcement"
       ],
       "article_ids": [
-        "a31d042f7ee3"
+        "2e91b4ce0895"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T09:46:17+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T09:40:09+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "B",
       "confidence_status": "unconfirmed",
       "importance_score": 55,
@@ -1479,25 +1686,85 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-db0be98b36",
-      "title": "맥도날드 치이카와 해피밀 2차도 벌써 '되팔이' 시작",
-      "title_ko": "맥도날드 치이카와 해피밀 2차도 벌써 '되팔이' 시작",
-      "summary": "[지디넷코리아]한국맥도날드가 일본 인기 캐릭터 ‘치이카와’ 해피밀 토이 2차 판매부터 구매 수량을 1인당 4세트로 제한했지만 판매 시작 직후부터 중고거래 플랫폼에 관련 상품이 매물로 등장했다. 한국맥도날드는 매장 혼잡을 줄이고 더 많은 소비자에게 구매 기회를 제공하기 위해 구매 수량과 주문 방식을 제한했다. 다만 1차 판매 대비 물량 증감 여부와 구매 수량을 4세트로 정한 구체적인 기준은 공개하지 않았다.17일 유통업계에 따르면 한국맥도날드는 이날 오전 7시부터 치이카와 해피밀 토이 2차 판매를 시작했다. 이번 판매 상품은 토끼(우사기), 하늘다람쥐(모몽가), 시사, 헌책방 등 총 4종이다.앞서 한국맥도날드는 지난 10일 오전 4시부터 별도의 구매 수량 제한 없이 1차 상품을 판매했다. 일부 매장에서 판매 시작 직후 준비 물량이 소진됐으며 사회관계망서비스(SNS)에서는 고객 4명이 한 매장에 입고된 상품 100개를 모두 구매했다는 주장도 제기됐다....",
-      "summary_ko": "[지디넷코리아]한국맥도날드가 일본 인기 캐릭터 ‘치이카와’ 해피밀 토이 2차 판매부터 구매 수량을 1인당 4세트로 제한했지만 판매 시작 직후부터 중고거래 플랫폼에 관련 상품이 매물로 등장했다. 한국맥도날드는 매장 혼잡을 줄이고 더 많은 소비자에게 구매 기회를 제공하기 위해 구매 수량과 주문 방식을 제한했다. 다만 1차 판매 대비 물량 증감 여부와 구매 수량을 4세트로 정한 구체적인 기준은 공개하지 않았다.17일 유통업계에 따르면 한국맥도날드는 이날 오전 7시부터 치이카와 해피밀 토이 2차 판매를 시작했다. 이번 판매 상품은 토끼(우사기), 하늘다람쥐(모몽가), 시사, 헌책방 등 총 4종이다.앞서 한국맥도날드는 지난 10일 오전 4시부터 별도의 구매 수량 제한 없이 1차 상품을 판매했다. 일부 매장에서 판매 시작 직후 준비 물량이 소진됐으며 사회관계망서비스(SNS)에서는 고객 4명이 한 매장에 입고된 상품 100개를 모두 구매했다는 주장도 제기됐다....",
+      "id": "iss-6179a367fe",
+      "title": "Apple turns to Micron for American-made memory",
+      "title_ko": null,
+      "summary": "Apple and Micron have announced a set of strategic agreements that expand their long-standing partnership, centered on American-made memory for the in-house 5G cellular modems in future Apple products.\nThe partnership covers approximately $8.5 billion in direct financial commitments, which provide for memory purchases from Micron's facility in Manassas, Virginia. The memory will be built on Micron's 1-alpha process technology, marking the first production of LPDDR5X in the Un...",
+      "summary_ko": null,
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
         "product_announcement"
       ],
       "article_ids": [
-        "1f7b3441d23e"
+        "355d85215553"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:47:26+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T06:04:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 55,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-3457b21a57",
+      "title": "Valve 发布 SteamOS 3.10.3 预览版：内核升级 Linux 7.3，增强多款第三方掌机兼容性",
+      "title_ko": "Valve, SteamOS 3.10.3 미리보기 출시: 커널을 Linux 7.3으로 업그레이드하여 여러 타사 휴대용 콘솔과의 호환성 향상",
+      "summary": "IT之家 12 月 18 日消息，Valve 面向 Steam Deck 预览（Preview）通道推送了 SteamOS 3.10.3 系统更新，该版本属于 SteamOS 3.10 系列的早期测试构建，包含尚未正式发布的新功能与改动，用户可在「设置 > 系统 > 系统更新通道」中手动切换至预览通道获取。\nValve 提醒，预览版本可能存在意料之外的 Bug 或稳定性问题，若遇故障可通过 SteamOS 官方问题反馈通道提交报告，更新日志仅为内容概览，可能未覆盖自上一个 SteamOS 3.9 稳定版以来的全部改动。\nSteamOS 3.10.3 通用修复\n在开启 IOMMU 的 AMD APU 设备上优化 GPU 性能，涵盖联想 Legion Go 2 掌机\n改进游戏模式下对第三方浮层的支持，例如新版 Discord 浮层\n新增对微星 MSI Claw A8 内置麦克风的支持\n修复《我的世界》等部分游戏转动视角时出现的渲染损坏问题\n修复《Once Human》EULA 提示等部分游戏弹窗无法正常显示的问题\n修复特定缩放模式下出现的 1 像素边...",
+      "summary_ko": "IT House는 12월 18일 Valve가 SteamOS 3.10.3 시스템 업데이트를 Steam Deck Preview 채널에 푸시했다고 보고했습니다. 이 버전은 SteamOS 3.10 시리즈의 초기 테스트 빌드이며 아직 공식적으로 출시되지 않은 새로운 기능과 변경 사항이 포함되어 있습니다. 사용자는 \"설정 > 시스템 > 시스템 업데이트 채널\"에서 미리보기 채널로 수동으로 전환하여 얻을 수 있습니다.\nValve에서는 미리보기 버전에 예상치 못한 버그나 안정성 문제가 있을 수 있음을 알려드립니다. 문제가 발생하면 공식 SteamOS 문제 피드백 채널을 통해 보고서를 제출할 수 있습니다. 업데이트 로그는 콘텐츠의 개요일 뿐이며 이전 SteamOS 3.9 안정 버전 이후의 모든 변경 사항을 포함하지 않을 수도 있습니다.\nSteamOS 3.10.3 일반 수정 사항\nLenovo Legion Go 2 휴대용 콘솔을 포함하여 IOMMU가 활성화된 AMD APU 장치에서 GPU 성능 최적화\n새로운 Discord 오버레이와 같은 게임 모드의 타사 오버레이에 대한 지원이 향상되었습니다.\nMSI Claw A8 내장 마이크에 대한 지원이 추가되었습니다.\n'마인크래프트' 등 일부 게임에서 시점을 돌릴 때 발생하는 렌더링 손상 문제를 수정했습니다.\n\"Once Human\" EULA 프롬프트 및 기타 게임에 대한 수정...",
+      "product_ids": [
+        "bazzite-umpc"
+      ],
+      "topic_ids": [
+        "handheld-umpc"
+      ],
+      "event_types": [
+        "firmware_stable",
+        "leak",
+        "product_release",
+        "user_issue"
+      ],
+      "article_ids": [
+        "af2c8d3e9911"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T01:21:03+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "C",
+      "confidence_status": "unconfirmed",
+      "importance_score": 54,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-899a047cbc",
+      "title": "开发者推出 reflex2warp 项目，任何支持 DLSS 的 DX12 单机游戏都有机会用上英伟达 Reflex 2 Frame Warp 功能",
+      "title_ko": "개발자는 reverse2warp 프로젝트를 시작하고 DLSS를 지원하는 모든 DX12 독립형 게임은 NVIDIA의 Reflex 2 Frame Warp 기능을 사용할 수 있는 기회를 갖게 됩니다.",
+      "summary": "IT之家 12 月 18 日消息，据外媒 TweakTown 报道，开发者 JeanueOW 推出 reflex2warp 项目，旨在借助 ReShade 将英伟达 Reflex 2 的 DLL 文件加载到任意 DX12 游戏中，再通过 DLL 接入游戏的 NGX 会话，从而让任何支持 DLSS 的 DX12 单机游戏都有机会运行英伟达 Reflex 2 的 Frame Warp 功能。\n公开信息显示，英伟达 Reflex 2 的 Frame Warp 功能原理受到异步重投影技术启发，能够根据最新记录的鼠标输入，实时调整摄像机视角。\n作为参考，传统渲染流程中，GPU 在完成画面渲染后才会将图像输出至显示器，而 Frame Warp 可以在 GPU 渲染完成后进一步修正画面视角，使最终显示的内容尽可能匹配玩家最新的操作，从而减少输入延迟。\n开发者强调，相应项目优先从 Streamline 或 DLSS 读取相机矩阵。在兼容的虚幻引擎 4 游戏里，还可以从着色器使用的视图常量中获取相机。缺少矩阵时，请手动设置视野，并用 F9 校准鼠标。关闭帧生成后，...",
+      "summary_ko": "IT House는 12월 18일 외신 TweakTown에 따르면 개발자 JeanueOW가 ReShade를 사용하여 NVIDIA Reflex 2의 DLL 파일을 DX12 게임에 로드한 다음 DLL을 통해 게임의 NGX 세션에 액세스하여 DLSS를 지원하는 모든 DX12 독립형 게임에서 NVIDIA Reflex 2의 프레임 워프 기능을 실행할 수 있도록 하는 것을 목표로 하는 Reflex2warp 프로젝트를 시작했다고 보도했습니다.\n공개 정보에 따르면 NVIDIA Reflex 2의 프레임 워프 기능 원리는 비동기 재투영 기술에서 영감을 얻었으며 최근 기록된 마우스 입력을 기반으로 실시간으로 카메라 관점을 조정할 수 있습니다.\n참고로 기존 렌더링 프로세스에서는 GPU가 화면 렌더링을 완료한 후에만 이미지를 모니터에 출력합니다. 프레임 워프는 GPU 렌더링이 완료된 후 화면 원근을 추가로 수정하여 최종 표시되는 콘텐츠가 플레이어의 최신 작업과 최대한 일치하도록 하여 입력 대기 시간을 줄입니다.\n개발자들은 해당 프로젝트가 Streamline 또는 DLSS에서 카메라 매트릭스를 읽는 것을 우선시한다는 점을 강조합니다. 호환되는 Unreal Engine 4 게임에서는 셰이더가 사용하는 뷰 상수로부터 카메라를 얻을 수도 있습니다. 부족...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "leak",
+        "product_announcement"
+      ],
+      "article_ids": [
+        "426685612ed8"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T01:22:44+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
       "importance_score": 53,
@@ -1505,28 +1772,27 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-18cb25ccd9",
-      "title": "Huawei's Nova 17 SE tipped to pack a massive 10,000mAh battery",
-      "title_ko": "화웨이의 노바 17 SE는 10,000mAh의 대용량 배터리를 탑재할 것으로 예상됩니다.",
-      "summary": "New details about Huawei's upcoming Nova 17 series have surfaced online. A leak suggests that the lineup will consist of three models. Huawei recently launched the Nova 16 SE in China and unveiled the Nova 16s Pro and Nova 16s for global markets.\nAccording to tipster Fixed Focus Digital, the Huawei Nova 17 series will launch in China in January 2027. The lineup is said to include the standard Nova 17, the Nova 17 SE, and a wide-screen model.\nThe Nova 16 SE has an 8,500mAh bat...",
-      "summary_ko": "Huawei의 다가오는 Nova 17 시리즈에 대한 새로운 세부 정보가 온라인에 나타났습니다. 유출된 내용에 따르면 라인업은 세 가지 모델로 구성될 것으로 보입니다. Huawei는 최근 중국에서 Nova 16 SE를 출시했으며 글로벌 시장을 위해 Nova 16s Pro 및 Nova 16s를 공개했습니다.\n정보 제공자 고정 포커스 디지털(Fixed Focus Digital)에 따르면 화웨이 노바 17 시리즈는 2027년 1월 중국에서 출시될 예정이다. 라인업에는 표준 노바 17과 노바 17 SE, 와이드 스크린 모델이 포함된 것으로 전해진다.\n그만큼...",
+      "id": "iss-a5f89cc85c",
+      "title": "知情人士称吉利确实正与沃尔沃洽谈欧洲工厂产能合作，预计很快公告",
+      "title_ko": "이 문제에 정통한 소식통은 지리가 실제로 볼보와 유럽 공장 생산 협력에 관해 협상 중이며 곧 발표할 것으로 예상된다고 말했습니다.",
+      "summary": "IT之家 12 月 18 日消息，蓝鲸汽车 17 日晚间援引知情人士消息称，\n吉利确实正与沃尔沃洽谈欧洲工厂产能合作，\n预计很快将发公告。\n知情人士透露，这属于吉利在欧洲落地本地化生产战略的一部分。“吉利的出海战略，一直就是合作共赢，后续\n利用欧洲合作伙伴的产能，可以快速导入产品\n，也没有重大的初期投资，风险较小。”\n消息称沃尔沃比利时工厂主要生产 CMA 架构车型，此举将有助于吉利后续加快在当地导入新车。目前，吉利旗下多款车型采用 CMA 架构打造，导入的产品预计将包括银河、中国星等系列。\n公开资料显示，CMA 基础模块架构由沃尔沃主导、吉利与沃尔沃联合开发。除了沃尔沃旗下车型，吉利中国星系列、领克旗下部分车型等也基于这一架构或其衍生架构打造。\n知情人士认为，后续随着\n西班牙瓦伦西亚工厂\n和\n比利时根特工厂\n的布局，吉利在欧洲市场的发展将更加稳健，也能更好应对当地政策变化。\n据IT之家此前报道，16 日的消息称，吉利汽车正在与沃尔沃汽车谈判，双方计划就沃尔沃汽车比利时根特工厂、中国成都工厂的生产业务展开协同。当地时间 12 月 15 日，沃尔沃...",
+      "summary_ko": "IT하우스는 대왕고래모터스가 17일 저녁 해당 사안에 정통한 관계자의 말을 인용해 18일 보도했다.\nGeely는 실제로 유럽 공장 생산 능력에 관해 볼보와 협력을 논의하고 있습니다.\n곧 발표가 나올 것으로 예상됩니다.\n이 문제에 정통한 사람들에 따르면 이는 Geely의 유럽 현지화 생산 전략의 일부입니다. “Geely의 해외 전략은 항상 상생 협력이었습니다.\n유럽 파트너의 생산능력을 활용하여 신속한 제품 출시\n, 큰 초기 투자가 없으며 위험이 적습니다. \"\n볼보의 벨기에 공장은 주로 CMA 아키텍처 모델을 생산하는 것으로 전해지고 있으며, 이번 움직임은 Geely가 현지에서 신차 도입을 가속화하는 데 도움이 될 것입니다. 현재 Geely의 모델 중 다수가 CMA 아키텍처를 사용하여 제작되고 있으며 수입 제품에는 Galaxy, China Star 및 기타 시리즈가 포함될 것으로 예상됩니다.\n공개 정보에 따르면 CMA 기본 모듈 아키텍처는 볼보가 주도하고 Geely와 볼보가 공동 개발한 것으로 나타났습니다. Volvo의 모델 외에도 Geely의 China Star 시리즈 및 일부 Lynk & Co 모델도 이 아키텍처 또는 그 파생물을 기반으로 제작되었습니다.\n이 문제에 대해 잘 아는 사람들은 후속 조치가 있을 것이라고 믿습니다.\n스페인 발렌시아 공장\n그리고\n벨기에 겐트 공장\n레이아웃을 통해 Geely의 유럽 시장에서의 발전은 더욱 안정적이 될 것이며 현지 정책 변화에 더 잘 대응할 수 있을 것입니다.\n앞서 IT하우스의 보도에 따르면 16일 뉴스에 따르면 지리자동차가 볼보자동차와 협상을 벌이고 있으며, 양사는 벨기에와 중국 청두에 볼보자동차의 겐트 공장을 설립할 계획이라고 전했다.",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
-        "leak",
         "product_announcement",
         "product_release",
         "rumor"
       ],
       "article_ids": [
-        "970b85d93431"
+        "1989dd3c1742"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T00:11:02+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T00:30:55+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
       "importance_score": 53,
@@ -1534,161 +1800,82 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-ee374819de",
-      "title": "Apple Store Employees Say Vision Pro 'Feels Like a Dead Product'",
-      "title_ko": "Apple Store 직원은 Vision Pro가 '죽은 제품처럼 느껴진다'고 말합니다.",
-      "summary": "Most Apple Stores in the U.S. no longer let customers purchase a Vision Pro for in-store pickup, according to a report from\nBloomberg\nthat suggests the future of the $3,699 headset is in jeopardy.\nOnly a few retail locations offer the Vision Pro for in-store pickup, and not until February. Supplies for walk-in purchases are also dwindling, and employees told\nBloomberg\nthat in-store interest is low, speculating that Apple could stop sales when supplies run out.\nApple retail em...",
-      "summary_ko": "미국 내 대부분의 Apple Store에서는 고객이 매장 내 픽업을 위해 Vision Pro를 구매할 수 없도록 더 이상 허용하지 않습니다.\n블룸버그\n이는 3,699달러짜리 헤드셋의 미래가 위험에 처해 있음을 의미합니다.\n소수의 소매점에서만 매장 내 픽업을 위해 Vision Pro를 제공하며 2월까지는 제공되지 않습니다. 오프라인 구매를 위한 물품도 줄어들고 있으며 직원들은 이렇게 말했습니다.\n블룸버그\n매장 내 관심도가 낮고, 애플이 저녁이 되면 판매를 중단할 수도 있다고 추측하고 있습니다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "user_issue"
-      ],
-      "article_ids": [
-        "b96b15419c79"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T18:49:55+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "C",
-      "confidence_status": "unconfirmed",
-      "importance_score": 53,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-e26f1cec03",
-      "title": "Apple Vision Pro now nearly impossible to buy without long wait",
-      "title_ko": "Apple Vision Pro는 이제 오랜 기다림 없이는 구매가 거의 불가능합니다.",
-      "summary": "A new report\nfrom\nBloomberg\nsays that Apple is scaling back Vision Pro sales amid little consumer demand.\nBloomberg’s\nchecks\nfound that only three of Apple’s 269 US stores, in California, Illinois and New Jersey, offered the headset for in-store pickup. Even at those locations, pickup wasn’t available until February. If you order from Apple’s website for home delivery, the company is quoting delivery dates of late January and early February.\nmore…",
-      "summary_ko": "새로운 보고서\n에서\n블룸버그\nApple은 소비자 수요가 거의 없는 가운데 Vision Pro 판매를 축소하고 있다고 말합니다.\n블룸버그의\n수표\n조사 결과, 미국 내 269개 Apple 매장 중 캘리포니아, 일리노이, 뉴저지의 3개 매장에서만 매장 내 픽업용 헤드셋을 제공한 것으로 나타났습니다. 해당 위치에서도 2월까지는 픽업이 불가능했습니다. Apple 웹사이트에서 택배를 주문하면 회사에서는 1월 말과 2월 초의 배송 날짜를 제시하고 있습니다.\n더...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "user_issue"
-      ],
-      "article_ids": [
-        "1ce1653da667"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T18:37:47+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "C",
-      "confidence_status": "unconfirmed",
-      "importance_score": 53,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-0580c1cf2a",
-      "title": "Report Claims Geoff Keighley Almost Pulled Star Wars: KOTOR Remake From The Game Awards",
-      "title_ko": "보고서는 Geoff Keighley가 The Game Awards에서 Star Wars: KOTOR 리메이크를 거의 끌어낼 뻔했다고 주장합니다.",
-      "summary": "A previous leak nearly derailed it.\nA new report from\nBloomberg\nclaims that Geoff Keighley almost pulled the trailer for\nStar Wars: Knights of the Old Republic Remake\nfrom The Game Awards after it leaked ahead of time.\nThe game was reportedly meant to be the big finale for the show ahead of the Game of the Year announcement, but various assets – including the trailer itself – leaked online ahead of time. According to those familiar with the matter, Keighley informed Saber Int...",
-      "summary_ko": "이전 누출로 인해 거의 탈선했습니다.\n의 새로운 보고서\n블룸버그\nGeoff Keighley가 트레일러를 거의 끌 뻔했다고 주장합니다.\n스타워즈: 구공화국 기사단 리메이크\nThe Game Awards에서 사전 유출된 후입니다.\n이 게임은 올해의 게임 발표를 앞두고 쇼의 가장 큰 피날레가 될 예정이었던 것으로 알려졌으나 예고편 자체를 포함한 다양한 자산이 사전에 온라인으로 유출되었습니다. 매트에 익숙한 사람들에 따르면 ...",
+      "id": "iss-db7a0168db",
+      "title": "游戏帧率 15 → 200 FPS！开发者重构英伟达 PhysX 底层，支持最高 32 线程火力全开",
+      "title_ko": "게임 프레임 속도 15 → 200FPS! 개발자는 완전한 화력으로 최대 32개의 스레드를 지원하도록 NVIDIA PhysX 하단 레이어를 리팩터링합니다.",
+      "summary": "IT之家 12 月 18 日消息，科技媒体 Wccftech 昨日（12 月 17 日）发布博文，报道称独立开发者 villevu 推出 UnhobbleX 开源工具，让部分老游戏帧率从 15 帧左右升到约 200 帧。\nIT之家援引博文介绍，许多老游戏的 PhysX 在 CPU 上只用单线程，还依赖老旧的 x87 浮点指令。因此，即使是性能强得多的现代处理器，在物理运算密集的场景里也很吃力。\nPhysX 是 NVIDIA 的物理引擎技术，用来在游戏里模拟真实的物理效果，例如碎片、粒子、烟雾、布料和流体。\n该开发者在 AMD  锐龙 7 3700X 处理器搭配英伟达 RTX 3090 显卡上演示测试，该工具把老款游戏里 NVIDIA PhysX 的物理计算分配到多个 CPU 核心上，最多支持 32 个线程。\n他表示，物理计算交给 CPU 后，显卡能把更多资源用在画面渲染上，所以在某些场景下，成绩甚至超过 GPU 加速的 PhysX。\n演示图中的帧率从 15 帧左右升到约 200 帧。\nUnhobbleX 工具目前支持以下游戏：\n《无主之地 2》...",
+      "summary_ko": "IT House는 12월 18일 기술 매체인 Wccftech가 어제(12월 17일) 블로그 게시물을 게재하여 독립 개발자 villevu가 일부 오래된 게임의 프레임 속도를 약 15프레임에서 약 200프레임으로 높이는 UnhobbleX 오픈 소스 도구를 출시했다고 보도했습니다.\nIT House는 많은 오래된 게임의 PhysX가 CPU에서 단일 스레드만 사용하고 오래된 x87 부동 소수점 명령어에 의존한다는 블로그 게시물을 인용했습니다. 따라서 훨씬 더 강력한 최신 프로세서는 물리학 집약적인 시나리오에서 어려움을 겪습니다.\nPhysX는 게임에서 잔해, 입자, 연기, 천, 유체 등의 실제 물리적 효과를 시뮬레이션하는 데 사용되는 NVIDIA의 물리 엔진 기술입니다.\n개발자는 NVIDIA RTX 3090 그래픽 카드와 결합된 AMD Ryzen 7 3700X 프로세서에서 테스트를 시연했습니다. 이 도구는 오래된 게임에서 NVIDIA PhysX의 물리적 계산을 여러 CPU 코어에 배포하여 최대 32개의 스레드를 지원합니다.\n그는 물리적 계산이 CPU에 넘겨지면 그래픽 카드가 그림 렌더링에 더 많은 리소스를 사용할 수 있으므로 일부 시나리오에서는 결과가 GPU 가속 PhysX를 초과한다고 말했습니다.\n데모의 프레임 속도는 약 15fps에서 약 200fps까지입니다.\n유...",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
         "leak",
-        "rumor",
-        "user_issue"
+        "product_release"
       ],
       "article_ids": [
-        "b30d011cfd80"
+        "f471a1a1a7e7"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T16:00:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T01:18:40+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
-      "importance_score": 53,
+      "importance_score": 52,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-a4a17d6953",
-      "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
-      "title_ko": "Apple Vision Pro 가용성은 대부분의 Apple 매장에서 종료된 것으로 알려졌습니다.",
-      "summary": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have a less expensive version of its $3,499 headset in the works, but that likely isn't launching any time […]",
-      "summary_ko": "Vision Pro는 더 이상 거의 모든 Apple 미국 매장에서 구매할 수 없다고 Bloomberg는 보도했습니다. 이는 Apple이 \"규모를 축소\"하고 대신 스마트 안경에 관심을 돌릴 수도 있음을 나타냅니다. Apple은 3,499달러짜리 헤드셋의 저렴한 버전을 준비 중이라는 소문이 돌았지만 아직 출시되지는 않을 것 같습니다. [...]",
+      "id": "iss-8a0f1d14c0",
+      "title": "People are going viral turning GPT-6.3 Astra into a surveillance machine",
+      "title_ko": "사람들은 GPT-6.3 Astra를 감시 기계로 바꾸는 입소문을 타고 있습니다.",
+      "summary": "From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information many people would probably rather stay private. Or so an explosion of viral clips would have you believe. Just days after the release […]",
+      "summary_ko": "PIN을 추측하고 입술을 읽는 것부터 파쇄된 문서를 재구성하고 펜의 움직임으로 필기를 해독하는 것까지 OpenAI의 최신 주력 모델은 많은 사람들이 비공개로 유지하고 싶어하는 정보를 찾아내는 놀라운 능력을 갖고 있는 것으로 보입니다. 또는 바이러스 클립의 폭발적인 증가를 믿게 될 것입니다. 출시된 지 불과 며칠 만에 […]",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
+        "product_announcement",
         "product_release",
         "rumor"
       ],
       "article_ids": [
-        "e2d80efda4ea"
+        "7a6323ace349"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T20:21:56+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T18:53:08+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
-      "importance_score": 51,
+      "importance_score": 52,
       "status": "newly_detected",
       "official_confirmation_url": null
     },
     {
-      "id": "iss-e21f79ad4c",
-      "title": "New batch of Motorola Razr Flex 27 renders and specs leaves few question marks",
-      "title_ko": "Motorola Razr Flex 27 렌더링 및 사양의 새로운 배치에는 물음표가 거의 남지 않습니다.",
-      "summary": "Motorola already confirmed its plans to launch the wide foldable Razr Flex 27 on January 6 and despite the abundant collection of leaks and renders we have a new batch of detailed images and specs.\nWinFuture scooped out a Spanish carrier listing containing loads of official-looking Razr Flex renders alongside its full spec sheet. We get to see the Razr Flex 27 in Coriander (Beige) and Dark Botanical (Green).\nRazr Flex 27 in Coriander (Beige)\nAccording to the accompanying spec...",
-      "summary_ko": "Motorola는 이미 1월 6일에 와이드 폴더블 Razr Flex 27을 출시할 계획을 확인했으며 풍부한 누출 및 렌더링 모음에도 불구하고 새로운 세부 이미지와 사양을 보유하고 있습니다.\nWinFuture는 전체 사양 시트와 함께 공식적으로 보이는 Razr Flex 렌더링이 많이 포함된 스페인 통신사 목록을 퍼냈습니다. Coriander(베이지색)와 Dark Botanical(녹색) 색상의 Razr Flex 27을 보게 됩니다.\nRazr Flex 27 코리앤더(베이지)\n아코...",
+      "id": "iss-963a6bc0a1",
+      "title": "Honor confirms and teases the Power3",
+      "title_ko": null,
+      "summary": "The Honor Power2 arrived back in January with a 10,080 mAh battery, and its successor has been the subject of plenty of battery rumors since. At its Global Creator Festival in Shenzhen, Honor confirmed that the Honor Power3 is on the way and gave us a first look at the phone.\nHonor says reservations for the Power3 will open on January 14, 2027, and calls it the \"strongest outdoor light flagship\" (machine translated from Chinese). The company hasn't shared a launch date, prici...",
+      "summary_ko": null,
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
         "hardware_specification",
-        "leak",
-        "product_release"
-      ],
-      "article_ids": [
-        "10957dfb7a46"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T19:19:02+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "C",
-      "confidence_status": "unconfirmed",
-      "importance_score": 51,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-584b5279c8",
-      "title": "HMD Solo 2 renders reveal eerie design",
-      "title_ko": null,
-      "summary": "It seems HMD is working on new Solo-series phone as Evan Blass shared renders for the upcoming Solo 2 on X. If you’re wondering if there even was a Solo 1, technically yes. The canceled HMD Pulse 2 Pro was allegedly codenamed Solo, though it never launched under that name. The device was rebranded as the M-KOPA X30 and eventually appeared across several African markets.\nBut back to the Solo 2, it features a bold new look for HMD with a horizontal pill cutout housing two camer...",
-      "summary_ko": null,
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
         "product_release",
         "rumor"
       ],
       "article_ids": [
-        "d1535b08fa39"
+        "8540e61b64e0"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T11:11:03+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T07:04:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
       "importance_score": 51,
@@ -1696,26 +1883,79 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-812532091b",
-      "title": "Galaxy S27 Ultra's camera bump now has its exact measurements outed",
-      "title_ko": "Galaxy S27 Ultra의 카메라 범프는 이제 정확한 측정 값을 가지고 있습니다.",
-      "summary": "Yesterday, we covered the camera bump thickness of the Galaxy S27 Pro, based on a CAD render shared by Ice Universe. Today, the tipster has posted a similar render, this time for the Galaxy S27 Ultra.\nAccording to the render, the S27 Ultra's body is 7.97mm thick. The camera island adds 2.36mm, and the lens rings on top of it add another 2.20mm. That makes for a 4.56mm camera bump, bringing the total thickness to 12.53mm at the phone's thickest point.\nThe image above also reve...",
-      "summary_ko": "어제는 Ice Universe가 공유한 CAD 렌더링을 기반으로 Galaxy S27 Pro의 카메라 범프 두께를 다루었습니다. 오늘 정보 제공자는 이번에는 Galaxy S27 Ultra에 대해 비슷한 렌더링을 게시했습니다.\n렌더링에 따르면 S27 Ultra의 본체 두께는 7.97mm입니다. 카메라 아일랜드는 2.36mm를 추가하고 그 위에 있는 렌즈 링은 2.20mm를 더 추가합니다. 이는 4.56mm 카메라 범프를 만들어 휴대폰의 가장 두꺼운 부분에서 전체 두께를 12.53mm로 만듭니다.",
+      "id": "iss-b8d26ed64e",
+      "title": "9to5Mac Daily: December 17, 2026 – What’s next for Vision Pro?",
+      "title_ko": "9to5Mac Daily: 2026년 12월 17일 – Vision Pro의 다음 단계는 무엇입니까?",
+      "summary": "Listen to a recap of the top stories of the day from\n9to5Mac\n. 9to5Mac Daily is available\non iTunes and Apple’s Podcasts app\n,\nStitcher\n,\nTuneIn\n,\nGoogle Play\n, or through our\ndedicated RSS feed\nfor Overcast and other podcast players.\nSponsored by Lexar\n:\nMeet Lexar Muse, the world’s thinnest portable SSD, featuring a sleek, MagSafe-compatible design, blazing-fast transfer speeds, and support for Apple ProRes 4K at 120fps, making it the perfect storage companion for iPhone cr...",
+      "summary_ko": "오늘의 주요 뉴스 요약을 들어보세요.\n나인투파이브맥\n. 9to5Mac 데일리 이용 가능\niTunes 및 Apple의 Podcast 앱에서\n,\n스티처\n,\n튠인\n,\n구글 플레이\n또는 당사를 통해\n전용 RSS 피드\nOvercast 및 기타 팟캐스트 플레이어용.\n렉사 후원\n:\n세련된 MagSafe 호환 디자인, 엄청나게 빠른 전송 속도, 120fps의 Apple ProRes 4K 지원을 갖춘 세계에서 가장 얇은 휴대용 SSD인 Lexar Muse를 만나보세요.",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
-        "leak",
-        "rumor"
+        "technology_trend"
       ],
       "article_ids": [
-        "c56ac74580ac"
+        "86fc02d59cc0",
+        "23f6f93c8eab"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 2,
+      "identified_original_source_count": 2,
+      "independent_source_count": 2,
+      "first_seen_at": "2026-12-17T09:30:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "independently_corroborated",
+      "importance_score": 50,
+      "status": "corroborated",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-a74c594707",
+      "title": "Apple says iPhone XS Max is now obsolete",
+      "title_ko": "애플, 아이폰XS Max는 이제 폐기됐다",
+      "summary": "Apple has\nupdated\nits list of vintage and obsolete products today, with two iPhone models now deemed ‘obsolete’—most notably the popular iPhone XS Max.\nmore…",
+      "summary_ko": "애플은\n업데이트됨\n현재 '구식'으로 간주되는 두 가지 iPhone 모델, 특히 인기 있는 iPhone XS Max가 포함된 빈티지 및 구식 제품 목록입니다.\n더…",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "technology_trend"
+      ],
+      "article_ids": [
+        "dfaa83a3ddc5",
+        "81568a2bd778"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 2,
+      "identified_original_source_count": 2,
+      "independent_source_count": 2,
+      "first_seen_at": "2026-12-17T19:06:04+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "independently_corroborated",
+      "importance_score": 50,
+      "status": "corroborated",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-5e6caba2c0",
+      "title": "Samsung Galaxy S27 Pro dimensions and screen size leak via production CAD files",
+      "title_ko": "삼성 Galaxy S27 Pro 치수 및 화면 크기가 생산 CAD 파일을 통해 유출되었습니다.",
+      "summary": "If you are a fan of the vanilla Galaxy S phones for their size but have been wishing for something more capable, the Samsung Galaxy S27 Pro may sound like a wish that is about to come true. However, as you have probably heard, the Pro model will have a larger display than the vanilla model – it will sit between the S27 and S27+.\nWe now have the exact dimensions of the screens and the bodies of these phones thanks to the Diamond Glass R&D team, Franco-German specialists in Alu...",
+      "summary_ko": "당신이 크기 때문에 바닐라 갤럭시 S 휴대폰의 팬이지만 더 많은 기능을 원했다면 삼성 갤럭시 S27 Pro는 곧 실현될 소원처럼 들릴 수도 있습니다. 그러나 아마도 들으셨겠지만 Pro 모델은 바닐라 모델보다 더 큰 디스플레이를 갖게 될 것입니다. 즉, S27과 S27+ 사이에 위치하게 됩니다.\n이제 우리는 Diamond Glass R&D 팀인 Fr. 덕분에 휴대폰의 화면과 본체의 정확한 치수를 알 수 있게 되었습니다.",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "leak"
+      ],
+      "article_ids": [
+        "e3c135a4c6a3"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T22:23:02+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T23:31:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
       "importance_score": 48,
@@ -1723,105 +1963,78 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-bb63f3edc9",
-      "title": "토큰증권 ‘반쪽 시행’ 위기…부동산·저작권 활용 길 막히나",
-      "title_ko": "토큰증권 ‘반쪽 시행’ 위기…부동산·저작권 활용 길 막히나",
-      "summary": "[지디넷코리아]내년 2월 토큰증권(STO) 제도 시행을 앞두고 부동산·음원저작권 등을 기초자산으로 하는 비금전신탁 수익증권 발행에 관한 법 개정안이 국회 문턱을 넘지 못하면서 업계에서는 ‘반쪽 시행’을 우려하고 있다. 17일 금융투자업계에 따르면 이날 국회 정무위원회에서 열릴 예정이었던 신탁제도 개편 관련 공청회가 야당 보이콧으로 무산됐다. 이에 따라 김상훈 국민의힘 의원과 이강일 더불어민주당 의원이 각각 발의한 비금전신탁 수익증권 발행 허용 내용을 담은 자본시장법 개정안 처리가 지연될 전망이다.기존에도 규제 특례나 자산유동화법을 통해 비금전신탁 수익증권을 발행할 수 있지만, 자본금 요건 등 사업자 자격과 발행 절차 등에 제약이 따른다. 따라서 별도 법 개정 없이 토큰증권 제도가 시행되더라도 자본력이 부족한 중소기업과 스타트업 시장 진입, 자금조달에 한계가 있을 것이라는 우려가 나온다.비금전신탁 수익증권은 부동산·미술품·음원저작권 등 금전이 아닌...",
-      "summary_ko": "[지디넷코리아]내년 2월 토큰증권(STO) 제도 시행을 앞두고 부동산·음원저작권 등을 기초자산으로 하는 비금전신탁 수익증권 발행에 관한 법 개정안이 국회 문턱을 넘지 못하면서 업계에서는 ‘반쪽 시행’을 우려하고 있다. 17일 금융투자업계에 따르면 이날 국회 정무위원회에서 열릴 예정이었던 신탁제도 개편 관련 공청회가 야당 보이콧으로 무산됐다. 이에 따라 김상훈 국민의힘 의원과 이강일 더불어민주당 의원이 각각 발의한 비금전신탁 수익증권 발행 허용 내용을 담은 자본시장법 개정안 처리가 지연될 전망이다.기존에도 규제 특례나 자산유동화법을 통해 비금전신탁 수익증권을 발행할 수 있지만, 자본금 요건 등 사업자 자격과 발행 절차 등에 제약이 따른다. 따라서 별도 법 개정 없이 토큰증권 제도가 시행되더라도 자본력이 부족한 중소기업과 스타트업 시장 진입, 자금조달에 한계가 있을 것이라는 우려가 나온다.비금전신탁 수익증권은 부동산·미술품·음원저작권 등 금전이 아닌...",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "rumor"
-      ],
-      "article_ids": [
-        "d4ded0f7501e"
-      ],
-      "article_count": 1,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:54:32+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "C",
-      "confidence_status": "unconfirmed",
-      "importance_score": 47,
-      "status": "newly_detected",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-6d78067930",
-      "title": "[프로필] 장수항 기아 유럽권역본부장 부사장",
-      "title_ko": "[프로필] 장수항 기아 유럽권역본부장 부사장",
-      "summary": "[지디넷코리아]현대차그룹은 17일 임원인사를 실시하고 장수항 기아 유럽권역본부장 전무를 부사장으로 승진시켰다.다음은 장수항 부사장의 주요 약력이다.장수항 부사장: 기아 유럽권역본부장1968년생 (58세)인하대 해양학 학사주요 경력- 기아) 유럽권역본부장(전무)- 기아) 아중동권역본부장 (전무)- 기아) 글로벌사업기획실장(상무)- 기아) 사업전략1팀장(상무)- 기아) 북미권역기획실장(상무)",
-      "summary_ko": "[지디넷코리아]현대차그룹은 17일 임원인사를 실시하고 장수항 기아 유럽권역본부장 전무를 부사장으로 승진시켰다.다음은 장수항 부사장의 주요 약력이다.장수항 부사장: 기아 유럽권역본부장1968년생 (58세)인하대 해양학 학사주요 경력- 기아) 유럽권역본부장(전무)- 기아) 아중동권역본부장 (전무)- 기아) 글로벌사업기획실장(상무)- 기아) 사업전략1팀장(상무)- 기아) 북미권역기획실장(상무)",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "technology_trend"
-      ],
-      "article_ids": [
-        "d230cbd51061",
-        "dd3ce98ad478"
-      ],
-      "article_count": 2,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T01:41:30+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 47,
-      "status": "monitoring",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-9b549ca1ef",
-      "title": "【本日みつけたお買い得品】Core Ultra搭載のデル製スリムデスクトップが3万8千円オフ",
-      "title_ko": "【오늘 찾은 저렴한 상품】 Core Ultra 탑재의 Dell제 슬림 데스크탑이 3만 8천엔 오프",
-      "summary": "Amazonにおいて、デルのデスクトップPC「Dell Slim ECS1250」が直近価格から3万8,000円引きで、17万980円にて購入できる。",
-      "summary_ko": "Amazon에서 Dell의 데스크탑 PC 「Dell Slim ECS1250」을 최근 가격에서 3만 8,000엔 할인으로 17만 980엔으로 구입할 수 있다.",
-      "product_ids": [],
-      "topic_ids": [],
-      "event_types": [
-        "technology_trend"
-      ],
-      "article_ids": [
-        "351b1bbf30c9",
-        "44601106ea2a"
-      ],
-      "article_count": 2,
-      "unique_publisher_count": 1,
-      "identified_original_source_count": 1,
-      "independent_source_count": 1,
-      "first_seen_at": "2026-12-17T00:58:24+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
-      "reliability_grade": "B",
-      "confidence_status": "unconfirmed",
-      "importance_score": 47,
-      "status": "monitoring",
-      "official_confirmation_url": null
-    },
-    {
-      "id": "iss-f555ad0b38",
-      "title": "Datenabfluss bei Abrechnungsdienstleister im Gesundheitswesen",
-      "title_ko": "의료 부문의 청구 서비스 제공업체로부터 데이터 유출",
-      "summary": "Mehrere Unternehmen der Dr.-Güldener-Gruppe melden den Abfluss von Patientendaten. Bankdaten sind nach aktuellem Stand nicht betroffen.",
-      "summary_ko": "Dr. Güldener Group의 몇몇 회사는 환자 데이터의 유출을 보고합니다. 은행 정보는 현재 영향을 받지 않습니다.",
+      "id": "iss-c3f980d439",
+      "title": "Datenlecks bei Flaconi, Douglas, Hostelworld und weiteren",
+      "title_ko": "Flaconi, Douglas, Hostelworld 등에서 데이터 유출",
+      "summary": "Mehrere Firmen melden Datenlecks: Flaconi beim Dienstleister Yotpo, Douglas in seiner Kundendatenplattform, Hostelworld durch eine Sicherheitslücke.",
+      "summary_ko": "여러 회사에서 보안 허점으로 인해 서비스 제공업체인 Yotpo의 Flaconi, 고객 데이터 플랫폼인 Hostelworld의 Douglas 등 데이터 유출을 보고했습니다.",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
         "leak"
       ],
       "article_ids": [
-        "352e6eac1e4a"
+        "7d167d6cc6e0"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T16:04:00+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-17T21:47:00+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "C",
+      "confidence_status": "unconfirmed",
+      "importance_score": 48,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-492cb77ef8",
+      "title": "갤럭시S27 바닐라 & 플러스 모델 구매할 이유 (*구매하지 않을 이유)",
+      "title_ko": "갤럭시S27 바닐라 & 플러스 모델 구매할 이유 (*구매하지 않을 이유)",
+      "summary": "갤럭시S27 모델중에서 기본(바닐라) 모델과 플러스 모델을 구입해야 할 이유입니다. (*주요 루머 종합) *구매이유 갤럭시 스마트폰 아니면 안됨 끝. ...... *구매하지 않아도 되는 이유 디스플레이 베젤 등 유지 가격 최소가 동결 디자인 외관 두께 등 케이싱 재활용 카메라 구성 동일 배터리 용량 동일 25/45 고속충전 동일 플러스 UWB 삭제 ㅣ",
+      "summary_ko": "갤럭시S27 모델중에서 기본(바닐라) 모델과 플러스 모델을 구입해야 할 이유입니다. (*주요 루머 종합) *구매이유 갤럭시 스마트폰 아니면 안됨 끝. ...... *구매하지 않아도 되는 이유 디스플레이 베젤 등 유지 가격 최소가 동결 디자인 외관 두께 등 케이싱 재활용 카메라 구성 동일 배터리 용량 동일 25/45 고속충전 동일 플러스 UWB 삭제 ㅣ",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "hardware_specification",
+        "rumor"
+      ],
+      "article_ids": [
+        "b6fe4d0fe084"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T05:53:40+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "C",
+      "confidence_status": "unconfirmed",
+      "importance_score": 48,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-a5f4533dd7",
+      "title": "苹果 iPhone Air 2 机模曝光：机身更厚、后置双摄",
+      "title_ko": "Apple iPhone Air 2 모델 노출 : 더 두꺼운 본체, 듀얼 후면 카메라",
+      "summary": "IT之家 12 月 18 日消息，消息源 @VadimYuryev 今天（12 月 18 日）在 X 平台发布推文，分享了一组图片，展示了苹果 iPhone Air 2 机模，确认配有 2 个后置摄像头。\n厚度方面，消息源称基于机模信息，iPhone Air 2 的摄像头凸起部分明显更厚，\n机身本身也比前代更厚。\n在外观细节方面，消息称 iPhone Air 2 不会缩小灵动岛，会维持现有尺寸。此外新机将采用全新的麦克风与闪光灯，相关设计直接沿用自 iPhone Duo。IT之家附上相关图片如下：",
+      "summary_ko": "IT House는 @VadimYuryev 소식통이 오늘(12월 18일) X 플랫폼에 트윗을 올리고 Apple iPhone Air 2 모델을 보여주는 사진 세트를 공유하여 후면 카메라 2개가 장착되어 있음을 확인했다고 12월 18일 보도했습니다.\n두께 측면에서는 모델 정보에 따르면 아이폰에어2의 카메라 범프가 훨씬 두꺼워진 것으로 소식통은 전했다.\n본체 자체도 전작보다 두꺼워졌습니다.\n외관 세부적으로 보면 아이폰에어2는 스마트 아일랜드를 축소하지 않고 기존 크기를 유지할 것으로 알려졌다. 또한 새 전화기에는 새로운 마이크와 플래시가 사용되며 관련 디자인은 iPhone Duo에서 직접 상속되었습니다. IT Home에서는 다음과 같이 관련 사진을 첨부합니다.",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "rumor"
+      ],
+      "article_ids": [
+        "d8dc65c0ec53"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-18T01:34:40+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
       "importance_score": 47,
@@ -1829,30 +2042,82 @@
       "official_confirmation_url": null
     },
     {
-      "id": "iss-6cd26e2f5b",
-      "title": "Motorola shares the first official look at its upcoming wide foldable",
-      "title_ko": null,
-      "summary": "Motorola recently confirmed that it will unveil a new wide foldable, expected to be called the Razr Flex 27, on January 6 during CES 2027. The company has now shared the first official look at the upcoming foldable.\nIn a teaser video shared on social media, Motorola showed off the shape of its upcoming foldable, which appears to match the leaked renders.\nThe foldable is shown in a green finish, rumored to be called Pantone Botanical Garden. The teaser offers a clear look at i...",
-      "summary_ko": null,
+      "id": "iss-63fcc689eb",
+      "title": "Entire Samsung Galaxy S27 series receives one more certification",
+      "title_ko": "Samsung Galaxy S27 시리즈 전체가 하나 더 인증을 받았습니다.",
+      "summary": "The Galaxy S27 series previously cleared FCC certification in early December. Today, a tipster on X shared Indonesian TKDN certification listings for all four models, along with a Singapore IMDA listing for the Ultra.\nThe listings give the model numbers SM-S952B for the Galaxy S27, SM-S956B for the Galaxy S27+, SM-S957B for the Galaxy S27 Pro, and SM-S958B for the Galaxy S27 Ultra. All four Indonesian certificates were issued on December 15 by PT Samsung Electronics Indonesia...",
+      "summary_ko": "갤럭시S27 시리즈는 앞서 지난 12월 초 FCC 인증을 통과했다. 오늘 X의 정보 제공자는 Ultra에 대한 싱가포르 IMDA 목록과 함께 4개 모델 모두에 대한 인도네시아 TKDN 인증 목록을 공유했습니다.\n목록에는 Galaxy S27의 모델 번호 SM-S952B, Galaxy S27+의 경우 SM-S956B, Galaxy S27 Pro의 경우 SM-S957B, Galaxy S27 Ultra의 경우 SM-S958B가 나와 있습니다. 4개의 인도네시아 인증서는 모두 PT에 의해 12월 15일에 발행되었습니다.",
       "product_ids": [],
       "topic_ids": [],
       "event_types": [
-        "leak",
         "rumor"
       ],
       "article_ids": [
-        "eab6941efa9c"
+        "849d1ba96b65"
       ],
       "article_count": 1,
       "unique_publisher_count": 1,
       "identified_original_source_count": 1,
       "independent_source_count": 1,
-      "first_seen_at": "2026-12-16T12:13:02+00:00",
-      "last_seen_at": "2026-12-17T02:54:26.922422+00:00",
+      "first_seen_at": "2026-12-18T01:03:02+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
       "reliability_grade": "C",
       "confidence_status": "unconfirmed",
       "importance_score": 47,
       "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-c188e290f7",
+      "title": "엔씨, 글로벌 모바일 캐주얼 플랫폼 '스크램블리' 품는다...1683억 규모",
+      "title_ko": "엔씨, 글로벌 모바일 캐주얼 플랫폼 '스크램블리' 품는다...1683억 규모",
+      "summary": "[지디넷코리아]엔씨(공동대표 김택진, 박병무)는 글로벌 모바일 캐주얼 사업 확대를 위해 유럽의 리워드 플랫폼 기업 ‘스크램블리(Scrambly)’ 인수를 결정했다고 17일 밝혔다.엔씨는 이날 이사회를 열고 스크램블리 인수를 의결했다. 엔씨의 모바일 캐주얼 사업 자회사인 ‘베로플레이(VeroPlay)’를 통해 스크램블리의 지분 70%를 확보할 예정이다. 투자 규모는 1억 2600만 달러(약 1683억원)다. 인수 절차는 새해 1월 중 완료할 계획이라고 회사 측은 설명했다.스크램블리는 2022년 설립된 글로벌 리워드 플랫폼 기업이다. 이탈리아 밀라노에 본사를 두고 있으며, 북미 시장을 중심으로 빠르게 성장하고 있다. 지난해 매출액 약 2600만 달러, 영업이익 약 270만 달러를 기록했다. 올해 예상 매출액은 약 8300만 달러, 영업이익 약 1800만 달러로 전년 대비 각각 3배, 6배 이상 성장할 것으로 전망된다.스크램블리는 게임 플레이를 기반으로...",
+      "summary_ko": "[지디넷코리아]엔씨(공동대표 김택진, 박병무)는 글로벌 모바일 캐주얼 사업 확대를 위해 유럽의 리워드 플랫폼 기업 ‘스크램블리(Scrambly)’ 인수를 결정했다고 17일 밝혔다.엔씨는 이날 이사회를 열고 스크램블리 인수를 의결했다. 엔씨의 모바일 캐주얼 사업 자회사인 ‘베로플레이(VeroPlay)’를 통해 스크램블리의 지분 70%를 확보할 예정이다. 투자 규모는 1억 2600만 달러(약 1683억원)다. 인수 절차는 새해 1월 중 완료할 계획이라고 회사 측은 설명했다.스크램블리는 2022년 설립된 글로벌 리워드 플랫폼 기업이다. 이탈리아 밀라노에 본사를 두고 있으며, 북미 시장을 중심으로 빠르게 성장하고 있다. 지난해 매출액 약 2600만 달러, 영업이익 약 270만 달러를 기록했다. 올해 예상 매출액은 약 8300만 달러, 영업이익 약 1800만 달러로 전년 대비 각각 3배, 6배 이상 성장할 것으로 전망된다.스크램블리는 게임 플레이를 기반으로...",
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "rumor"
+      ],
+      "article_ids": [
+        "cb5f32857ada"
+      ],
+      "article_count": 1,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T13:30:05+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "C",
+      "confidence_status": "unconfirmed",
+      "importance_score": 46,
+      "status": "newly_detected",
+      "official_confirmation_url": null
+    },
+    {
+      "id": "iss-d800cf0ca8",
+      "title": "ディズニー「ミニーのファンダーランド」グッズまとめ！ぬいぐるみやピンバッジなど多数登場1月12日より販売開始",
+      "title_ko": null,
+      "summary": "東京ディズニーランドは、スペシャルイベントシリーズ「ディズニー・パルパルーザ」のファイナルとなる第7弾「ミニーのファンダーランド」のグッズを1月12日より販売する。",
+      "summary_ko": null,
+      "product_ids": [],
+      "topic_ids": [],
+      "event_types": [
+        "technology_trend"
+      ],
+      "article_ids": [
+        "a3ec570466fd",
+        "b80da4bc445d"
+      ],
+      "article_count": 2,
+      "unique_publisher_count": 1,
+      "identified_original_source_count": 1,
+      "independent_source_count": 1,
+      "first_seen_at": "2026-12-17T08:20:44+00:00",
+      "last_seen_at": "2026-12-18T01:50:39.244069+00:00",
+      "reliability_grade": "B",
+      "confidence_status": "unconfirmed",
+      "importance_score": 46,
+      "status": "monitoring",
       "official_confirmation_url": null
     }
   ]
