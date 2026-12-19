@@ -1,6 +1,6 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T01:50:39.244069+00:00",
+  "updated_at": "2026-12-19T01:45:29.337003+00:00",
   "summary": {
     "total_devices": 15,
     "supported_firmware_devices": 10,
@@ -66,13 +66,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-18T01:50:39.244069+00:00"
+        "checked_at": "2026-12-19T01:45:29.337003+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -81,14 +81,14 @@
         "name": "iPhone 16 Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_attempt_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 234,
+        "response_time_ms": 426,
         "data_age_hours": 0.0
       }
     },
@@ -278,8 +278,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -287,16 +287,16 @@
         "id": "galaxy-s26-ultra-beta",
         "name": "Galaxy S26 Ultra (Beta)",
         "category": "firmware_beta",
-        "status": "error",
-        "last_attempt_at": "2026-12-18T01:50:39.244069+00:00",
+        "status": "unavailable",
+        "last_attempt_at": "2026-12-19T01:45:29.337003+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 8,
-        "error_type": "ValueError",
-        "error_message": "No matching RSS release entries found in https://www.sammobile.com/feed/",
+        "consecutive_failures": 9,
+        "error_type": "HTTPStatusError",
+        "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 723,
-        "data_age_hours": 130.4
+        "response_time_ms": 71,
+        "data_age_hours": 154.3
       }
     },
     {
@@ -447,8 +447,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -456,16 +456,16 @@
         "id": "galaxy-z-fold-8-beta",
         "name": "Galaxy Z Fold 8 (Beta)",
         "category": "firmware_beta",
-        "status": "error",
-        "last_attempt_at": "2026-12-18T01:50:39.244069+00:00",
+        "status": "unavailable",
+        "last_attempt_at": "2026-12-19T01:45:29.337003+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 8,
-        "error_type": "ValueError",
-        "error_message": "No matching RSS release entries found in https://www.sammobile.com/feed/",
+        "consecutive_failures": 9,
+        "error_type": "HTTPStatusError",
+        "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 645,
-        "data_age_hours": 130.4
+        "response_time_ms": 107,
+        "data_age_hours": 154.3
       }
     },
     {
@@ -641,8 +641,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -815,13 +815,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-18T01:50:39.244069+00:00"
+        "checked_at": "2026-12-19T01:45:29.337003+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -830,14 +830,14 @@
         "name": "M1 MacBook Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_attempt_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 167,
+        "response_time_ms": 272,
         "data_age_hours": 0.0
       }
     },
@@ -1029,8 +1029,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1113,8 +1113,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1157,7 +1157,7 @@
           "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
           "title": "v24.10.8",
           "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nThis release fixes many security issues, several of them remotely triggerable in network services that are enabled by default. We strongly recommend everyone to upgrade.\r\n\r\nThe OpenWrt 24.10 series is in security maintenance (only security problems are fixed), with end of life (EoL) projected for September 2026. We recommend migrating to OpenWrt 25.12 before then.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nMain changes between OpenWrt 24.10.7 and OpenWrt 24.10.8\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.8](https://openwrt.org/releases/24.10/changelog-24.10.8) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * odhcpd (DHCPv6/DHCPv4/RA server, enabled by default): multiple vulnerabilities reachable by a network-adjacent, unauthenticated attacker were fixed:\r\n    * CVE-2026-53921 (Critical): stack buffer overflow in the DHCPv6 IA reply serialization, triggerable with crafted DHCPv6 REQUEST packets.\r\n      https://github.com/openwrt/odhcpd/security/advisories/GHSA-7fwx-hhrg-3496\r\n    * Reconfigure-Accept stack buffer overflow (High, no CVE assigned): the Reconfigure-Accept reply block wrote 36 bytes into the response buffer without checking the remaining space, leading to a pre-auth out-of-bounds write.\r\n      https://github.com/openwrt/openwrt/security/advisories/GHSA-q6wx-p68j-chp9\r\n    * CVE-2026-53918 (High): use-after-free through a dangling first-lease pointer in the DHCPv6 IA handler.\r\n      https://github.com/openwrt/odhcpd/securi...",
-          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 트리거될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
+          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며, 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -1301,8 +1301,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1330,18 +1330,46 @@
       ],
       "adapter": "github_release",
       "source": "ublue-os/bazzite",
-      "latest_version": "45.20261217",
+      "latest_version": "testing-45.20261218.2",
       "build": null,
-      "published_at": "2026-12-17T05:28:42+00:00",
-      "release_url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261217",
-      "title": "45.20261217: Stable (F45.20261217)",
-      "changelog": "This is an automatically generated changelog for release `45.20261217`.\n\nFrom previous `stable` version `45.20261216` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.8-ogc4.1 ➡️ 7.3.9-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.67-ogc1.1 ➡️ 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.0-2 ➡️ 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[98f2c15](https://github.com/ublue-os/bazzite/commit/98f2c15537aacd9de26da1949f1b33f07bf6b0e4)** | feat: Update kernels to 7.3.9-ogc1 and 6.18.68-ogc1 | Kyle Gospodnetich |\n| **[84851a4](https://github.com/ublue-os/bazzite/commit/84851a43b131d1b50533af21026985ecfc80d5cb)** | chore(yafti): update Polish translation for FSR 4 settings (#6616) | Kamil Maciąg |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ✨ | python3-html5lib | | 1.1-39 |\n| ✨ | python3-webencodings | | 0.5.1-35 |\n| 🔄 | cockpit-bridge | 374-1 | 375-1 |\n| 🔄 | python3-soupsieve | 2.8.3-4 | 4.1.5-1 |\n| 🔄 | rar | 7.23-1 | 7.30-1 |\n\n### KDE Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ❌ | kaccounts-fedora | 0.2.5-3 | |\n\n### Nvidia Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | egl-wayland2 | 1.0.2-1 | 1.0.3-1 |\n\n### DX Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | daxctl-...",
-      "changelog_ko": "이는 '45.20261217' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `stable` 버전 `45.20261216`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.8-ogc4.1 ➡️ 7.3.9-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.67-ogc1.1 ➡️ 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.0-2 ➡️ 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)** | 0.1.2-3 |\n| **엔비디아 오픈** | 620.85.02-1 |\n| **엔비디아 LTS** | 580.196.11-1 |\n\n### 커밋\n| 해시 | 주제 | 작성자 |\n| --- | --- | --- |\n| **[98f2c15](https://github.com/ublue-os/bazzite/commit/98f2c15537aacd9de26da1949f1b33f07bf6b0e4)** | 위업: 커널을 7.3.9-ogc1 및 6.18.68-ogc1로 업데이트 | 카일 고스포드네티치 |\n| **[84851a4](https://github.com/ublue-os/bazzite/commit/84851a43b131d1b50533af21026985ecfc80d5cb)** | 잡일(yafti): FSR 4 설정에 대한 폴란드어 번역 업데이트(#6616) | 카밀 마시옹 |\n\n### 모든 이미지\n| | 이름 | 이전 | 신규 |\n| --- | --- | --- | --- |\n| ✨ | python3-html5lib | | 1.1-39 |\n| ✨ | python3-웹인코딩 | | 0.5.1-35 |\n| 🔄 | 조종석 다리 | 374-1 | 375-1 |\n| 🔄 | python3-soupsieve | 2.8.3-4 | 4.1.5-1 |\n| 🔄 | rar | 7.23-1 | 7.30-1 |\n\n### KDE 이미지\n| | 이름 | 이전 | 신규 |\n| --- | --- | --- | --- |\n| ❌ | kaccounts-페도라 | 0.2.5-3...",
-      "is_prerelease": false,
+      "published_at": "2026-12-18T15:35:00+00:00",
+      "release_url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261218.2",
+      "title": "testing-45.20261218.2: Testing (F45.20261218, #20677df)",
+      "changelog": "This is an automatically generated changelog for release `testing-45.20261218.2`.\n\nFrom previous `testing` version `testing-45.20261218.1` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc2.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[90e2611](https://github.com/ublue-os/bazzite/commit/90e2611e76215e414593646712c655e1b0fe5392)** | chore: Remove post_install_files folder and handle entirely through just | Kyle Gospodnetich |\n| **[9d4efae](https://github.com/ublue-os/bazzite/commit/9d4efae10378b30238f71acc8aae982f342aed79)** | chore: Move translated readme folders into the repo_content folder for a cleaner root | Kyle Gospodnetich |\n| **[8af29f5](https://github.com/ublue-os/bazzite/commit/8af29f509fff0c3971c288f4cdb0a531ec5dc7be)** | chore: Remove post_install_files folder and handle entirely through just | Kyle Gospodnetich |\n| **[a2e7053](https://github.com/ublue-os/bazzite/commit/a2e70538cf4b29290f0f544f573262d3a4a6f117)** | chore: Move translated readme folders into the repo_content folder for a cleaner root | Kyle Gospodnetich |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | javascriptcoregtk4.1 | 2.54.3-2 | 2.54.5-1 |\n| 🔄 | libinput |...",
+      "changelog_ko": "이는 'testing-45.20261218.2' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `testing` 버전 `testing-45.20261218.1`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc2.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)** | 0.1.2-3 |\n| **엔비디아 오픈** | 620.85.02-1 |\n| **엔비디아 LTS** | 580.196.11-1 |\n\n### 커밋\n| 해시 | 주제 | 작성자 |\n| --- | --- | --- |\n| **[90e2611](https://github.com/ublue-os/bazzite/commit/90e2611e76215e414593646712c655e1b0fe5392)** | 잡일: post_install_files 폴더를 제거하고 | 카일 고스포드네티치 |\n| **[9d4efae](https://github.com/ublue-os/bazzite/commit/9d4efae10378b30238f71acc8aae982f342aed79)** | 잡일: 더 깔끔한 루트를 위해 번역된 readme 폴더를 repo_content 폴더로 이동 | 카일 고스포드네티치 |\n| **[8af29f5](https://github.com/ublue-os/bazzite/commit/8af29f509fff0c3971c288f4cdb0a531ec5dc7be)** | 잡일: post_install_files 폴더를 제거하고 | 카일 고스포드네티치 |\n| **[a2e7053](https://github.com/ublue-os/bazzite/commit/a2e70538cf4b29290f0f544f573262d3a4a6f117)** | 잡일: 번역된 readme 폴더를 다음으로 이동합니다...",
+      "is_prerelease": true,
       "tags": [
+        "Beta",
         "New Feature"
       ],
       "history": [
+        {
+          "version": "testing-45.20261218.1",
+          "published_at": "2026-12-18T08:40:00+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261218.1",
+          "title": "testing-45.20261218.1: Testing (F45.20261218, #b5f65a3)",
+          "changelog": "This is an automatically generated changelog for release `testing-45.20261218.1`.\n\nFrom previous `testing` version `testing-45.20261218` there have been the following changes. **One package per new version shown.**\n\nImages without a previous version (excluded from comparisons): `bazzite-deck-nvidia`, `bazzite-dx-nvidia`, `bazzite-dx-nvidia-gnome`, `bazzite-gnome-nvidia-open`, `bazzite-nvidia`.\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc1.1 ➡️ 7.3.9-ogc2.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[b5f65a3](https://github.com/ublue-os/bazzite/commit/b5f65a3f4a06c41ac41da99e0a9dc7745f14b027)** | feat: Update kernel to 7.3.9-ogc2 | Kyle Gospodnetich |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | javascriptcoregtk4.1 | 2.54.5-1 | 2.54.3-2 |\n| 🔄 | libinput | 1.33.1-1 | 1.32.0-1 |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase testing\n# For this specific image:\nbazzite-rollback-helper rebase testing-45.20261218.1\n```",
+          "changelog_ko": "이는 'testing-45.20261218.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `testing` 버전 `testing-45.20261218`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n이전 버전이 없는 이미지(비교에서 제외): `bazzite-deck-nvidia`, `bazzite-dx-nvidia`, `bazzite-dx-nvidia-gnome`, `bazzite-gnome-nvidia-open`, `bazzite-nvidia`.\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc1.1 ➡️ 7.3.9-ogc2.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **으무 엘...",
+          "build": null,
+          "is_prerelease": true,
+          "tags": [
+            "Beta",
+            "New Feature"
+          ]
+        },
+        {
+          "version": "45.20261217",
+          "published_at": "2026-12-17T05:28:42+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261217",
+          "title": "45.20261217: Stable (F45.20261217)",
+          "changelog": "This is an automatically generated changelog for release `45.20261217`.\n\nFrom previous `stable` version `45.20261216` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.8-ogc4.1 ➡️ 7.3.9-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.67-ogc1.1 ➡️ 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.0-2 ➡️ 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[98f2c15](https://github.com/ublue-os/bazzite/commit/98f2c15537aacd9de26da1949f1b33f07bf6b0e4)** | feat: Update kernels to 7.3.9-ogc1 and 6.18.68-ogc1 | Kyle Gospodnetich |\n| **[84851a4](https://github.com/ublue-os/bazzite/commit/84851a43b131d1b50533af21026985ecfc80d5cb)** | chore(yafti): update Polish translation for FSR 4 settings (#6616) | Kamil Maciąg |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ✨ | python3-html5lib | | 1.1-39 |\n| ✨ | python3-webencodings | | 0.5.1-35 |\n| 🔄 | cockpit-bridge | 374-1 | 375-1 |\n| 🔄 | python3-soupsieve | 2.8.3-4 | 4.1.5-1 |\n| 🔄 | rar | 7.23-1 | 7.30-1 |\n\n### KDE Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ❌ | kaccounts-fedora | 0.2.5-3 | |\n\n### Nvidia Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | egl-wayland2 | 1.0.2-1 | 1.0.3-1 |\n\n### DX Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | daxctl-...",
+          "changelog_ko": "이는 '45.20261217' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `stable` 버전 `45.20261216`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.8-ogc4.1 ➡️ 7.3.9-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.67-ogc1.1 ➡️ 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.0-2 ➡️ 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3...",
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "New Feature"
+          ]
+        },
         {
           "version": "45.20261216",
           "published_at": "2026-12-16T04:29:38+00:00",
@@ -1362,7 +1390,7 @@
           "url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261217",
           "title": "testing-45.20261217: Testing (F45.20261217, #742ea36)",
           "changelog": "This is an automatically generated changelog for release `testing-45.20261217`.\n\nFrom previous `testing` version `testing-45.20261216.1` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.8-ogc4.1 ➡️ 7.3.9-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.67-ogc1.1 ➡️ 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.0-2 ➡️ 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[742ea36](https://github.com/ublue-os/bazzite/commit/742ea36cff5e18c7c32291c8e3af3fe012dcb653)** | feat(cec): Make dGPU mode support Pulse8 CEC devices (#6622) | Jake |\n| **[98f2c15](https://github.com/ublue-os/bazzite/commit/98f2c15537aacd9de26da1949f1b33f07bf6b0e4)** | feat: Update kernels to 7.3.9-ogc1 and 6.18.68-ogc1 | Kyle Gospodnetich |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ✨ | python3-html5lib | | 1.1-39 |\n| ✨ | python3-webencodings | | 0.5.1-35 |\n| 🔄 | cockpit-bridge | 374-1 | 375-1 |\n| 🔄 | libsoup3 | 3.8.1-1 | 3.8.2-2 |\n| 🔄 | python3-soupsieve | 2.8.3-4 | 4.1.5-1 |\n| 🔄 | rar | 7.23-1 | 7.30-1 |\n\n### KDE Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ❌ | kaccounts-fedora | 0.2.5-3 | |\n\n### Nvidia Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | egl-gbm | 1.1.4-3 | 1.1.4-4 |\n| 🔄 | egl-wayland2 | 1.0.2-1 | 1.0.3-1 |\n\n###...",
-          "changelog_ko": "이는 'testing-45.20261217' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `testing` 버전 `testing-45.20261216.1`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.8-ogc4.1 ➡️ 7.3.9-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.67-ogc1.1 ➡️ 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.0-2 ➡️ 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| *...",
+          "changelog_ko": null,
           "build": null,
           "is_prerelease": true,
           "tags": [
@@ -1376,7 +1404,7 @@
           "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261215",
           "title": "unstable-45.20261215: Unstable (F45.20261215, #4df9fef)",
           "changelog": "This is an automatically generated changelog for release `unstable-45.20261215`.\n\nFrom previous `unstable` version `unstable-45.20261214.2` there have been the following changes. **One package per new version shown.**\n\nImages without a previous version (excluded from comparisons): `bazzite`, `bazzite-deck`, `bazzite-deck-nvidia`, `bazzite-dx`, `bazzite-dx-nvidia`, `bazzite-nvidia`, `bazzite-nvidia-open`.\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.8-ogc4.1 |\n| **Kernel (Nvidia LTS)** | 6.18.67-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[49406b0](https://github.com/ublue-os/bazzite/commit/49406b02a8a3cb18cfae1a939ee90e7a37121390)** | fix: Restore toolbox due to regression in Konsole | Kyle Gospodnetich |\n| **[14d4f0f](https://github.com/ublue-os/bazzite/commit/14d4f0f595ac085e9b789bf15043857a8f2a652c)** | chore(deps): update github/codeql-action digest to 536ab0c | ubot-7274[bot] |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| ✨ | generic-logos | | 18.0.0-29 |\n| ✨ | toolbox | | 0.4-1 |\n| 🔄 | ca-certificates | 2026.2.92_v9.0.319-2 | 2026.2.94_v10.0.405-1 |\n| 🔄 | curl | 8.21.0-12 | 8.21.0-13 |\n| 🔄 | davs2-libs | 1.7-2.20220903gitb41cf11 | 1.7^20220903gitb41cf11-7 |\n| 🔄 | dbus | 1.16.4-2 | 1.16.6-1 |\n| 🔄 | evolution-data-server | 3.62.1-1 | 3.62.2-1 |\n| 🔄 | gdm | 5...",
-          "changelog_ko": "이것은 'unstable-45.20261215' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `불안정` 버전 `unstable-45.20261214.2`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n이전 버전이 없는 이미지(비교에서 제외): `bazzite`, `bazzite-deck`, `bazzite-deck-nvidia`, `bazzite-dx`, `bazzite-dx-nvidia`, `bazzite-nvidia`, `bazzite-nvidia-open`.\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.8-ogc4.1 |\n| **커널(Nvidia LTS)** | 6.18.67-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.0^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 해당 없음 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기**...",
+          "changelog_ko": null,
           "build": null,
           "is_prerelease": true,
           "tags": [
@@ -1591,8 +1619,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1779,8 +1807,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
-        "last_success_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
+        "last_success_at": "2026-12-19T01:45:29.337003+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1823,7 +1851,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1865,7 +1893,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1907,7 +1935,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1947,7 +1975,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1988,7 +2016,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-18T01:50:39.244069+00:00",
+        "last_checked_at": "2026-12-19T01:45:29.337003+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null

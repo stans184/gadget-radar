@@ -1,80 +1,74 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-18T01:50:39.244069+00:00",
+  "updated_at": "2026-12-19T01:45:29.337003+00:00",
   "counts": {
     "owned_devices": 5,
     "watched_devices": 6,
-    "security_updates": 7,
-    "top_stories": 12,
+    "security_updates": 4,
+    "top_stories": 10,
     "unconfirmed_rumors": 10,
-    "user_issues": 7,
+    "user_issues": 6,
     "health_warnings": 5
   },
   "top_story_ids": [
-    "5c640914c7fe",
-    "b53c1475d8e3",
-    "baa3a6b53646",
-    "9c973495d09a",
-    "157bba5a0a80",
-    "ba0750a57500",
-    "59081373f449",
-    "fa03f59cb9b6",
-    "1f9dd7aaaa58",
-    "3c713448c2e8",
-    "db05c7ba94cd",
-    "21c4fc261561"
+    "00f5e2a48743",
+    "24f024fe2510",
+    "68c8070b0ba8",
+    "c868dcf28e64",
+    "12b1a267ac24",
+    "819d90443a7f",
+    "325dc7023f9b",
+    "fd86660a2fc0",
+    "b8e29b7acfed",
+    "08e199ebd804"
   ],
   "security_article_ids": [
-    "29e2299d5192",
-    "d501d558ec14",
-    "3c713448c2e8",
-    "6fab0ef73f9a",
-    "a09aeca8a261",
-    "ba0750a57500",
-    "ba1f042e266b"
+    "25feb843858d",
+    "0b1b5b711977",
+    "6c8f09fdfd84",
+    "325dc7023f9b"
   ],
   "rumor_article_ids": [
-    "d8dc65c0ec53",
-    "21c4fc261561",
-    "426685612ed8",
-    "af2c8d3e9911",
-    "f471a1a1a7e7",
-    "849d1ba96b65",
-    "c57186e53ddc",
-    "1989dd3c1742",
-    "e3c135a4c6a3",
-    "7d167d6cc6e0"
+    "57f0b7a88db5",
+    "295fd937bae7",
+    "819d90443a7f",
+    "64954d8faa50",
+    "08e199ebd804",
+    "229c50ed6c26",
+    "f5b9a55509b0",
+    "3047c8354f36",
+    "2f8ffecfd953",
+    "1fb52e6e5d12"
   ],
   "user_issue_ids": [
-    "iss-20151ee6fd",
-    "iss-569298a627",
-    "iss-683abfdbe9",
-    "iss-75e70bf7c5",
-    "iss-a7d4c3d5be",
-    "iss-665e86b3a5",
-    "iss-3457b21a57"
+    "iss-ff264608ad",
+    "iss-b847a83aee",
+    "iss-ba5701c29c",
+    "iss-569d855fcc",
+    "iss-bcab46e7b8",
+    "iss-53b37410e2"
   ],
   "warnings": [
     {
       "id": "galaxy-s26-ultra-beta",
       "name": "Galaxy S26 Ultra (Beta)",
       "category": "firmware_beta",
-      "status": "error",
-      "error_message": "No matching RSS release entries found in https://www.sammobile.com/feed/"
+      "status": "unavailable",
+      "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
       "id": "galaxy-z-fold-8-beta",
       "name": "Galaxy Z Fold 8 (Beta)",
       "category": "firmware_beta",
-      "status": "error",
-      "error_message": "No matching RSS release entries found in https://www.sammobile.com/feed/"
+      "status": "unavailable",
+      "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403"
     },
     {
-      "id": "etnews-kr",
-      "name": "전자신문 (ETNews)",
+      "id": "sammobile",
+      "name": "SamMobile",
       "category": "news_source",
-      "status": "stale",
-      "error_message": "timed out"
+      "status": "unavailable",
+      "error_message": "HTTP 403 access restricted for https://www.sammobile.com/feed/ (access control respected)"
     },
     {
       "id": "naver-cafe-asamo",
