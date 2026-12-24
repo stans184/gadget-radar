@@ -1,51 +1,48 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T02:58:47.572501+00:00",
+  "updated_at": "2026-12-24T02:57:32.881651+00:00",
   "counts": {
     "owned_devices": 5,
     "watched_devices": 6,
-    "security_updates": 2,
-    "top_stories": 11,
+    "security_updates": 3,
+    "top_stories": 6,
     "unconfirmed_rumors": 10,
-    "user_issues": 6,
+    "user_issues": 7,
     "health_warnings": 5
   },
   "top_story_ids": [
-    "43552a866a73",
-    "7271e9af1217",
-    "af563b5272f2",
-    "6984c38c1f08",
-    "0b3cb23f1a4a",
-    "04d1bc02bb88",
-    "08e61472c85e",
-    "e17e1b93014a",
-    "568a16c325cc",
-    "0382021aed3a",
-    "c5fa433140bd"
+    "dc5fc6796a66",
+    "d767f064af27",
+    "685808e76962",
+    "71c20a19fb91",
+    "06939cb0d573",
+    "98b41b679760"
   ],
   "security_article_ids": [
-    "0382021aed3a",
-    "cddd7fce4ef9"
+    "1af8e6e6e9ab",
+    "3905299d2d72",
+    "b58412287bc3"
   ],
   "rumor_article_ids": [
-    "2bf5cea23f84",
-    "80fbe7f5bc59",
-    "2522f2373afe",
-    "feffb13aaa52",
-    "6d1888f745ec",
-    "cfb37d14c0eb",
-    "7dc550b83e07",
-    "c0c306bbd673",
-    "9acd709a067d",
-    "a28e65daeef0"
+    "26047beb4630",
+    "c64335eeae3a",
+    "a0ed150e283c",
+    "f496fed25ecb",
+    "52398096f84b",
+    "13341261dfbf",
+    "c734269f789e",
+    "adfa49491c03",
+    "134c39739061",
+    "7b933deff76e"
   ],
   "user_issue_ids": [
-    "iss-abd6e71c9a",
-    "iss-02d8f36bca",
-    "iss-3c002723fd",
-    "iss-b08fb0f058",
-    "iss-80a7a54195",
-    "iss-b2d49f1eb2"
+    "iss-fd786a43f4",
+    "iss-1b0a84059e",
+    "iss-cf301d50f9",
+    "iss-fa74deeafe",
+    "iss-5a801b34d2",
+    "iss-68865b20b1",
+    "iss-ee38d1df37"
   ],
   "warnings": [
     {

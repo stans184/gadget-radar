@@ -1,12 +1,12 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-23T02:58:47.572501+00:00",
+  "updated_at": "2026-12-24T02:57:32.881651+00:00",
   "summary": {
     "total_devices": 15,
     "supported_firmware_devices": 10,
     "healthy_devices": 10,
     "error_devices": 0,
-    "new_releases_detected": 2,
+    "new_releases_detected": 0,
     "translations_performed": 260
   },
   "notified_keys": [],
@@ -77,13 +77,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-23T02:58:47.572501+00:00"
+        "checked_at": "2026-12-24T02:57:32.881651+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -92,14 +92,14 @@
         "name": "iPhone 16 Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_attempt_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 291,
+        "response_time_ms": 271,
         "data_age_hours": 0.0
       }
     },
@@ -289,8 +289,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -299,15 +299,15 @@
         "name": "Galaxy S26 Ultra (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_attempt_at": "2026-12-24T02:57:32.881651+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 13,
+        "consecutive_failures": 14,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 80,
-        "data_age_hours": 251.5
+        "response_time_ms": 84,
+        "data_age_hours": 275.5
       }
     },
     {
@@ -458,8 +458,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -468,15 +468,15 @@
         "name": "Galaxy Z Fold 8 (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_attempt_at": "2026-12-24T02:57:32.881651+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 13,
+        "consecutive_failures": 14,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 107,
-        "data_age_hours": 251.5
+        "response_time_ms": 42,
+        "data_age_hours": 275.5
       }
     },
     {
@@ -652,8 +652,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -837,13 +837,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-23T02:58:47.572501+00:00"
+        "checked_at": "2026-12-24T02:57:32.881651+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -852,14 +852,14 @@
         "name": "M1 MacBook Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_attempt_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 166,
+        "response_time_ms": 194,
         "data_age_hours": 0.0
       }
     },
@@ -1051,8 +1051,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1135,8 +1135,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1337,8 +1337,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1669,8 +1669,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1872,8 +1872,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
-        "last_success_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
+        "last_success_at": "2026-12-24T02:57:32.881651+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1916,7 +1916,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1958,7 +1958,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2000,7 +2000,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2040,7 +2040,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2081,7 +2081,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-23T02:58:47.572501+00:00",
+        "last_checked_at": "2026-12-24T02:57:32.881651+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
