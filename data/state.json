@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2026-12-30T03:06:28.376551+00:00",
+  "updated_at": "2026-12-31T03:12:26.381645+00:00",
   "summary": {
     "total_devices": 15,
     "supported_firmware_devices": 10,
     "healthy_devices": 10,
     "error_devices": 0,
-    "new_releases_detected": 0,
-    "translations_performed": 260
+    "new_releases_detected": 2,
+    "translations_performed": 233
   },
   "notified_keys": [],
   "devices": [
@@ -77,13 +77,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-30T03:06:28.376551+00:00"
+        "checked_at": "2026-12-31T03:12:26.381645+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -92,14 +92,14 @@
         "name": "iPhone 16 Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_attempt_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 392,
+        "response_time_ms": 474,
         "data_age_hours": 0.0
       }
     },
@@ -289,8 +289,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -299,15 +299,15 @@
         "name": "Galaxy S26 Ultra (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_attempt_at": "2026-12-31T03:12:26.381645+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 20,
+        "consecutive_failures": 21,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 117,
-        "data_age_hours": 419.7
+        "response_time_ms": 140,
+        "data_age_hours": 443.8
       }
     },
     {
@@ -458,8 +458,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -468,15 +468,15 @@
         "name": "Galaxy Z Fold 8 (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_attempt_at": "2026-12-31T03:12:26.381645+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 20,
+        "consecutive_failures": 21,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 68,
-        "data_age_hours": 419.7
+        "response_time_ms": 135,
+        "data_age_hours": 443.8
       }
     },
     {
@@ -652,8 +652,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -837,13 +837,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2026-12-30T03:06:28.376551+00:00"
+        "checked_at": "2026-12-31T03:12:26.381645+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -852,14 +852,14 @@
         "name": "M1 MacBook Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_attempt_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 249,
+        "response_time_ms": 231,
         "data_age_hours": 0.0
       }
     },
@@ -1051,8 +1051,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1135,8 +1135,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1337,8 +1337,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1366,18 +1366,33 @@
       ],
       "adapter": "github_release",
       "source": "ublue-os/bazzite",
-      "latest_version": "45.20261228",
+      "latest_version": "testing-45.20261230.1",
       "build": null,
-      "published_at": "2026-12-28T05:18:59+00:00",
-      "release_url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261228",
-      "title": "45.20261228: Stable (F45.20261228)",
-      "changelog": "This is an automatically generated changelog for release `45.20261228`.\n\nFrom previous `stable` version `45.20261221` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 ➡️ 26.3.3-1 |\n| **Gamescope** | 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 ➡️ 0.10.3-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[8fc6039](https://github.com/ublue-os/bazzite/commit/8fc60394780ae61d5c085ed53602d577599dceb7)** | chore(deps): update softprops/action-gh-release digest to 4b16ca3 (#6673) | ubot-7274[bot] |\n| **[78b4c63](https://github.com/ublue-os/bazzite/commit/78b4c63916aebbe5d3acf3fe0b4e9897c08ee6f4)** | chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 4f76d18 (#6682) | ubot-7274[bot] |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | bazzite-updater | 1.5.1-1 | 1.5.2-1 |\n| 🔄 | bpfrag | 0.19.1-1 | 0.20.0-1 |\n| 🔄 | cockpit-podman | 134-1 | 135-1 |\n| 🔄 | kernel-tools | 7.3.9-300 | 7.3.11-300 |\n| 🔄 | python3-configobj | 5.0.9-11 | 5.0.9-12 |\n| 🔄 | selinux-policy | 45.33-1 | 45.34-1 |\n| 🔄 | sos | 4.12.1-1 | 4.12.2-1 |\n| 🔄 | stress-ng | 0.22.02-1 | 0.22.03-1 |\n| 🔄 | tesseract-common | 5.5.5-1 | 5.5.6-1 |\n\n### Deck Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | acpica-tools | 20260930-1 |...",
-      "changelog_ko": "이는 '45.20261228' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `stable` 버전 `45.20261221`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 ➡️ 26.3.3-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 ➡️ 0.10.3-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)** | 0.1.2-3 |\n| **엔비디아 오픈** | 620.85.02-1 |\n| **엔비디아 LTS** | 580.196.11-1 |\n\n### 커밋\n| 해시 | 주제 | 작성자 |\n| --- | --- | --- |\n| **[8fc6039](https://github.com/ublue-os/bazzite/commit/8fc60394780ae61d5c085ed53602d577599dceb7)** | 잡일(deps): Softprops/action-gh-release 다이제스트를 4b16ca3으로 업데이트합니다(#6673) | ubot-7274[봇] |\n| **[78b4c63](https://github.com/ublue-os/bazzite/commit/78b4c63916aebbe5d3acf3fe0b4e9897c08ee6f4)** | 잡일(deps): ghcr.io/ublue-os/brew:latest docker 다이제스트를 4f76d18로 업데이트합니다(#6682) | ubot-7274[봇] |\n\n### 모든 이미지\n| | 이름 | 이전 | 신규 |\n| --- | --- | --- | --- |\n| 🔄 | Bazzite-updater | 1.5.1-1 | 1.5.2-1 |\n| 🔄 | bpfrag | 0.19.1-1 | 0.20.0-1 |\n| 🔄 | 조종석 포드맨 | 134-1 | 135-1 |\n| 🔄 | 커널 도구 | 7.3.9-300 | 7.3.11-300 |\n| 🔄 | python3-configobj | 5.0.9-11 | 5.0.9-12 |\n| 🔄 | selinux 정책 | 45.33-1 | 45.34-1 |\n| 🔄 | 조난 신호 | 4.12.1-1 | 4....",
-      "is_prerelease": false,
+      "published_at": "2026-12-30T07:23:44+00:00",
+      "release_url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261230.1",
+      "title": "testing-45.20261230.1: Testing (F45.20261230, #169fe59)",
+      "changelog": "This is an automatically generated changelog for release `testing-45.20261230.1`.\n\nFrom previous `testing` version `testing-45.20261230` there have been the following changes. **One package per new version shown.**\n\nImages without a previous version (excluded from comparisons): `bazzite`, `bazzite-deck-nvidia`, `bazzite-dx`, `bazzite-dx-gnome`, `bazzite-dx-nvidia`, `bazzite-dx-nvidia-gnome`, `bazzite-gnome-nvidia-open`, `bazzite-nvidia-open`.\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc2.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.3-1 |\n| **Gamescope** | 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.3-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.6.0-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[169fe59](https://github.com/ublue-os/bazzite/commit/169fe59cde9f422f071759bcfc19a5afddc8553e)** | fix(ujust): Fix OpenRazer ujust helper script failing (#6702) | Katsumi_Neko |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase testing\n# For this specific image:\nbazzite-rollback-helper rebase testing-45.20261230.1\n```",
+      "changelog_ko": "이는 'testing-45.20261230.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `testing` 버전 `testing-45.20261230`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n이전 버전이 없는 이미지(비교에서 제외): `bazzite`, `bazzite-deck-nvidia`, `bazzite-dx`, `bazzite-dx-gnome`, `bazzite-dx-nvidia`, `bazzite-dx-nvidia-gnome`, `bazzite-gnome-nvidia-open`, `bazzite-nvidia-open`.\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc2.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.3-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.3-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.6.0-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(엔비디아)** | 0.1.2-3 |\n| **엔비디아 오픈** | 620.85.02-1 |\n| **엔비디아 LTS** | 580.196.11-1 |\n\n### 커밋\n| 해시 | 주제 | 작성자 |\n| --- | --- | --- |\n| **[169fe59](https://github.com/ublue-os/bazzite/commit/169fe59cde9f422f071759bcfc19a5afddc8553e)** | fix(ujust): OpenRazer ujust 도우미 스크립트 실패 수정(#6702) | 카츠미_네코 |\n\n\n\n### 리베이스하는 방법\n현재 사용자의 경우 다음을 입력하여 이 버전으로 리베이스하세요.\n``배쉬\n# 이 브랜치의 경우(최신인 경우):\nbazzite-rollback-helper 리베이스 테스트\n# 이 특정 이미지의 경우:\nbazzite-rollback-helper 리베이스 테스트-45.20261230.1\n````",
+      "is_prerelease": true,
       "tags": [
+        "Beta",
+        "Fix",
         "New Feature"
       ],
       "history": [
+        {
+          "version": "45.20261228",
+          "published_at": "2026-12-28T05:18:59+00:00",
+          "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261228",
+          "title": "45.20261228: Stable (F45.20261228)",
+          "changelog": "This is an automatically generated changelog for release `45.20261228`.\n\nFrom previous `stable` version `45.20261221` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 ➡️ 26.3.3-1 |\n| **Gamescope** | 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 ➡️ 0.10.3-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[8fc6039](https://github.com/ublue-os/bazzite/commit/8fc60394780ae61d5c085ed53602d577599dceb7)** | chore(deps): update softprops/action-gh-release digest to 4b16ca3 (#6673) | ubot-7274[bot] |\n| **[78b4c63](https://github.com/ublue-os/bazzite/commit/78b4c63916aebbe5d3acf3fe0b4e9897c08ee6f4)** | chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 4f76d18 (#6682) | ubot-7274[bot] |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | bazzite-updater | 1.5.1-1 | 1.5.2-1 |\n| 🔄 | bpfrag | 0.19.1-1 | 0.20.0-1 |\n| 🔄 | cockpit-podman | 134-1 | 135-1 |\n| 🔄 | kernel-tools | 7.3.9-300 | 7.3.11-300 |\n| 🔄 | python3-configobj | 5.0.9-11 | 5.0.9-12 |\n| 🔄 | selinux-policy | 45.33-1 | 45.34-1 |\n| 🔄 | sos | 4.12.1-1 | 4.12.2-1 |\n| 🔄 | stress-ng | 0.22.02-1 | 0.22.03-1 |\n| 🔄 | tesseract-common | 5.5.5-1 | 5.5.6-1 |\n\n### Deck Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | acpica-tools | 20260930-1 |...",
+          "changelog_ko": "이는 '45.20261228' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `stable` 버전 `45.20261221`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 ➡️ 26.3.3-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 ➡️ 0.10.3-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid (Nvi...",
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "New Feature"
+          ]
+        },
         {
           "version": "45.20261221",
           "published_at": "2026-12-21T09:56:44+00:00",
@@ -1412,7 +1427,7 @@
           "url": "https://github.com/ublue-os/bazzite/releases/tag/testing-45.20261219.1",
           "title": "testing-45.20261219.1: Testing (F45.20261219, #81dae5b)",
           "changelog": "This is an automatically generated changelog for release `testing-45.20261219.1`.\n\nFrom previous `testing` version `testing-45.20261219` there have been the following changes. **One package per new version shown.**\n\nImages without a previous version (excluded from comparisons): `bazzite-deck-gnome`, `bazzite-gnome-nvidia-open`.\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc2.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 |\n| **Gamescope** | 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[81dae5b](https://github.com/ublue-os/bazzite/commit/81dae5b26c149effbdb9aca17a31de6173e16684)** | feat: add `sysin` alias printing a paste-ready system report (bazzite version/tags + hardware) (#6628) | Zach Bach |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase testing\n# For this specific image:\nbazzite-rollback-helper rebase testing-45.20261219.1\n```",
-          "changelog_ko": "이는 'testing-45.20261219.1' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `testing` 버전 `testing-45.20261219`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n이전 버전이 없는 이미지(비교에서 제외): `bazzite-deck-gnome`, `bazzite-gnome-nvidia-open`.\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc2.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **유...",
+          "changelog_ko": null,
           "build": null,
           "is_prerelease": true,
           "tags": [
@@ -1647,28 +1662,14 @@
             "Beta",
             "New Feature"
           ]
-        },
-        {
-          "version": "unstable-45.20261207.2",
-          "published_at": "2026-12-07T21:24:06+00:00",
-          "url": "https://github.com/ublue-os/bazzite/releases/tag/unstable-45.20261207.2",
-          "title": "unstable-45.20261207.2: Unstable (F45.20261207, #0bb1f82)",
-          "changelog": "This is an automatically generated changelog for release `unstable-45.20261207.2`.\n\nFrom previous `unstable` version `unstable-45.20261207.1` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.6-ogc4.1 ➡️ 7.3.6-ogc5.1 |\n| **Kernel (Nvidia LTS)** | 6.18.64-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.1-2 |\n| **Gamescope** | 3.17.0^1-1 |\n| **Gamescope Session** | 0~20261002git.08e65a6-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | N/A |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-1 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-1 |\n| **KDE** | 6.8.4-1 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[0bb1f82](https://github.com/ublue-os/bazzite/commit/0bb1f82b2e39db3ba7a99098e4dbdefdeb6fef3f)** | feat: Update kernel to v7.3.6-ogc5 | Kyle Gospodnetich |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | bpfrag | 0.18.4-1 | 0.18.6-1 |\n| 🔄 | kmod-sc0710 | 0^20261129git.a390c05-1 | 0^20261206git.64b1fbe-1 |\n\n\n\n### How to rebase\nFor current users, type the following to rebase to this version:\n```bash\n# For this branch (if latest):\nbazzite-rollback-helper rebase unstable\n# For this specific image:\nbazzite-rollback-helper rebase unstable-45.20261207.2\n```",
-          "changelog_ko": null,
-          "build": null,
-          "is_prerelease": true,
-          "tags": [
-            "Beta",
-            "New Feature"
-          ]
         }
       ],
       "beta": null,
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1693,19 +1694,33 @@
       ],
       "adapter": "github_release",
       "source": "home-assistant/core",
-      "latest_version": "2026.12.4",
+      "latest_version": "2027.1.0b0",
       "build": null,
-      "published_at": "2026-12-28T19:50:05+00:00",
-      "release_url": "https://github.com/home-assistant/core/releases/tag/2026.12.4",
-      "title": "2026.12.4",
-      "changelog": "- Use a progress task to wait for the Hue link button press ([@joostlek] - [#188710]) ([hue docs])\r\n- Fix Midea CA refrigerator humidity sensor ([@rokam] - [#199042]) ([midea docs])\r\n- Bump aioamazondevices to 18.3.1 ([@jamesonuk] - [#199199]) ([alexa_devices docs]) (dependency)\r\n- Fix event loop blocking in Open Router ([@bieniu] - [#199305]) ([open_router docs])\r\n- Sync Music Assistant device name when a player is renamed on the server ([@m-u-xyz] - [#199304]) ([music_assistant docs])\r\n- Retry Huawei LTE setup when the initial update times out ([@hod25] - [#199310]) ([huawei_lte docs])\r\n- Fix Electrolux number ZeroDivisionError for fixed temperature programs ([@juliangeiges] - [#199337]) ([electrolux docs])\r\n- Fix workday repair for a supported country that fails to load ([@gjohansson-ST] - [#199332]) ([workday docs])\r\n- Set up SmartThings color lights without a level on their component ([@zivgin] - [#196914]) ([smartthings docs])\r\n- Report a failed HP printer identity read as a communication error ([@chemelli74] - [#199331]) ([hp_printer docs])\r\n- Skip ignored ONVIF event topics without logging ([@jterrace] - [#199136]) ([onvif docs])\r\n- Fix airOS firmware update check only running at setup ([@CoMPaTech] - [#199200]) ([airos docs])\r\n- Keep FRITZ!Box Tools WoL buttons available when a data update fails ([@mib1185] - [#199208]) ([fritz docs])\r\n- Keep the estimated Comelit cover position after an external stop ([@chemelli74] - [#199364]) ([comelit docs])\r\n- Handle VOUCHER and unknown subscription types in Cookidoo ([@Yaraill] - [#198153]) ([cookidoo docs])\r\n- Close the Hue bridge connection when the integration is unloaded ([@marcelveldt] - [#199725]) ([hue docs])\r\n- Bump total-connect-client to 2026.12 ([@austinmroczek] - [#199810]) ([totalconnect docs]) (dependency)\r\n- Bump aiohue to 4.9.5 ([@marcelveldt] - [#199729]) ([hue docs]) (dependency)\r\n- Add missing pending discovery state to Hue Zigbee connectivity sensor ([@marcelveldt] - [#199722]) ([hue docs])\r\n- Add...",
-      "changelog_ko": "- 진행 작업을 사용하여 Hue 링크 버튼이 눌릴 때까지 기다립니다. ([@joostlek] - [#188710]) ([hue docs])\n- Midea CA 냉장고 습도 센서 수정 ([@rokam] - [#199042]) ([midea docs])\n- aioamazondevices를 18.3.1로 변경합니다. ([@jamesonuk] - [#199199]) ([alexa_devices docs]) (종속성)\n- Open Router의 이벤트 루프 차단 문제 수정 ([@bieniu] - [#199305]) ([open_router docs])\n- 서버에서 플레이어 이름이 변경되면 Music Assistant 장치 이름 동기화([@m-u-xyz] - [#199304]) ([music_assistant docs])\n- 초기 업데이트 시간이 초과되면 Huawei LTE 설정을 다시 시도하세요. ([@hod25] - [#199310]) ([huawei_lte docs])\n- 고정 온도 프로그램에 대한 Electrolux 번호 ZeroDivisionError 수정([@julingeiges] - [#199337]) ([electrolux docs])\n- 로드에 실패한 지원 국가에 대한 근무일 수리 수정([@gjohansson-ST] - [#199332]) ([workday docs])\n- 구성 요소에 레벨 없이 SmartThings 색상 조명을 설정합니다. ([@zivgin] - [#196914]) ([smartthings 문서])\n- 실패한 HP 프린터 ID 읽기를 통신 오류로 보고합니다. ([@chemelli74] - [#199331]) ([hp_printer docs])\n- 로깅 없이 무시된 ONVIF 이벤트 주제 건너뛰기 ([@jterrace] - [#199136]) ([onvif docs])\n- 설정 시에만 실행되는 airOS 펌웨어 업데이트 확인 문제 수정 ([@CoMPaTech] - [#199200]) ([airos docs])\n- 데이터 업데이트가 실패해도 FRITZ!Box 도구 WoL 버튼을 사용할 수 있도록 유지합니다. ([@mib1185] - [#199208]) ([fritz docs])\n- 외부 정지 후 예상 Comelit 커버 위치 유지 ([@chemelli74] - [#199364]) ([comelit docs])\n- Cookidoo에서 VOUCHER 및 알 수 없는 구독 유형을 처리합니다. ([@Yaraill] - [#198153]) ([cookidoo docs])\n- 통합이 언로드되면 Hue 브리지 연결을 닫습니다. ([@marcelveldt] - [#199725]) ([hue docs])\n- total-connect-client를 2026.12로 변경합니다. ([@austinmroczek] - [#199810]) ([totalconnect 문서]) (종속성)...",
-      "is_prerelease": false,
+      "published_at": "2026-12-30T18:41:56+00:00",
+      "release_url": "https://github.com/home-assistant/core/releases/tag/2027.1.0b0",
+      "title": "2027.1.0b0",
+      "changelog": "Beta release notes can be found here: https://rc.home-assistant.io/latest-release-notes\r\n\r\nPlease note that these release notes are a work in progress. 👷‍♀️ We will be completing them over the next couple of days. Not all features might be final yet, and some features _**may not** make it into the final release_.\r\n\r\n---\r\n\r\n**Want to help test the beta?** Awesome! ❤️ We have documented how you [can join our beta channel and install the beta here](https://www.home-assistant.io/common-tasks/os/#running-a-beta-version).\r\n\r\nWhile running the beta, we highly recommend joining our _#beta_ channel on the [Home Assistant Discord chat](https://www.home-assistant.io/join-chat)! 💬 Most developers and beta testers are in this channel during the beta period to share experiences, ideas, and iterate over new features, fine-tuning them before the final release. It's a really fun place to hang out. 😎\r\n\r\n**Reporting issues**: As this is a beta test, you might encounter unexpected behavior or issues. 🐞 We use the GitHub issue tracker to track beta issues. You can find our issue trackers and the reported issues during beta here:\r\n\r\n- [Report(ed) beta **dashboards/UI/frontend** issues](https://github.com/home-assistant/frontend/milestone/152)\r\n- [Report(ed) beta **integrations/automations/backend/core** issues](https://github.com/home-assistant/core/milestone/853)\r\n- [Report(ed) beta **documentation** issues](https://github.com/home-assistant/home-assistant.io/milestone/158)\r\n\r\n🙏 When reporting issues, **make sure to mention the exact beta version you are running** in the issue description. This will help us identify and track the issue correctly. Read more about [reporting issues here](https://www.home-assistant.io/help/reporting_issues/).",
+      "changelog_ko": "베타 릴리스 노트는 여기에서 찾을 수 있습니다: https://rc.home-assistant.io/latest-release-notes\n\n이 릴리스 노트는 현재 진행 중인 작업입니다. 👷‍♀️ 앞으로 며칠 안에 완료할 예정입니다. 아직 모든 기능이 최종 버전이 아닐 수도 있으며, 일부 기능은 _**최종 릴리스에 포함되지 않을 수도 있습니다_.\n\n---\n\n**베타 테스트에 도움을 주고 싶으신가요?** 좋습니다! ❤️ [베타 채널에 가입하고 여기에서 베타를 설치할 수 있는] 방법을 문서화했습니다(https://www.home-assistant.io/common-tasks/os/#running-a-beta-version).\n\n베타를 진행하는 동안 [홈어시스턴트 Discord 채팅](https://www.home-assistant.io/join-chat)에서 _#beta_ 채널에 가입하는 것을 적극 권장합니다! 💬 대부분의 개발자와 베타 테스터는 베타 기간 동안 이 채널에 참여하여 경험과 아이디어를 공유하고 새로운 기능을 반복하여 최종 출시 전에 세부 조정합니다. 정말 즐거운 시간을 보낼 수 있는 곳이에요. 😍\n\n**문제 보고**: 베타 테스트이므로 예상치 못한 동작이나 문제가 발생할 수 있습니다. 🐞 우리는 GitHub 문제 추적기를 사용하여 베타 문제를 추적합니다. 문제 추적기와 베타 기간 동안 보고된 문제는 여기에서 확인할 수 있습니다.\n- [베타 **dashboards/UI/frontend** 문제 보고(ed)](https://github.com/home-assistant/frontend/milestone/152)\n- [베타 **통합/자동화/백엔드/코어** 문제 보고(ed)](https://github.com/home-assistant/core/milestone/853)\n- [베타 **문서화** 문제 보고(ed)](https://github.com/home-assistant/home-assistant.io/milestone/158)\n\n🙏 문제를 보고할 때 문제 설명에 **실행 중인 정확한 베타 버전을 언급하세요**. 이는 문제를 올바르게 식별하고 추적하는 데 도움이 됩니다. [여기에서 문제 보고](https://www.home-assistant.io/help/reporting_issues/)에 대해 자세히 알아보세요.",
+      "is_prerelease": true,
       "tags": [
-        "Fix",
+        "Beta",
         "New Feature"
       ],
       "history": [
+        {
+          "version": "2026.12.4",
+          "published_at": "2026-12-28T19:50:05+00:00",
+          "url": "https://github.com/home-assistant/core/releases/tag/2026.12.4",
+          "title": "2026.12.4",
+          "changelog": "- Use a progress task to wait for the Hue link button press ([@joostlek] - [#188710]) ([hue docs])\r\n- Fix Midea CA refrigerator humidity sensor ([@rokam] - [#199042]) ([midea docs])\r\n- Bump aioamazondevices to 18.3.1 ([@jamesonuk] - [#199199]) ([alexa_devices docs]) (dependency)\r\n- Fix event loop blocking in Open Router ([@bieniu] - [#199305]) ([open_router docs])\r\n- Sync Music Assistant device name when a player is renamed on the server ([@m-u-xyz] - [#199304]) ([music_assistant docs])\r\n- Retry Huawei LTE setup when the initial update times out ([@hod25] - [#199310]) ([huawei_lte docs])\r\n- Fix Electrolux number ZeroDivisionError for fixed temperature programs ([@juliangeiges] - [#199337]) ([electrolux docs])\r\n- Fix workday repair for a supported country that fails to load ([@gjohansson-ST] - [#199332]) ([workday docs])\r\n- Set up SmartThings color lights without a level on their component ([@zivgin] - [#196914]) ([smartthings docs])\r\n- Report a failed HP printer identity read as a communication error ([@chemelli74] - [#199331]) ([hp_printer docs])\r\n- Skip ignored ONVIF event topics without logging ([@jterrace] - [#199136]) ([onvif docs])\r\n- Fix airOS firmware update check only running at setup ([@CoMPaTech] - [#199200]) ([airos docs])\r\n- Keep FRITZ!Box Tools WoL buttons available when a data update fails ([@mib1185] - [#199208]) ([fritz docs])\r\n- Keep the estimated Comelit cover position after an external stop ([@chemelli74] - [#199364]) ([comelit docs])\r\n- Handle VOUCHER and unknown subscription types in Cookidoo ([@Yaraill] - [#198153]) ([cookidoo docs])\r\n- Close the Hue bridge connection when the integration is unloaded ([@marcelveldt] - [#199725]) ([hue docs])\r\n- Bump total-connect-client to 2026.12 ([@austinmroczek] - [#199810]) ([totalconnect docs]) (dependency)\r\n- Bump aiohue to 4.9.5 ([@marcelveldt] - [#199729]) ([hue docs]) (dependency)\r\n- Add missing pending discovery state to Hue Zigbee connectivity sensor ([@marcelveldt] - [#199722]) ([hue docs])\r\n- Add...",
+          "changelog_ko": "- 진행 작업을 사용하여 Hue 링크 버튼이 눌릴 때까지 기다립니다. ([@joostlek] - [#188710]) ([hue docs])\r\n- Midea CA 냉장고 습도 센서 수정 ([@rokam] - [#199042]) ([midea docs])\r\n- aioamazondevices를 18.3.1로 변경합니다. ([@jamesonuk] - [#199199]) ([alexa_devices docs]) (종속성)\r\n- Open Router의 이벤트 루프 차단 문제 수정 ([@bieniu] - [#199305]) ([open_router docs])\r\n- 서버에서 플레이어 이름이 변경되면 Music Assistant 장치 이름 동기화([@m-u-xyz] - [#199304]) ([music_assistant docs])\r\n- 초기 업데이트 시간이 초과되면 Huawei LTE 설정을 다시 시도하세요. ([@hod25] - [#199310]) ([huawei_lte docs])\r\n- 고정 온도 프로그램에 대한 Electrolux 번호 ZeroDivisionError 수정([@julingeiges] - [#199337]) ([electrolux docs])\r\n- 로드에 실패한 지원 국가에 대한 근무일 수리 수정([@gjohansson-ST] - [#199332]) ([workday docs])\r\n- 구성 요소에 레벨 없이 SmartThings 컬러 조명을 설정하세요...",
+          "build": null,
+          "is_prerelease": false,
+          "tags": [
+            "Fix",
+            "New Feature"
+          ]
+        },
         {
           "version": "2026.12.3",
           "published_at": "2026-12-19T21:13:25+00:00",
@@ -1740,7 +1755,7 @@
           "url": "https://github.com/home-assistant/core/releases/tag/2026.12.1",
           "title": "2026.12.1",
           "changelog": "- Bump bosch-shc-camera-client to 0.8.3 ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (dependency)\r\n- Update ghcr.io/alexxit/go2rtc Docker tag to v1.10.0 (@renovatebot - [#195428]) ([go2rtc docs]) (dependency)\r\n- Log the reason when the Bosch Smart Camera list request fails ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- Fix missing SwitchBot Cloud remotes ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- Show the Shelly logo on media browser folders ([@balloob] - [#196251]) ([shelly docs])\r\n- Remove empty street names from Waze Travel Time filters ([@cpruijsen] - [#196334]) ([waze_travel_time docs])\r\n- Recover iCloud sessions rejected during setup ([@timlaing] - [#194535]) ([icloud docs])\r\n- Restore template cover tilt options ([@Petro31] - [#196133]) ([template docs])\r\n- Bump aioproxmox for ProxmoxVE to 0.2.0 ([@CoMPaTech] - [#195276]) ([proxmoxve docs]) (dependency)\r\n- Bump aioproxmox to 0.2.1 ([@CoMPaTech] - [#196350]) ([proxmoxve docs]) (dependency)\r\n- Handle every tool call delta in a llama.cpp stream chunk ([@cpruijsen] - [#195880]) ([llama_cpp docs])\r\n- Create Teslemetry grid services power sensor from site info ([@Bre77] - [#195950]) ([teslemetry docs])\r\n- Only prefix KNX suggestion names shared between devices ([@farmio] - [#196301]) ([knx docs])\r\n- Fix eufy light and switch power state type for protobuf v7 ([@jlclarkrx] - [#196231]) ([eufy docs])\r\n- Bump aiohue to 4.9.3 ([@marcelveldt] - [#196233]) ([hue docs]) (dependency)\r\n- Fix RuntimeError on Motionblinds close ([@starkillerOG] - [#196364]) ([motion_blinds docs])\r\n- Fix minimum brightness step value in light action selector ([@chvogel] - [#196227]) ([light docs])\r\n- Fetch older Withings readings for sensors without a value ([@somansch] - [#196207]) ([withings docs])\r\n- Add invalid_auth exception translation to Nintendo Parental Controls ([@joostlek] - [#196375]) ([nintendo_parental_controls docs])\r\n- Allow setting up the Telldus Live local API again ([@gjohansson-ST] - [#19649...",
-          "changelog_ko": "- bosch-shc-camera-client를 0.8.3으로 변경합니다. ([@mosandlt] - [#193834]) ([bosch_smart_camera docs]) (종속성)\r\n- ghcr.io/alexxit/go2rtc Docker 태그를 v1.10.0으로 업데이트합니다. (@renovatebot - [#195428]) ([go2rtc docs]) (종속성)\r\n- Bosch Smart Camera 목록 요청이 실패한 이유를 기록합니다. ([@mosandlt] - [#195784]) ([bosch_smart_camera docs])\r\n- 누락된 SwitchBot Cloud 리모컨 수정 ([@XiaoLing-git] - [#196289]) ([switchbot_cloud docs])\r\n- 미디어 브라우저 폴더에 Shelly 로고 표시([@balloob] - [#196251]) ([shelly docs])\r\n- Waze 이동 시간 필터에서 빈 거리 이름을 제거합니다. ([@cpruijsen] - [#196334]) ([waze_travel_time docs])\r\n- 설정 중에 거부된 iCloud 세션 복구 ([@timlaing] - [#194535]) ([icloud docs])\r\n- 템플릿 표지 기울기 옵션 복원 ([@Petro31] - [#196133]) ([템플릿 문서])\r\n- ProxmoxVE용 aioproxmox를 0.2.0으로 변경합니다. ([@CoMPaTech] - [#195276]) ([proxmoxve docs]) (에 따라 다름...",
+          "changelog_ko": null,
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -1884,8 +1899,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
-        "last_success_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
+        "last_success_at": "2026-12-31T03:12:26.381645+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1928,7 +1943,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1970,7 +1985,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2012,7 +2027,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2052,7 +2067,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2093,7 +2108,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2026-12-30T03:06:28.376551+00:00",
+        "last_checked_at": "2026-12-31T03:12:26.381645+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
