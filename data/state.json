@@ -1,13 +1,13 @@
 {
   "schema_version": 2,
-  "updated_at": "2027-01-01T03:21:57.648496+00:00",
+  "updated_at": "2027-01-02T02:58:39.774972+00:00",
   "summary": {
     "total_devices": 15,
     "supported_firmware_devices": 10,
     "healthy_devices": 10,
     "error_devices": 0,
     "new_releases_detected": 0,
-    "translations_performed": 242
+    "translations_performed": 161
   },
   "notified_keys": [],
   "devices": [
@@ -77,13 +77,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2027-01-01T03:21:57.648496+00:00"
+        "checked_at": "2027-01-02T02:58:39.774972+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -92,14 +92,14 @@
         "name": "iPhone 16 Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_attempt_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 346,
+        "response_time_ms": 259,
         "data_age_hours": 0.0
       }
     },
@@ -289,8 +289,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -299,15 +299,15 @@
         "name": "Galaxy S26 Ultra (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_attempt_at": "2027-01-02T02:58:39.774972+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 22,
+        "consecutive_failures": 23,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 68,
-        "data_age_hours": 467.9
+        "response_time_ms": 69,
+        "data_age_hours": 491.5
       }
     },
     {
@@ -458,8 +458,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -468,15 +468,15 @@
         "name": "Galaxy Z Fold 8 (Beta)",
         "category": "firmware_beta",
         "status": "unavailable",
-        "last_attempt_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_attempt_at": "2027-01-02T02:58:39.774972+00:00",
         "last_success_at": "2026-12-12T15:27:19.732153+00:00",
-        "consecutive_failures": 22,
+        "consecutive_failures": 23,
         "error_type": "HTTPStatusError",
         "error_message": "Client error '403 Forbidden' for url 'https://www.sammobile.com/feed/'\nFor more information check: https://developer.mozilla.org/en-US/docs/Web/HTTP/Status/403",
         "collected_count": 0,
         "rejected_count": 0,
-        "response_time_ms": 70,
-        "data_age_hours": 467.9
+        "response_time_ms": 77,
+        "data_age_hours": 491.5
       }
     },
     {
@@ -652,8 +652,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -837,13 +837,13 @@
           "Beta"
         ],
         "is_stale": false,
-        "checked_at": "2027-01-01T03:21:57.648496+00:00"
+        "checked_at": "2027-01-02T02:58:39.774972+00:00"
       },
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -852,14 +852,14 @@
         "name": "M1 MacBook Pro (Beta)",
         "category": "firmware_beta",
         "status": "healthy",
-        "last_attempt_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_attempt_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error_type": null,
         "error_message": null,
         "collected_count": 1,
         "rejected_count": 0,
-        "response_time_ms": 271,
+        "response_time_ms": 193,
         "data_age_hours": 0.0
       }
     },
@@ -1051,8 +1051,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1135,8 +1135,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1193,7 +1193,7 @@
           "url": "https://github.com/openwrt/openwrt/releases/tag/v24.10.8",
           "title": "v24.10.8",
           "changelog": "Hi,\r\n\r\nThe OpenWrt community is proud to announce the newest stable release of the OpenWrt 24.10 stable series.\r\n\r\nThis release fixes many security issues, several of them remotely triggerable in network services that are enabled by default. We strongly recommend everyone to upgrade.\r\n\r\nThe OpenWrt 24.10 series is in security maintenance (only security problems are fixed), with end of life (EoL) projected for September 2026. We recommend migrating to OpenWrt 25.12 before then.\r\n\r\nDownload firmware images using the OpenWrt Firmware Selector:\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\nDownload firmware images directly from our download servers:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nMain changes between OpenWrt 24.10.7 and OpenWrt 24.10.8\r\n==========================\r\n\r\nOnly the main changes are listed below.  See [changelog-24.10.8](https://openwrt.org/releases/24.10/changelog-24.10.8) for the full changelog.\r\n\r\nSecurity fixes\r\n==========\r\n\r\nThis release fixes several remotely triggerable vulnerabilities in core network\r\nservices that are enabled by default. Updating is strongly recommended.\r\n\r\n  * odhcpd (DHCPv6/DHCPv4/RA server, enabled by default): multiple vulnerabilities reachable by a network-adjacent, unauthenticated attacker were fixed:\r\n    * CVE-2026-53921 (Critical): stack buffer overflow in the DHCPv6 IA reply serialization, triggerable with crafted DHCPv6 REQUEST packets.\r\n      https://github.com/openwrt/odhcpd/security/advisories/GHSA-7fwx-hhrg-3496\r\n    * Reconfigure-Accept stack buffer overflow (High, no CVE assigned): the Reconfigure-Accept reply block wrote 36 bytes into the response buffer without checking the remaining space, leading to a pre-auth out-of-bounds write.\r\n      https://github.com/openwrt/openwrt/security/advisories/GHSA-q6wx-p68j-chp9\r\n    * CVE-2026-53918 (High): use-after-free through a dangling first-lease pointer in the DHCPv6 IA handler.\r\n      https://github.com/openwrt/odhcpd/securi...",
-          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 트리거될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
+          "changelog_ko": "안녕하세요.\r\n\r\nOpenWrt 커뮤니티는 OpenWrt 24.10 안정 시리즈의 최신 안정 릴리스를 발표하게 된 것을 자랑스럽게 생각합니다.\r\n\r\n이 릴리스에서는 많은 보안 문제가 해결되었으며 그 중 일부는 기본적으로 활성화된 네트워크 서비스에서 원격으로 실행될 수 있습니다. 모든 사람에게 업그레이드를 강력히 권장합니다.\r\n\r\nOpenWrt 24.10 시리즈는 보안 유지 관리 중이며(보안 문제만 수정됨), 수명 종료(EoL)는 2026년 9월로 예상됩니다. 그 전에 OpenWrt 25.12로 마이그레이션하는 것이 좋습니다.\r\n\r\nOpenWrt 펌웨어 선택기를 사용하여 펌웨어 이미지를 다운로드합니다.\r\n  * https://firmware-selector.openwrt.org/?version=24.10.8\r\n\r\n당사의 다운로드 서버에서 직접 펌웨어 이미지를 다운로드하십시오:\r\n  * https://downloads.openwrt.org/releases/24.10.8/targets/\r\n\r\nOpenWrt 24.10.7과 OpenWrt 24.10.8 간의 주요 변경 사항\r\n==========================\r\n\r\n아래에는 주요 변경 사항만 나열되어 있습니다.  [changelog-24.10.8](https://open...)을 참조하세요.",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -1337,8 +1337,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1386,7 +1386,7 @@
           "url": "https://github.com/ublue-os/bazzite/releases/tag/45.20261228",
           "title": "45.20261228: Stable (F45.20261228)",
           "changelog": "This is an automatically generated changelog for release `45.20261228`.\n\nFrom previous `stable` version `45.20261221` there have been the following changes. **One package per new version shown.**\n\n### Major packages\n| Name | Version |\n| --- | --- |\n| **Kernel** | 7.3.9-ogc1.1 |\n| **Kernel (Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **Firmware** | 20261124-1 |\n| **Mesa** | 26.3.2-1 ➡️ 26.3.3-1 |\n| **Gamescope** | 3.17.2^1-1 |\n| **Gamescope Session** | 0~20261211git.c285a78-1 |\n| **MangoHUD** | 0.8.4-2 |\n| **InputPlumber** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **PowerStation** | 0.10.2-1 ➡️ 0.10.3-1 |\n| **SteamOS-Manager** | 0~20261031.git051c074-2 |\n| **sched_ext Schedulers** | 1.1.5-1 |\n| **UMU Launcher** | 1.4.4-2 |\n| **Bazaar** | 0.10.0-6 |\n| **Distrobox** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **Gnome** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **Waydroid** | 1.6.3-2 |\n| **Waydroid (Nvidia)** | 0.1.2-3 |\n| **Nvidia Open** | 620.85.02-1 |\n| **Nvidia LTS** | 580.196.11-1 |\n\n### Commits\n| Hash | Subject | Author |\n| --- | --- | --- |\n| **[8fc6039](https://github.com/ublue-os/bazzite/commit/8fc60394780ae61d5c085ed53602d577599dceb7)** | chore(deps): update softprops/action-gh-release digest to 4b16ca3 (#6673) | ubot-7274[bot] |\n| **[78b4c63](https://github.com/ublue-os/bazzite/commit/78b4c63916aebbe5d3acf3fe0b4e9897c08ee6f4)** | chore(deps): update ghcr.io/ublue-os/brew:latest docker digest to 4f76d18 (#6682) | ubot-7274[bot] |\n\n### All Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | bazzite-updater | 1.5.1-1 | 1.5.2-1 |\n| 🔄 | bpfrag | 0.19.1-1 | 0.20.0-1 |\n| 🔄 | cockpit-podman | 134-1 | 135-1 |\n| 🔄 | kernel-tools | 7.3.9-300 | 7.3.11-300 |\n| 🔄 | python3-configobj | 5.0.9-11 | 5.0.9-12 |\n| 🔄 | selinux-policy | 45.33-1 | 45.34-1 |\n| 🔄 | sos | 4.12.1-1 | 4.12.2-1 |\n| 🔄 | stress-ng | 0.22.02-1 | 0.22.03-1 |\n| 🔄 | tesseract-common | 5.5.5-1 | 5.5.6-1 |\n\n### Deck Images\n| | Name | Previous | New |\n| --- | --- | --- | --- |\n| 🔄 | acpica-tools | 20260930-1 |...",
-          "changelog_ko": "이는 '45.20261228' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `stable` 버전 `45.20261221`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 ➡️ 26.3.3-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 ➡️ 0.10.3-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid(Nvi...",
+          "changelog_ko": "이는 '45.20261228' 릴리스에 대해 자동으로 생성된 변경 로그입니다.\n\n이전 `stable` 버전 `45.20261221`에서 다음과 같은 변경 사항이 있었습니다. **새 버전당 하나의 패키지가 표시됩니다.**\n\n### 주요 패키지\n| 이름 | 버전 |\n| --- | --- |\n| **커널** | 7.3.9-ogc1.1 |\n| **커널(Nvidia LTS)** | 6.18.68-ogc1.1 |\n| **펌웨어** | 20261124-1 |\n| **메사** | 26.3.2-1 ➡️ 26.3.3-1 |\n| **게임스코프** | 3.17.2^1-1 |\n| **게임스코프 세션** | 0~20261211git.c285a78-1 |\n| **망고HUD** | 0.8.4-2 |\n| **입력배관공** | 0.86.1-1 |\n| **OpenGamepadUI** | 0.46.1-8 |\n| **파워스테이션** | 0.10.2-1 ➡️ 0.10.3-1 |\n| **SteamOS 관리자** | 0~20261031.git051c074-2 |\n| **sched_ext 스케줄러** | 1.1.5-1 |\n| **UMU 실행기** | 1.4.4-2 |\n| **바자회** | 0.10.0-6 |\n| **디스트로박스** | 1.8.2.6-1 |\n| **UUPD** | 1.5.10-1 |\n| **그놈** | 51.2.1-2 |\n| **KDE** | 6.8.4-2 |\n| **웨이드로이드** | 1.6.3-2 |\n| **Waydroid (Nvi...",
           "build": null,
           "is_prerelease": false,
           "tags": [
@@ -1668,8 +1668,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1899,8 +1899,8 @@
       "health": {
         "status": "ok",
         "detailed_status": "healthy",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
-        "last_success_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
+        "last_success_at": "2027-01-02T02:58:39.774972+00:00",
         "consecutive_failures": 0,
         "error": null
       },
@@ -1943,7 +1943,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -1985,7 +1985,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2027,7 +2027,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2067,7 +2067,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
@@ -2108,7 +2108,7 @@
       "beta": null,
       "health": {
         "status": "unsupported",
-        "last_checked_at": "2027-01-01T03:21:57.648496+00:00",
+        "last_checked_at": "2027-01-02T02:58:39.774972+00:00",
         "last_success_at": null,
         "consecutive_failures": 0,
         "error": null
